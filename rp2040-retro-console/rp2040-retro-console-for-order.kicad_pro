@@ -335,7 +335,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "//192.168.1.134/nas_drive/Downloads/Rp2040/",
+      "plot": "../rp2040-retro-console-manufacturing/gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

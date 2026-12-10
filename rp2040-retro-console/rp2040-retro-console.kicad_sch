@@ -12228,6 +12228,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 365.76 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 365.76 157.48 0)
 			(hide yes)
@@ -12628,6 +12639,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07270RL"
+			(at 233.68 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -13046,6 +13068,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5333729"
+			(at 332.74 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "AP Memory"
 			(at 332.74 233.68 0)
 			(hide yes)
@@ -13232,6 +13265,17 @@
 			)
 		)
 		(property "MPN" "LTST-C191KGKT"
+			(at 114.3 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C125098"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13509,6 +13553,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 314.96 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 314.96 231.14 90)
 			(hide yes)
@@ -13688,6 +13743,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2798029"
+			(at 274.32 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Molex"
 			(at 274.32 60.96 0)
 			(hide yes)
@@ -13806,9 +13872,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1b725714-1341-45a5-bd1d-1b2b971da2e5")
 		(property "Reference" "H1"
@@ -14102,6 +14168,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 388.62 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 388.62 157.48 0)
 			(hide yes)
@@ -14270,6 +14347,17 @@
 			)
 		)
 		(property "MPN" "CL21A226MAQNNNE"
+			(at 199.39 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14535,6 +14623,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 203.2 86.36 0)
 			(hide yes)
@@ -14782,6 +14881,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710KL"
+			(at 314.96 233.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -15124,6 +15234,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 199.39 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 199.39 49.53 0)
 			(hide yes)
@@ -15215,6 +15336,17 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
+			(at 105.41 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15318,6 +15450,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07270RL"
+			(at 233.68 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15573,6 +15716,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071KL"
+			(at 43.18 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22548"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15917,6 +16071,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 58.42 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 58.42 48.26 90)
 			(hide yes)
@@ -16095,6 +16260,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 165.1 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 165.1 86.36 0)
 			(hide yes)
@@ -16196,6 +16372,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 195.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 195.58 86.36 0)
 			(hide yes)
@@ -16287,6 +16474,17 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
+			(at 347.98 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16406,9 +16604,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "46612989-d916-4b49-9fa7-9f28defa76ba")
 		(property "Reference" "H4"
@@ -16538,6 +16736,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710KL"
+			(at 381 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16716,6 +16925,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-0710KL"
+			(at 381 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16981,6 +17201,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 218.44 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 218.44 86.36 0)
 			(hide yes)
@@ -17072,6 +17303,17 @@
 			)
 		)
 		(property "MPN" "1206L050YR"
+			(at 193.04 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163512"
 			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -17339,6 +17581,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137753"
+			(at 172.72 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 172.72 139.7 90)
 			(hide yes)
@@ -17594,6 +17847,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 373.38 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 373.38 185.42 0)
 			(hide yes)
@@ -17750,6 +18014,39 @@
 				)
 			)
 		)
+		(property "MPN" "2.54-1*3PPin"
+			(at 53.34 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 53.34 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOOMELE"
+			(at 53.34 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 53.34 182.88 0)
 			(hide yes)
@@ -17854,6 +18151,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C596818"
+			(at 128.27 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Abracon"
 			(at 128.27 233.68 0)
 			(hide yes)
@@ -17945,6 +18253,17 @@
 			)
 		)
 		(property "MPN" "RP2040"
+			(at 205.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2040"
 			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -18221,6 +18540,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 187.96 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 187.96 86.36 0)
 			(hide yes)
@@ -18312,6 +18642,17 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
+			(at 73.66 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18500,6 +18841,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 325.12 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 325.12 190.5 0)
 			(hide yes)
@@ -18591,6 +18943,17 @@
 			)
 		)
 		(property "MPN" "CL10A105KA8NNNC"
+			(at 254 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5673"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18856,6 +19219,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5673"
+			(at 226.06 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 226.06 86.36 0)
 			(hide yes)
@@ -18957,6 +19331,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 171.45 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 171.45 214.63 0)
 			(hide yes)
@@ -19048,6 +19433,17 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
+			(at 180.34 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19237,6 +19633,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2798029"
+			(at 274.32 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Molex"
 			(at 274.32 35.56 0)
 			(hide yes)
@@ -19347,6 +19754,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 373.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 373.38 157.48 0)
 			(hide yes)
@@ -19379,9 +19797,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7031ece5-7b3a-4631-a218-c5018620df73")
 		(property "Reference" "H2"
@@ -19513,6 +19931,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07270RL"
+			(at 233.68 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19769,6 +20198,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07270RL"
+			(at 233.68 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20194,9 +20634,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "80f73520-7529-4c9c-9a29-054460a3746c")
 		(property "Reference" "H3"
@@ -20415,6 +20855,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 58.42 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 58.42 45.72 90)
 			(hide yes)
@@ -20506,6 +20957,17 @@
 			)
 		)
 		(property "MPN" "CL10C150JB8NNNC"
+			(at 158.75 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1644"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20847,6 +21309,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 314.96 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 314.96 190.5 0)
 			(hide yes)
@@ -20937,7 +21410,18 @@
 				)
 			)
 		)
-		(property "MPN" "1206L150THYR"
+		(property "MPN" "1206L150THWR"
+			(at 59.69 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C118413"
 			(at 59.69 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -21432,6 +21916,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 172.72 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 172.72 86.36 0)
 			(hide yes)
@@ -21798,6 +22293,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 210.82 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 210.82 86.36 0)
 			(hide yes)
@@ -22130,6 +22636,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137754"
+			(at 233.68 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 233.68 147.32 90)
 			(hide yes)
@@ -22307,6 +22824,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1644"
+			(at 166.37 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 166.37 186.69 0)
 			(hide yes)
@@ -22400,6 +22928,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-07270RL"
+			(at 233.68 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22511,6 +23050,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C163512"
+			(at 193.04 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Littelfuse"
 			(at 193.04 45.72 0)
 			(hide yes)
@@ -22602,6 +23152,17 @@
 			)
 		)
 		(property "MPN" "CL21A106KAYNNNE"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -22801,6 +23362,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 168.91 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cb999d60-4002-4c49-b47e-63ac4d969e01")
 		)
@@ -22881,6 +23453,17 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
+			(at 238.76 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22982,6 +23565,17 @@
 			)
 		)
 		(property "MPN" "2086581001"
+			(at 332.74 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C916313"
 			(at 332.74 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23148,6 +23742,17 @@
 			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
+			(at 156.21 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 156.21 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23348,7 +23953,7 @@
 				)
 			)
 		)
-		(property "Value" "AP7361C-33E"
+		(property "Value" "MIC5209-3.3"
 			(at 83.82 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23369,7 +23974,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AP7361C.pdf"
+		(property "Datasheet" "~"
 			(at 86.36 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -23391,7 +23996,7 @@
 				)
 			)
 		)
-		(property "MPN" "AP7361C-33E-13"
+		(property "MPN" "MIC5209-3.3YS-TR"
 			(at 86.36 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23402,7 +24007,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Diodes Inc."
+		(property "LCSC" "C144220"
+			(at 86.36 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Microchip"
 			(at 86.36 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23762,6 +24378,17 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
+			(at 246.38 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24337,6 +24964,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137754"
+			(at 233.68 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 233.68 144.78 90)
 			(hide yes)
@@ -24581,6 +25219,17 @@
 			)
 		)
 		(property "MPN" "FSUSB42MUX"
+			(at 100.33 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11355"
 			(at 100.33 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -25033,6 +25682,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 161.29 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b49a7de8-9720-44b4-9d22-81c85105c016")
 		)
@@ -25354,6 +26014,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C114612"
+			(at 130.81 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 130.81 262.89 0)
 			(hide yes)
@@ -25609,6 +26280,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 176.53 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Samsung"
 			(at 176.53 214.63 0)
 			(hide yes)
@@ -25777,6 +26459,17 @@
 			)
 		)
 		(property "MPN" "W25Q128JVSIQ"
+			(at 144.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C97521"
 			(at 144.78 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26062,6 +26755,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137753"
+			(at 172.72 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 172.72 137.16 90)
 			(hide yes)
@@ -26163,6 +26867,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 87.63 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 87.63 242.57 0)
 			(hide yes)
@@ -26254,6 +26969,17 @@
 			)
 		)
 		(property "MPN" "CL10B104KB8NNNC"
+			(at 132.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26521,6 +27247,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137754"
+			(at 233.68 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 233.68 137.16 90)
 			(hide yes)
@@ -26612,6 +27349,17 @@
 			)
 		)
 		(property "MPN" "TYPE-C-31-M-12"
+			(at 40.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C165948"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -26768,6 +27516,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 130.81 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 130.81 255.27 0)
 			(hide yes)
@@ -26869,6 +27628,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22548"
+			(at 114.3 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Yageo"
 			(at 114.3 44.45 0)
 			(hide yes)
@@ -26960,6 +27730,17 @@
 			)
 		)
 		(property "MPN" "RC0603FR-071KL"
+			(at 172.72 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22548"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27138,6 +27919,17 @@
 			)
 		)
 		(property "MPN" "693072010801"
+			(at 337.82 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5912397"
 			(at 337.82 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -27577,6 +28369,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C20625731"
+			(at 162.56 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Manufacturer" "Abracon"
 			(at 162.56 177.8 0)
 			(hide yes)
@@ -27674,6 +28477,17 @@
 			)
 		)
 		(property "MPN" "FE1.1s-BSOP28BCNTR"
+			(at 151.13 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C42383361"
 			(at 151.13 242.57 0)
 			(hide yes)
 			(show_name no)

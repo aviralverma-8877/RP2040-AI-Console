@@ -1,0 +1,13 @@
+{
+  "_about": "JLC CPL corrections for this board, derived 2026-12-10 by comparing each part's JLC/EasyEDA library footprint with the KiCad footprint pad-by-pad. dx/dy are in the CPL frame (Y negative). Valid only for the current footprints and rotations. Confirm in JLC's placement preview. J3 (C5912397) has no JLC footprint - ask JLC to confirm its orientation.",
+  "U2": {"rot": 270, "why": "SOIC-8 208mil: JLC zero orientation is +270 from KiCad"},
+  "U3": {"rot": 270, "why": "SOIC-8: +270"},
+  "U5": {"rot": 270, "why": "SSOP-28: +270"},
+  "U6": {"rot": 270, "why": "MSOP-10: +270"},
+  "U4": {"rot": 180, "dx": -0.29, "why": "SOT-223: +180, origin offset 0.29 mm (MIC5209 C144220 uses the same SOT-223 land pattern; re-confirm)"},
+  "J2": {"rot": 90, "dx": -0.08, "why": "HDMI Molex 208658: +90, origin offset 0.08 mm"},
+  "J1": {"dy": -1.57, "why": "USB-C HRO TYPE-C-31-M-12: origin offset 1.57 mm"},
+  "J8": {"dx": 1.35, "dy": 3.50, "why": "USB-A Molex 67643: KiCad origin is pin 1, JLC uses body centre"},
+  "J9": {"dx": 1.35, "dy": 3.50, "why": "USB-A Molex 67643: KiCad origin is pin 1, JLC uses body centre"},
+  "J7": {"rot": 270, "dx": -2.54, "why": "1x3 header C49257: KiCad origin is pin 1, JLC uses centre"}
+}

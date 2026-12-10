@@ -1,0 +1,10 @@
+{
+  "_about": "Field updates for rev 1.1 (2026-12-10). Apply with: python -I .claude/skills/kicad-board-review/scripts/set_fields.py .claude/skills/jlcpcb-parts/board_fields.json rp2040-retro-console/rp2040-retro-console.kicad_sch rp2040-retro-console/rp2040-retro-console.kicad_pcb",
+  "lcsc_map": "lcsc_map.json",
+  "set": {
+    "U4": {"Value": "MIC5209-3.3", "MPN": "MIC5209-3.3YS-TR", "Manufacturer": "Microchip", "Datasheet": "~"},
+    "F1": {"MPN": "1206L150THWR"},
+    "J7": {"MPN": "2.54-1*3PPin", "Manufacturer": "BOOMELE"}
+  },
+  "exclude": ["H1", "H2", "H3", "H4"]
+}

@@ -1,0 +1,417 @@
+RP2040 RETRO CONSOLE - REVISION 1.1 FIX REQUEST (KiCad 10)
+============================================================
+
+You are editing an existing KiCad 10 project for an RP2040-based retro game
+console, kept in a git repository. Make the changes below in the schematic and
+PCB, then regenerate all fabrication and assembly outputs.
+
+The design has been reviewed electrically, physically and for manufacturing.
+Everything that is not listed here was checked and is correct, so change
+nothing else unless a step below requires it.
+
+Where a step says "per datasheet", follow the manufacturer's datasheet and
+typical application circuit exactly. If anything here conflicts with a
+datasheet, stop and report the conflict instead of guessing.
+
+The work is in five parts:
+- PART A: required fixes. All of them must be done.
+- PART B: recommended additions. Do them, unless a section has been deleted
+  from this prompt.
+- PART C: layout improvements.
+- PART D: project and rules clean-up.
+- PART E: outputs to regenerate.
+An acceptance checklist follows Part E.
+
+Repository layout (paths are relative to the repository root):
+  rp2040-retro-console/rp2040-retro-console.kicad_pro   MAIN project. Work here.
+  rp2040-retro-console/rp2040-retro-console.kicad_sch   schematic
+  rp2040-retro-console/rp2040-retro-console.kicad_pcb   PCB (the master board)
+  rp2040-retro-console/rp2040-retro-console-parts.kicad_sym   project symbol library
+                                                        (FE1.1s, FSUSB42)
+  rp2040-retro-console/rp2040-retro-console.pretty/     project footprints
+  rp2040-retro-console/rp2040-retro-console-for-order.* a duplicate copy of the board
+                                                        (see D1)
+  rp2040-retro-console-manufacturing/                   fab and assembly outputs
+
+
+------------------------------------------------------------
+0. PRODUCT GOALS AND CONSTRAINTS
+------------------------------------------------------------
+Goals:
+- An RP2040 console that runs NES games, plus Sega Master System / Game Gear,
+  ZX Spectrum and original Game Boy, using existing open-source emulators
+  (the pico-infonesPlus "Frens" family, fruit-bat pico-zxspectrum and the xrip
+  Murmulator ports).
+- ROMs load from microSD.
+- Video and audio go out over HDMI. An analog/I2S audio fallback is wanted.
+- Two USB gamepads (player 1 and player 2) through the on-board USB hub.
+- Powered from USB-C at 5 V, 1.5 A or more.
+- Orderable from JLCPCB with full PCB assembly: 2 layers, 1.6 mm, ENIG, all
+  SMD parts on the top side.
+
+Out of scope for this revision. Do NOT add these:
+- SNES (not possible on an RP2040).
+- Ethernet or Wi-Fi (planned for rev 2).
+
+The pinout deliberately matches the "Murmulator 1" reference, so the
+existing firmware runs unmodified. DO NOT CHANGE THESE GPIO ASSIGNMENTS:
+  GPIO2  SD_SCK    GPIO3  SD_MOSI   GPIO4  SD_MISO   GPIO5  SD_CS   (SPI0)
+  GPIO6  TMDS_CK-  GPIO7  TMDS_CK+  GPIO8  TMDS_D0-  GPIO9  TMDS_D0+
+  GPIO10 TMDS_D1-  GPIO11 TMDS_D1+  GPIO12 TMDS_D2-  GPIO13 TMDS_D2+
+         (each TMDS line goes through its existing 270 ohm series resistor, R7-R14)
+  GPIO18 PSRAM_CS  GPIO19 PSRAM_SCK GPIO20 PSRAM_MOSI GPIO21 PSRAM_MISO
+  GPIO22 USB_SEL   (FSUSB42 SEL; keep the 100k pull-down R30)
+
+Already done in the repository (do not redo; keep these intact):
+- Every placed part has MPN, Manufacturer and LCSC fields.
+- U4's fields are set to MIC5209-3.3YS-TR (see A2). F1's MPN is
+  1206L150THWR. J7 is C49257.
+- H1-H4 are excluded from the BOM and from position files.
+- The JLC BOM and CPL in rp2040-retro-console-manufacturing/ were generated
+  from these fields.
+
+
+------------------------------------------------------------
+PART A - REQUIRED FIXES
+------------------------------------------------------------
+
+A1. FE1.1s USB hub (U5): return it to the Revision B power configuration
+    The part being bought is FE1.1s-BSOP28BCNTR (LCSC C42383361), which is
+    silicon Revision B. Its datasheet (Rev B12.8) says:
+    - VDD5 (pin 20) is a 4.5-5.5 V input. "If external 3.3V source is used,
+      this pin should be No-Connection."
+    - VD33F (pin 21) is the "3.3V input from external source". This is
+      the hub's 3.3 V supply.
+    - Pins 12 and 28 "were 1.8V power before Revision B ... strongly
+      recommended to be left as No-Connection in new designs".
+    - Pin 13 "could be either left as No-Connection ... or connected to pin
+      21 (VD33F)".
+
+    a) Symbol: change the FE1.1s pin names and types to Revision B in BOTH
+       places:
+       - the project library rp2040-retro-console-parts.kicad_sym, and
+       - the copy embedded in the schematic.
+       Then confirm that "Update Symbols from Library" reports no difference.
+       If you change only one of them, KiCad will later revert the other.
+         pin 12  NC     no_connect
+         pin 13  VD33   passive  (it stays tied to pin 21; see c)
+         pin 20  VDD5   power_in
+         pin 21  VD33F  power_in
+         pin 28  NC     no_connect
+       Leave every other pin as it is. The rest of the pinout was verified
+       against the datasheet.
+    b) Disconnect U5 pin 20 from +3V3 and place a no-connect flag on it.
+       Keep U5 pin 21 on +3V3 with its decoupling: C27 (10 uF) and C28
+       (100 nF), both within about 3 mm of pins 20/21.
+    c) Remove the /VD18 net:
+       - Disconnect pins 12 and 28 and give each a no-connect flag.
+       - Delete C30 (10 uF) and C31 (100 nF), which only served /VD18.
+       - Keep pin 13 on +3V3 with C32 (100 nF). The datasheet allows this.
+    d) Add 10 k pull-downs to GND on U5 pin 22 (DRV/CHRGEN) and on U5 pin 24
+       (LED2/JLEDEN).
+       - The hub reads both as configuration straps at power-on reset, and
+         neither has an internal pull. Low means a normal hub with
+         individual port LEDs.
+       - Use 0603 10 k resistors, MPN RC0603FR-0710KL (LCSC C98220), and
+         fill in their MPN / Manufacturer / LCSC fields.
+       - Leave pin 23 (LED1/EESCL), pin 25 (PWRJ) and pin 27 (TESTJ) as
+         they are.
+    e) Change the schematic note about the hub's supply to read:
+       "FE1.1s Rev B: 3.3 V-only supply into VD33F (pin 21); VDD5 (pin 20)
+       NC per datasheet."
+    f) PCB:
+       - Delete the /VD18 track that runs under U5.
+       - Remove C30 and C31.
+       - Remove the pin 20 connection to +3V3.
+       - Route the two new pull-downs with short tracks.
+
+A2. 3.3 V LDO (U4): MIC5209-3.3YS-TR
+    The original AP7361C-33E-13 (C500795) is out of stock. U4's fields have
+    already been changed to MIC5209-3.3YS-TR (Microchip, LCSC C144220).
+    - It is SOT-223, 3.3 V fixed, 500 mA, with pin 1 IN, pin 2 and tab GND,
+      pin 3 OUT. That is the same pinout and footprint
+      (Package_TO_SOT_SMD:SOT-223-3_TabPin2), so no copper change is
+      needed for the swap itself.
+    - The symbol lib_id is still Regulator_Linear:AP7361C-33E. Its pinout
+      is identical, so you may leave it. If you swap it for a generic
+      SOT-223 regulator symbol, keep pins 1=IN, 2=GND, 3=OUT.
+    - Check the MIC5209 datasheet's output-capacitor requirement (minimum
+      value, and ESR / ceramic stability) against the existing C2 and C27
+      (10 uF X5R 0805), and C1 on the input. Add or adjust capacitors if the
+      datasheet requires it.
+    - Re-total the 3.3 V load after Part B. The worst case today is about
+      0.3 A. If it exceeds 0.45 A, use AP7361C-33FGE-7 instead (DFN-8, LCSC
+      C151007, 1 A), with its datasheet footprint and capacitors, and update
+      the fields.
+
+A3. USB-C receptacle (J1): shell slots must meet JLCPCB rules
+    The J1 footprint was modified to 0.8 mm-wide plated slots on 1.15 mm
+    pads to suit a different fab. That leaves a 0.175 mm annular ring, below
+    JLC's 0.18 mm minimum. The 0.8 x 1.2 mm front slots also have a
+    length/width ratio of 1.5, below JLC's minimum of 2.
+    - Restore the stock KiCad library footprint
+      Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12 (0.6 mm slots on
+      1.0 mm pads).
+    - Keep the position, rotation, nets and fields.
+    - Check that no via is within 0.3 mm of a slot edge.
+
+
+------------------------------------------------------------
+PART B - RECOMMENDED HARDWARE ADDITIONS (delete a section to skip it)
+------------------------------------------------------------
+These use the free GPIOs (0, 1, 14-17, 23-29) on Murmulator-standard pins.
+If all of them are added, the final GPIO map is:
+  GPIO0 PS2_CLK  GPIO1 PS2_DATA  GPIO14 PAD_CLK  GPIO15 PAD_LATCH
+  GPIO16 PAD1_DATA  GPIO17 PAD2_DATA  GPIO23 HDMI_HPD  GPIO24 HDMI_SDA (I2C0)
+  GPIO25 STATUS_LED  GPIO26 I2S_DIN  GPIO27 I2S_BCK  GPIO28 I2S_LRCK
+  GPIO29 HDMI_SCL (I2C0)
+Note: this uses every GPIO. Rev 2 networking will need pins freed, for
+example by dropping B6.
+
+Board layout for the additions:
+- The board may grow, preferably along the bottom edge.
+- Keep J1 on the top edge, J2/J3 on the left edge and J8/J9 on the right
+  edge, at their current positions.
+- Give every new part MPN, Manufacturer and LCSC fields.
+
+B1. I2S audio DAC and 3.5 mm line-out
+    This gives audio on DVI monitors and enables the Murmulator firmwares.
+    - Part: TI PCM5102APWR (TSSOP-20, LCSC C107671).
+    - Signals: GPIO26 to DIN, GPIO27 to BCK, GPIO28 to LRCK.
+      Tie the SCK pin to GND so the internal PLL clocks from BCK.
+    - Straps, per datasheet:
+        FMT  = GND (I2S)
+        FLT  = GND
+        DEMP = GND
+        XSMT = +3V3 through 10 k (un-muted)
+    - Power: AVDD, DVDD and CPVDD from +3V3. Give each 10 uF + 100 nF close
+      to its pin.
+    - Use the datasheet values for the charge-pump capacitor (CAPP-CAPM),
+      VNEG and LDOO.
+    - Output: OUTL/OUTR through the datasheet's output filter (470 ohm +
+      2.2 nF) to a 3.5 mm stereo jack PJ-320A (LCSC C2884926,
+      through-hole) on the bottom edge. Sleeve to GND.
+    - Keep the DAC output traces away from the TMDS and USB lines. Keep a
+      solid ground plane (no split).
+
+B2. HDMI companion chip: hot-plug, DDC/EDID, +5V protection and ESD
+    Part: TI TPD12S016PWR (TSSOP-24, LCSC C201665), placed between J2 and
+    the 270 ohm resistors.
+    Follow the datasheet's typical application and its flow-through layout:
+    - The 8 TMDS lines pass the chip's ESD pins with no stubs. Keep the
+      current pair routing and length matching, and add no vias.
+    - Power:
+        5V_SUPPLY = +5V
+        VCCA      = +3V3
+      The current-limited 5V_OUT goes to J2 pin 18. Remove the direct +5V
+      connection to J2 pin 18.
+    - Enables: LS_OE and CT_HPD to +3V3 (always enabled), or as the
+      datasheet recommends.
+    - Hot-plug: HPD_B to J2 pin 19, HPD_A to GPIO23.
+    - DDC: SCL_B/SDA_B to J2 pins 15/16; SCL_A to GPIO29 and SDA_A to GPIO24
+      (RP2040 I2C0). Use the datasheet's pull-up values on each side.
+    - CEC: CEC_B to J2 pin 13. Leave CEC_A as the datasheet allows.
+    - Decouple each supply pin per datasheet.
+
+B3. USB ESD and surge protection
+    - USBLC6-2SC6 (SOT-23-6, LCSC C2687116 or C2827654) at each of J1, J8
+      and J9:
+      - Place it within 5 mm of the connector, on D+/D-, between the
+        connector and the FSUSB42 (J1) or the FE1.1s (J8/J9).
+      - Its VBUS pin goes to that port's VBUS. Its GND pin goes to GND
+        through its own via.
+      - D+/D- pass straight through the protector pads, with no stubs.
+    - SMF5.0A TVS (SOD-123FL, LCSC C193402) from +5V to GND, cathode on
+      +5V, right after F1.
+
+B4. USB-A gamepad port power (prevents resets when a pad is hot-plugged)
+    - Add 100 uF 10 V SMD aluminium electrolytics (RVT1A101M0505, LCSC
+      C72473, 5 x 5.4 mm):
+      - one on +5V next to U4/F1;
+      - one on each of /VBUS1 and /VBUS2, within 5 mm of J8 pin 1 and J9
+        pin 1.
+    - Move C25 (VBUS1, 22 uF) to within 5 mm of J8 pin 1. It is currently
+      about 32 mm away.
+    - Optional: replace F2/F3 with a current-limited, soft-start switch from
+      the Diodes AP2552/AP2553 family (AP2553W6-7, LCSC C212302).
+      - U5 PWRJ (pin 25) is an active-low open-drain output and needs a 10 k
+        pull-up to +3V3. Check the switch's EN polarity in its datasheet,
+        and pick the variant that matches or add an inverter.
+      - Connect the switch's FLG output to U5 OVCJ (pin 26) with a 10 k
+        pull-up to +3V3, and remove OVCJ's direct tie to +3V3.
+      - Set the current limit to about 0.5-0.6 A per port.
+
+B5. Wired controller ports (NES/SNES pads, Murmulator standard)
+    - Two 1x7 2.54 mm headers on the bottom edge: J5 (player 1) and J6
+      (player 2).
+    - Pinout of each:
+        pin 1  +3V3
+        pin 2  PAD_CLK (GPIO14)
+        pin 3  PAD_LATCH (GPIO15)
+        pin 4  DATA (J5 to GPIO16, J6 to GPIO17)
+        pin 5  NC
+        pin 6  NC
+        pin 7  GND
+    - Each DATA line gets a 10 k pull-up to +3V3.
+
+B6. PS/2 keyboard header
+    The mini-DIN connector is poorly stocked, so use a header.
+    - 1x4 2.54 mm header J10: pin 1 +5V, pin 2 PS2_CLK, pin 3 PS2_DATA,
+      pin 4 GND.
+    - Level-shift CLK and DATA with one BSS138 bidirectional shifter per line
+      (LCSC C78284): 10 k to +5V on the connector side and 10 k to +3V3 on
+      the GPIO side. CLK goes to GPIO0, DATA to GPIO1.
+
+B7. Status LED and debug access
+    - Add a green 0603 LED (same part as D1, C125098) with a 1 k resistor
+      from GPIO25 to GND, labelled "STATUS".
+    - Change the SWD header J7 to a 1x4 with pins SWCLK, GND, SWDIO, +3V3,
+      and update its fields.
+
+B8. RUN pin filter
+    - Add 100 nF from RUN (U1 pin 26) to GND, within 2 mm of U1.
+
+
+------------------------------------------------------------
+PART C - LAYOUT IMPROVEMENTS
+------------------------------------------------------------
+
+C1. Decoupling
+    - Place a 100 nF capacitor within 2 mm (routed) of each of these RP2040
+      pins, each with a short trace and its own GND via:
+        IOVDD 1, 10, 22, 33, 42, 49
+        DVDD 23, 50
+        USB_VDD 48
+      Move the existing C3-C10 and C12/C13, or add more.
+    - The left-side IOVDD pins (1, 10, 22) are fed through about 95-104 mm
+      of 0.2-0.4 mm track. Give them a direct +3V3 feed of at least 0.4 mm.
+    - Move C20 to within 2 mm of U3 pin 8.
+    - Move C18 to within 2 mm of J3 pin 4.
+
+C2. Crystals
+    - Move Y1, C16 and C17 closer to U1 pins 20/21, keeping XIN and XOUT
+      under about 6 mm each. Do not run XIN and XOUT in parallel for more
+      than 1-2 mm.
+    - Move Y2 next to U5 pins 2/3. Keep USB2_DM_C out of Y2's courtyard.
+
+C3. B.Cu ground plane
+    - Move /VBUS1 off B.Cu, or route it so it doesn't pass under Y2 or
+      cross under the USB2 D+/D- pair.
+    - Shorten the +3V3 B.Cu jumpers at x = 135.6 and x = 138.0 that cut
+      under the PSRAM signals.
+    - Keep the plane under the TMDS lines solid.
+
+C4. HDMI J2 ground return
+    - Give each of J2's shield/ground pins (2, 5, 8, 11, 17) its own GND via,
+      or a short, wide connection to the pour.
+
+C5. LDO thermal
+    - Connect the U4 tab solidly to the GND pour (no thermal relief).
+    - Add 4-6 GND vias around the tab.
+
+C6. USB-C VBUS
+    - Widen the remaining 0.2 mm piece of Net-(F1-Pad1), between J1's two
+      VBUS pad groups, to the pad width.
+
+C7. Silkscreen (JLC minimums)
+    - Line width at least 0.15 mm; text height at least 1.0 mm. The labels
+      "microSD", "PWR" and "SWD" are 0.8-0.9 mm today.
+    - Keep silk off pads. J3's outline overlaps R17-R21 and C18.
+    - Add "RP2040 Retro Console Rev 1.1" and the date.
+
+C8. Mechanical
+    - All SMD parts stay on the top side.
+    - Connectors stay at their current edge positions.
+    - Courtyards must not overlap.
+    - The mounting holes H1-H4 are slightly asymmetric (50 mm vs 51 mm).
+      Make them a true rectangle only if no connector moves.
+
+
+------------------------------------------------------------
+PART D - PROJECT AND RULES CLEAN-UP
+------------------------------------------------------------
+
+D1. Single source of truth
+    - Make all edits in the MAIN project (rp2040-retro-console.kicad_pro /
+      .kicad_sch / .kicad_pcb).
+    - Run "Update PCB from Schematic", then run DRC with "Test for parity
+      between PCB and schematic" enabled.
+    - When finished, delete the duplicate variant files:
+        rp2040-retro-console-for-order.kicad_pcb
+        rp2040-retro-console-for-order.kicad_pro
+        rp2040-retro-console-for-order.kicad_prl
+        rp2040-retro-console-for-order.kicad_dru
+      Plot every output from the main project instead.
+
+D2. JLCPCB design rules
+    rp2040-retro-console.kicad_dru is written for LionCircuits. Replace it
+    with JLCPCB 2-layer limits:
+    - Plated through-hole annular ring at least 0.18 mm.
+    - Plated slot width at least 0.5 mm, and length at least 2x the width.
+    - Hole to hole at least 0.25 mm.
+    - Copper to board edge at least 0.3 mm.
+    - Silkscreen line at least 0.15 mm; text height at least 1.0 mm.
+    - Solder-mask web at least 0.1 mm.
+    Keep the stricter existing board minimums: 0.2 mm track and space,
+    0.8/0.4 mm vias.
+
+D3. Title block
+    - Title "RP2040 Retro Console", Rev "1.1", today's date.
+
+
+------------------------------------------------------------
+PART E - OUTPUTS (into rp2040-retro-console-manufacturing/)
+------------------------------------------------------------
+E1. Fill all zones (B), then save. Run ERC (0 errors) and DRC (0 errors,
+    0 unconnected, parity on).
+E2. Gerbers -> rp2040-retro-console-manufacturing/gerbers/
+    - Layers: F.Cu, B.Cu, F.Paste, B.Paste, F.Silkscreen, B.Silkscreen,
+      F.Mask, B.Mask, Edge.Cuts.
+    - Options: 4.6 mm format, "Subtract soldermask from silkscreen" on,
+      "Check zone fills before plotting" on.
+    - Delete the old *-for-order-* gerber files, so only the new set remains.
+E3. Drill: Excellon, mm, PTH and NPTH in separate files, oval holes in G85
+    alternate mode, absolute origin, into the same folder.
+E4. Zip the 9 gerbers and 2 drill files, with no subfolders, as
+    rp2040-retro-console-manufacturing/rp2040-retro-console-gerbers.zip.
+E5. BOM and placement: no export is needed. The repository scripts generate
+    the JLC BOM and CPL straight from the PCB fields and positions. So
+    every part, including the new ones, must have correct MPN /
+    Manufacturer / LCSC fields, and H1-H4 must stay excluded.
+E6. Do NOT apply JLC rotation offsets yourself; they are applied when the
+    CPL is generated. Report:
+    - any change of footprint or rotation for U2, U3, U4, U5, U6, J1, J2,
+      J7, J8 or J9;
+    - every new IC, connector or polarized part (for example PCM5102A,
+      TPD12S016PWR, USBLC6-2SC6, SMF5.0A, PJ-320A, the electrolytics and
+      the headers), with its footprint and rotation, so its JLC orientation
+      can be checked.
+
+
+------------------------------------------------------------
+ACCEPTANCE CHECKLIST (report each item as done / not done)
+------------------------------------------------------------
+[ ] U5 FE1.1s:
+    [ ] Rev B pin names in BOTH the .kicad_sym and the schematic.
+    [ ] Pin 20 NC; pin 21 on +3V3 with 10 uF + 100 nF.
+    [ ] Pins 12 and 28 NC; C30 and C31 removed.
+    [ ] 10 k pull-downs on pins 22 and 24.
+[ ] U4: MIC5209-3.3YS-TR capacitors meet its datasheet, and the 3.3 V load
+    is re-totalled.
+[ ] J1 uses the stock HRO footprint: annular ring at least 0.18 mm, slot
+    length/width at least 2.
+[ ] Part B items added (list which), each wired per datasheet, each with
+    MPN / Manufacturer / LCSC fields.
+[ ] The final GPIO map matches section 0 and the Part B table.
+[ ] The 100 nF decoupling caps sit within 2 mm (routed) of the listed pins.
+    Y1 and Y2 have been moved closer.
+[ ] ERC: 0 errors. DRC: 0 errors and 0 unconnected, with JLC rules and
+    parity on. Zones filled.
+[ ] The -for-order duplicate files have been deleted.
+    Gerbers, drill files and zip regenerated from the final main board.
+[ ] Report:
+    [ ] Every changed or new part, with ref, value, footprint, LCSC and
+        rotation.
+    [ ] The new board outline size.
+    [ ] Anything that could not be done, or that conflicts with a
+        datasheet.

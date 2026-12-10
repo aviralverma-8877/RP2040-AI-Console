@@ -1,7 +1,7 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\avira\\OneDrive\\Documents\\Vector\\2026-12-08_05-13-00\\rp2040-retro-console\\rp2040-retro-console.kicad_sch")
+		(source "rp2040-retro-console.kicad_sch")
 		(date "2026-12-09T12:24:40")
 		(tool "Eeschema 10.0.8")
 		(sheet
