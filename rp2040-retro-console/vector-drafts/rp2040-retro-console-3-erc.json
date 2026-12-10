@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-08T11:44:01",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/36c92b3f-f7cc-454f-bf2f-171b238f9728",
+            "violations": [
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 45 [VREG_VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 210.82,
+                                "y": 106.68
+                            },
+                            "uuid": "a7a008fc-a3d8-4e13-a0a3-aca3a83f4d30"
+                        },
+                        {
+                            "description": "Symbol U4 Pin 3 [VO, Power output, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 40.64
+                            },
+                            "uuid": "b73f3395-5950-4846-aa13-e564e4b7f504"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Both +1V1 and +3V3 are attached to the same items; +1V1 will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR34 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 236.22,
+                                "y": 81.28
+                            },
+                            "uuid": "30568e76-e6b5-4108-9ea4-e864830291f1"
+                        },
+                        {
+                            "description": "Symbol #PWR4 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 38.1
+                            },
+                            "uuid": "1c2594ca-8174-40c0-9013-e94b4efd9ffe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                }
+            ]
+        }
+    ],
+    "source": "rp2040-retro-console-3.kicad_sch"
+}

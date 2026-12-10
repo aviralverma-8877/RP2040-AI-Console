@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "rp2040-retro-console-parts")(type "KiCad")(uri "${KIPRJMOD}/rp2040-retro-console-parts.kicad_sym")(options "")(descr "Drawn for this project"))
+)

@@ -1,0 +1,297 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T13:54:00",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "rp2040-retro-console.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Footprint 'USB_C_Receptacle_HRO_TYPE-C-31-M-12' does not match copy in library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J1",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 104.2
+                    },
+                    "uuid": "55256a32-3ccd-4f4b-ac49-2a5bf72573f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'USB_A_Molex_67643_Horizontal' does not match copy in library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J9",
+                    "pos": {
+                        "x": 165.0,
+                        "y": 143.9
+                    },
+                    "uuid": "9f8893ff-38c3-4c40-bd83-28411d371a22"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'HDMI_A_Molex_208658-1001_Horizontal' does not match copy in library 'Connector_Video'",
+            "items": [
+                {
+                    "description": "Footprint J2",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 135.0
+                    },
+                    "uuid": "ad72e58a-1ff4-45c3-bdcc-9f2607754372"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'USB_A_Molex_67643_Horizontal' does not match copy in library 'Connector_USB'",
+            "items": [
+                {
+                    "description": "Footprint J8",
+                    "pos": {
+                        "x": 165.0,
+                        "y": 121.1
+                    },
+                    "uuid": "b814c87e-9710-4095-aa00-f0c42ac4ca57"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'MSOP-10_3x3mm_P0.5mm' does not match copy in library 'Package_SO'",
+            "items": [
+                {
+                    "description": "Footprint U6",
+                    "pos": {
+                        "x": 147.0,
+                        "y": 121.0
+                    },
+                    "uuid": "d5309ea9-c2a2-4b5f-9b7a-2f7bd3950084"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.91,
+                        "y": 112.5
+                    },
+                    "uuid": "fce92e9c-346c-4964-9b05-b2dca76cd2ac"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R19 on F.Cu",
+                    "pos": {
+                        "x": 116.175,
+                        "y": 118.4
+                    },
+                    "uuid": "2ee80685-7fc9-474d-bc1b-8cda0a903eb0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.91,
+                        "y": 112.5
+                    },
+                    "uuid": "fce92e9c-346c-4964-9b05-b2dca76cd2ac"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R20 on F.Cu",
+                    "pos": {
+                        "x": 116.175,
+                        "y": 120.2
+                    },
+                    "uuid": "e42626c4-e366-4e0e-9b60-3cb969f30f48"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.91,
+                        "y": 112.5
+                    },
+                    "uuid": "fce92e9c-346c-4964-9b05-b2dca76cd2ac"
+                },
+                {
+                    "description": "Pad 2 [GND] of C18 on F.Cu",
+                    "pos": {
+                        "x": 116.225,
+                        "y": 122.2
+                    },
+                    "uuid": "18f98ed5-85a3-45d4-aa62-15ca51e0ef02"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.91,
+                        "y": 112.5
+                    },
+                    "uuid": "fce92e9c-346c-4964-9b05-b2dca76cd2ac"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R21 on F.Cu",
+                    "pos": {
+                        "x": 116.175,
+                        "y": 113.0
+                    },
+                    "uuid": "681db9f8-dfd5-4647-abef-3be7089838ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.91,
+                        "y": 112.5
+                    },
+                    "uuid": "fce92e9c-346c-4964-9b05-b2dca76cd2ac"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R17 on F.Cu",
+                    "pos": {
+                        "x": 116.175,
+                        "y": 114.8
+                    },
+                    "uuid": "2d226feb-fe93-480c-b966-cea216431da3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.91,
+                        "y": 112.5
+                    },
+                    "uuid": "fce92e9c-346c-4964-9b05-b2dca76cd2ac"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R18 on F.Cu",
+                    "pos": {
+                        "x": 116.175,
+                        "y": 116.6
+                    },
+                    "uuid": "101c97c0-0fe8-4bb3-95f6-c6441a1da12c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.409999,
+                        "y": 112.500001
+                    },
+                    "uuid": "1baab0eb-1904-4bf6-a426-1917f259bce8"
+                },
+                {
+                    "description": "Pad 1 [+3V3] of R21 on F.Cu",
+                    "pos": {
+                        "x": 116.175,
+                        "y": 113.0
+                    },
+                    "uuid": "681db9f8-dfd5-4647-abef-3be7089838ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Arc of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.41,
+                        "y": 122.5
+                    },
+                    "uuid": "c5279345-b4f5-49ed-8e3c-0e5a5758f1b5"
+                },
+                {
+                    "description": "Pad 2 [GND] of C18 on F.Cu",
+                    "pos": {
+                        "x": 116.225,
+                        "y": 122.2
+                    },
+                    "uuid": "18f98ed5-85a3-45d4-aa62-15ca51e0ef02"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

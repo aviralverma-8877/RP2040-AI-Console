@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "rp2040-retro-console")(type "KiCad")(uri "${KIPRJMOD}/rp2040-retro-console.pretty")(options "")(descr "Project footprints"))
+)
