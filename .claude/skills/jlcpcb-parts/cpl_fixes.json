@@ -4,7 +4,7 @@
   "U3": {"rot": 270, "why": "SOIC-8: +270"},
   "U5": {"rot": 270, "why": "SSOP-28: +270"},
   "U6": {"rot": 270, "why": "MSOP-10: +270"},
-  "U4": {"rot": 180, "dx": -0.29, "why": "SOT-223: +180, origin offset 0.29 mm (MIC5209 C144220 uses the same SOT-223 land pattern; re-confirm)"},
+  "U4": {"rot": 180, "why": "SOT-223-3: +180; KiCad and JLC origins are both body centre (the earlier dx -0.29 matched pins 1/3 only and was wrong). Valid for MCP1826S C638624"},
   "J2": {"rot": 90, "dx": -0.08, "why": "HDMI Molex 208658: +90, origin offset 0.08 mm"},
   "J1": {"dy": -1.57, "why": "USB-C HRO TYPE-C-31-M-12: origin offset 1.57 mm"},
   "J8": {"dx": 1.35, "dy": 3.50, "why": "USB-A Molex 67643: KiCad origin is pin 1, JLC uses body centre"},

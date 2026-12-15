@@ -1,0 +1,13 @@
+load,ref,rail,boot_A,typ_A,max_A,note
+RP2040 core (VREG_VIN),U1,+3V3,0.006,0.05098,0.06628,"252 MHz @ 1.2 V, f*V^2 scaling; max +30 % [est]"
+RP2040 USB_VDD,U1,+3V3,0.005,0.005,0.005,
+RP2040 IOVDD,U1,+3V3,0.0005,0.003,0.01,static + SPI/PIO switching; TMDS low-side current returns to the TV's AVcc [est]
+RP2040 ADC_AVDD,U1,+3V3,0.0002,0.0002,0.0002,
+W25Q128 flash,U2,+3V3,0.015,0.015,0.025,XIP read; 25 mA = DS max
+APS6404L PSRAM,U3,+3V3,0.0002,0.01,0.025,typ = 40 % access duty [est]
+microSD card,J3,+3V3,0.001,0.02,0.1,typ 20 mA reading [est]; max = default-speed limit
+FE1.1s hub,U5,+3V3,0.045,0.045,0.09,"typ = FS gamepads only, max = 4 ports HS"
+FSUSB42 mux,U6,+3V3,1e-06,1e-06,1e-06,
+HDMI +5V pin,J2,+5V,0,0.01,0.055,sink draws <= 10 mA typ [verify]; source must be able to give 55 mA
+USB-A P1 device,J8,/VBUS1,0,0.1,0.5,gamepad 100 mA typ [est]
+USB-A P2 device,J9,/VBUS2,0,0.1,0.5,gamepad 100 mA typ [est]

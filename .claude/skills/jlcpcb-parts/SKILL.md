@@ -12,7 +12,7 @@ All commands run from the repo root with `python -I`. Set `PYTHONDONTWRITEBYTECO
 ## 1. Look up LCSC numbers and stock
 ```
 python -I .claude/skills/jlcpcb-parts/scripts/lcsc_lookup.py CL10B104KB8NNNC RP2040
-python -I .claude/skills/jlcpcb-parts/scripts/lcsc_lookup.py --bom rp2040-retro-console-manufacturing/rp2040-retro-console-bom-jlc.csv --json $TEMP/lcsc.json
+python -I .claude/skills/jlcpcb-parts/scripts/lcsc_lookup.py --bom output/rp2040-retro-console-bom-jlc.csv --json $TEMP/lcsc.json
 ```
 - The script uses JLCPCB's public parts search: POST `https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList`
   with `{"keyword": MPN, "currentPage": 1, "pageSize": 25}`. Its C-numbers are the same as LCSC's.
@@ -37,8 +37,8 @@ Close KiCad first. Afterwards, check schematic/PCB parity and `git diff --stat`;
 
 ## 3. Generate the JLC BOM and CPL straight from the PCB
 ```
-python -I .claude/skills/jlcpcb-parts/scripts/bom_from_pcb.py rp2040-retro-console/rp2040-retro-console.kicad_pcb rp2040-retro-console-manufacturing/rp2040-retro-console-bom-jlc.csv --notes .claude/skills/jlcpcb-parts/lcsc_map.json
-python -I .claude/skills/jlcpcb-parts/scripts/pos_to_jlc.py rp2040-retro-console/rp2040-retro-console.kicad_pcb rp2040-retro-console-manufacturing/rp2040-retro-console-cpl-jlc.csv --fix .claude/skills/jlcpcb-parts/cpl_fixes.json
+python -I .claude/skills/jlcpcb-parts/scripts/bom_from_pcb.py rp2040-retro-console/rp2040-retro-console.kicad_pcb output/rp2040-retro-console-bom-jlc.csv --notes .claude/skills/jlcpcb-parts/lcsc_map.json
+python -I .claude/skills/jlcpcb-parts/scripts/pos_to_jlc.py rp2040-retro-console/rp2040-retro-console.kicad_pcb output/rp2040-retro-console-cpl-jlc.csv --fix .claude/skills/jlcpcb-parts/cpl_fixes.json
 ```
 - **BOM:** groups parts by Value, footprint, MPN and LCSC; skips `exclude_from_bom`; and fails if any part lacks an LCSC number.
 - **CPL:** writes `Designator, Mid X, Mid Y, Layer, Rotation`, with an mm suffix, Y negative as in KiCad's position export, and rotation 0–360. It skips `exclude_from_pos_files`.

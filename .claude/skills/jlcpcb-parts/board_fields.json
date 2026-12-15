@@ -2,7 +2,7 @@
   "_about": "Field updates for rev 1.1 (2026-12-10). Apply with: python -I .claude/skills/kicad-board-review/scripts/set_fields.py .claude/skills/jlcpcb-parts/board_fields.json rp2040-retro-console/rp2040-retro-console.kicad_sch rp2040-retro-console/rp2040-retro-console.kicad_pcb",
   "lcsc_map": "lcsc_map.json",
   "set": {
-    "U4": {"Value": "MIC5209-3.3", "MPN": "MIC5209-3.3YS-TR", "Manufacturer": "Microchip", "Datasheet": "~"},
+    "U4": {"Value": "MCP1826S-3.3", "MPN": "MCP1826S-3302E/DB", "Manufacturer": "Microchip", "Datasheet": "https://ww1.microchip.com/downloads/en/DeviceDoc/22057B.pdf", "Description": "1A LDO, fixed 3.3V, 2.3-6.0V input, SOT-223-3 (1 VIN, 2/tab GND, 3 VOUT), stable with ceramic output caps"},
     "F1": {"MPN": "1206L150THWR"},
     "J7": {"MPN": "2.54-1*3PPin", "Manufacturer": "BOOMELE"}
   },

@@ -54,7 +54,8 @@ Out of scope for this revision. Do NOT add these:
 - Ethernet or Wi-Fi (planned for rev 2).
 
 The pinout deliberately matches the "Murmulator 1" reference, so the
-existing firmware runs unmodified. DO NOT CHANGE THESE GPIO ASSIGNMENTS:
+existing firmware runs after a source rebuild with the GPIO22 USB-mux patch.
+DO NOT CHANGE THESE GPIO ASSIGNMENTS:
   GPIO2  SD_SCK    GPIO3  SD_MOSI   GPIO4  SD_MISO   GPIO5  SD_CS   (SPI0)
   GPIO6  TMDS_CK-  GPIO7  TMDS_CK+  GPIO8  TMDS_D0-  GPIO9  TMDS_D0+
   GPIO10 TMDS_D1-  GPIO11 TMDS_D1+  GPIO12 TMDS_D2-  GPIO13 TMDS_D2+
@@ -64,7 +65,7 @@ existing firmware runs unmodified. DO NOT CHANGE THESE GPIO ASSIGNMENTS:
 
 Already done in the repository (do not redo; keep these intact):
 - Every placed part has MPN, Manufacturer and LCSC fields.
-- U4's fields are set to MIC5209-3.3YS-TR (see A2). F1's MPN is
+- U4's fields are set to MCP1826S-3302E/DB (see A2). F1's MPN is
   1206L150THWR. J7 is C49257.
 - H1-H4 are excluded from the BOM and from position files.
 - The JLC BOM and CPL in rp2040-retro-console-manufacturing/ were generated
@@ -125,9 +126,14 @@ A1. FE1.1s USB hub (U5): return it to the Revision B power configuration
        - Remove the pin 20 connection to +3V3.
        - Route the two new pull-downs with short tracks.
 
-A2. 3.3 V LDO (U4): MIC5209-3.3YS-TR
-    The original AP7361C-33E-13 (C500795) is out of stock. U4's fields have
-    already been changed to MIC5209-3.3YS-TR (Microchip, LCSC C144220).
+A2. 3.3 V LDO (U4): MCP1826S-3302E/DB  [DONE 2026-12-10, fields only]
+    The original AP7361C-33E-13 (C500795) is out of stock. The MIC5209-3.3YS-TR
+    (C144220) tried next CONFLICTS with its datasheet: DS20005720 sec. 4.3 needs
+    an output cap ESR of about 1 ohm, and ceramics can oscillate. Every +3V3 cap
+    here is ceramic. U4's fields are therefore now MCP1826S-3302E/DB (Microchip,
+    LCSC C638624), 1 A, which is stable with a 1 uF ceramic output cap and has
+    the same SOT-223-3 pinout (1 VIN, 2/tab GND, 3 VOUT). The text below
+    describes the MIC5209 and is kept for history.
     - It is SOT-223, 3.3 V fixed, 500 mA, with pin 1 IN, pin 2 and tab GND,
       pin 3 OUT. That is the same pinout and footprint
       (Package_TO_SOT_SMD:SOT-223-3_TabPin2), so no copper change is
@@ -151,7 +157,8 @@ A3. USB-C receptacle (J1): shell slots must meet JLCPCB rules
     length/width ratio of 1.5, below JLC's minimum of 2.
     - Restore the stock KiCad library footprint
       Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12 (0.6 mm slots on
-      1.0 mm pads).
+      1.0 mm pads).  [DONE 2026-12-10: the 4 SH pads now match the stock
+      footprint, and the nearest via is 0.626 mm from a slot edge.]
     - Keep the position, rotation, nets and fields.
     - Check that no via is within 0.3 mm of a slot edge.
 
@@ -209,7 +216,10 @@ B2. HDMI companion chip: hot-plug, DDC/EDID, +5V protection and ESD
       datasheet recommends.
     - Hot-plug: HPD_B to J2 pin 19, HPD_A to GPIO23.
     - DDC: SCL_B/SDA_B to J2 pins 15/16; SCL_A to GPIO29 and SDA_A to GPIO24
-      (RP2040 I2C0). Use the datasheet's pull-up values on each side.
+      (RP2040 I2C0). Fit NO external pull-ups: the TPD12S016 has internal
+      pull-ups on both sides and the datasheet says it works properly with
+      no external pull-up resistors on DDC, CEC and HPD. (Its 5V supply pin
+      is named VCC5V in the datasheet.)
     - CEC: CEC_B to J2 pin 13. Leave CEC_A as the datasheet allows.
     - Decouple each supply pin per datasheet.
 
@@ -233,7 +243,10 @@ B4. USB-A gamepad port power (prevents resets when a pad is hot-plugged)
     - Move C25 (VBUS1, 22 uF) to within 5 mm of J8 pin 1. It is currently
       about 32 mm away.
     - Optional: replace F2/F3 with a current-limited, soft-start switch from
-      the Diodes AP2552/AP2553 family (AP2553W6-7, LCSC C212302).
+      the Diodes AP2552/AP2553 family. Use AP2552W6-7 (EN active LOW, to
+      match PWRJ). AP2553 (C212302) is active HIGH and would turn the ports
+      off whenever the hub enables them. RLIM 49.9 k gives about 485-573 mA.
+      Check the AP2552W6-7 LCSC code and stock.
       - U5 PWRJ (pin 25) is an active-low open-drain output and needs a 10 k
         pull-up to +3V3. Check the switch's EN polarity in its datasheet,
         and pick the variant that matches or add an inverter.
@@ -282,6 +295,9 @@ C1. Decoupling
         IOVDD 1, 10, 22, 33, 42, 49
         DVDD 23, 50
         USB_VDD 48
+      Also place ADC_AVDD 43 (100 nF), VREG_VIN 44 (C11, 1 uF) and VREG_VOUT 45
+      (C14, 1 uF) close to their pins (RP2040 datasheet 2.9.3 / 2.9.5).
+      If 2 mm with 0603 parts can't be met, use 0402 or aim for 3 mm.
       Move the existing C3-C10 and C12/C13, or add more.
     - The left-side IOVDD pins (1, 10, 22) are fed through about 95-104 mm
       of 0.2-0.4 mm track. Give them a direct +3V3 feed of at least 0.4 mm.
@@ -343,7 +359,7 @@ D1. Single source of truth
         rp2040-retro-console-for-order.kicad_dru
       Plot every output from the main project instead.
 
-D2. JLCPCB design rules
+D2. JLCPCB design rules  [DONE 2026-12-10: .kicad_dru rewritten; silk labels now 1.0 mm]
     rp2040-retro-console.kicad_dru is written for LionCircuits. Replace it
     with JLCPCB 2-layer limits:
     - Plated through-hole annular ring at least 0.18 mm.
@@ -373,7 +389,7 @@ E2. Gerbers -> rp2040-retro-console-manufacturing/gerbers/
 E3. Drill: Excellon, mm, PTH and NPTH in separate files, oval holes in G85
     alternate mode, absolute origin, into the same folder.
 E4. Zip the 9 gerbers and 2 drill files, with no subfolders, as
-    rp2040-retro-console-manufacturing/rp2040-retro-console-gerbers.zip.
+    output/rp2040-retro-console-gerbers.zip.
 E5. BOM and placement: no export is needed. The repository scripts generate
     the JLC BOM and CPL straight from the PCB fields and positions. So
     every part, including the new ones, must have correct MPN /

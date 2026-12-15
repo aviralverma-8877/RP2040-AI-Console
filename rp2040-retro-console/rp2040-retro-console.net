@@ -1,22 +1,22 @@
 (export
 	(version "E")
 	(design
-		(source "rp2040-retro-console.kicad_sch")
-		(date "2026-12-09T12:24:40")
+		(source "C:\\Users\\aviralv\\Documents\\RP2040_Retro_Console\\RP2040-AI-Console\\rp2040-retro-console\\rp2040-retro-console.kicad_sch")
+		(date "2026-12-15T00:18:44")
 		(tool "Eeschema 10.0.8")
 		(sheet
 			(number "1")
 			(name "/")
 			(tstamps "/")
 			(title_block
-				(title)
+				(title "RP2040 Retro Console")
 				(company)
-				(rev)
-				(date)
+				(rev "1.0a")
+				(date "2026-12-10")
 				(source "rp2040-retro-console.kicad_sch")
 				(comment
 					(number "1")
-					(value "")
+					(value "Rev 1.0 + JLCPCB order fixes (U4 MCP1826S, J1 stock slots, JLC DRC rules)")
 				)
 				(comment
 					(number "2")
@@ -57,15 +57,17 @@
 		(comp
 			(ref "C1")
 			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL21A106KAYNNNE")
+					(name "MPN") "CL31A106KBHNNNE")
+				(field
+					(name "LCSC") "C13585")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -79,7 +81,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL21A106KAYNNNE")
+				(value "CL31A106KBHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C13585")
 			)
 			(property
 				(name "Manufacturer")
@@ -123,15 +129,17 @@
 		(comp
 			(ref "C2")
 			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL21A106KAYNNNE")
+					(name "MPN") "CL31A106KBHNNNE")
+				(field
+					(name "LCSC") "C13585")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -145,7 +153,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL21A106KAYNNNE")
+				(value "CL31A106KBHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C13585")
 			)
 			(property
 				(name "Manufacturer")
@@ -189,15 +201,17 @@
 		(comp
 			(ref "C3")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -211,7 +225,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -255,15 +273,17 @@
 		(comp
 			(ref "C4")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -277,7 +297,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -321,15 +345,17 @@
 		(comp
 			(ref "C5")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -343,7 +369,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -387,15 +417,17 @@
 		(comp
 			(ref "C6")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -409,7 +441,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -453,15 +489,17 @@
 		(comp
 			(ref "C7")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -475,7 +513,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -519,15 +561,17 @@
 		(comp
 			(ref "C8")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -541,7 +585,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -585,15 +633,17 @@
 		(comp
 			(ref "C9")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -607,7 +657,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -651,15 +705,17 @@
 		(comp
 			(ref "C10")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -673,7 +729,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -717,15 +777,17 @@
 		(comp
 			(ref "C11")
 			(value "1uF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10A105KA8NNNC")
+					(name "MPN") "CL31B105KBHNNNE")
+				(field
+					(name "LCSC") "C1848")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -739,7 +801,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10A105KA8NNNC")
+				(value "CL31B105KBHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C1848")
 			)
 			(property
 				(name "Manufacturer")
@@ -783,15 +849,17 @@
 		(comp
 			(ref "C12")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -805,7 +873,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -849,15 +921,17 @@
 		(comp
 			(ref "C13")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -871,7 +945,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -915,15 +993,17 @@
 		(comp
 			(ref "C14")
 			(value "1uF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10A105KA8NNNC")
+					(name "MPN") "CL31B105KBHNNNE")
+				(field
+					(name "LCSC") "C1848")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -937,7 +1017,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10A105KA8NNNC")
+				(value "CL31B105KBHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C1848")
 			)
 			(property
 				(name "Manufacturer")
@@ -981,15 +1065,17 @@
 		(comp
 			(ref "C15")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1003,7 +1089,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -1047,15 +1137,17 @@
 		(comp
 			(ref "C16")
 			(value "15pF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10C150JB8NNNC")
+					(name "MPN") "CC1206JRNPO9BN150")
 				(field
-					(name "Manufacturer") "Samsung")
+					(name "LCSC") "C541476")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1069,11 +1161,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10C150JB8NNNC")
+				(value "CC1206JRNPO9BN150")
+			)
+			(property
+				(name "LCSC")
+				(value "C541476")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung")
+				(value "Yageo")
 			)
 			(property
 				(name "Sheetname")
@@ -1113,15 +1209,17 @@
 		(comp
 			(ref "C17")
 			(value "15pF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10C150JB8NNNC")
+					(name "MPN") "CC1206JRNPO9BN150")
 				(field
-					(name "Manufacturer") "Samsung")
+					(name "LCSC") "C541476")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Manufacturer") "Yageo")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1135,11 +1233,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10C150JB8NNNC")
+				(value "CC1206JRNPO9BN150")
+			)
+			(property
+				(name "LCSC")
+				(value "C541476")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Samsung")
+				(value "Yageo")
 			)
 			(property
 				(name "Sheetname")
@@ -1179,15 +1281,17 @@
 		(comp
 			(ref "C18")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1201,7 +1305,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -1245,15 +1353,17 @@
 		(comp
 			(ref "C19")
 			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL21A106KAYNNNE")
+					(name "MPN") "CL31A106KBHNNNE")
+				(field
+					(name "LCSC") "C13585")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1267,7 +1377,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL21A106KAYNNNE")
+				(value "CL31A106KBHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C13585")
 			)
 			(property
 				(name "Manufacturer")
@@ -1311,15 +1425,17 @@
 		(comp
 			(ref "C20")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1333,7 +1449,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -1377,15 +1497,17 @@
 		(comp
 			(ref "C25")
 			(value "22uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL21A226MAQNNNE")
+					(name "MPN") "CL31A226KAHNNNE")
+				(field
+					(name "LCSC") "C12891")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1399,7 +1521,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL21A226MAQNNNE")
+				(value "CL31A226KAHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C12891")
 			)
 			(property
 				(name "Manufacturer")
@@ -1443,15 +1569,17 @@
 		(comp
 			(ref "C26")
 			(value "22uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL21A226MAQNNNE")
+					(name "MPN") "CL31A226KAHNNNE")
+				(field
+					(name "LCSC") "C12891")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1465,7 +1593,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL21A226MAQNNNE")
+				(value "CL31A226KAHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C12891")
 			)
 			(property
 				(name "Manufacturer")
@@ -1509,15 +1641,17 @@
 		(comp
 			(ref "C27")
 			(value "10uF")
-			(footprint "Capacitor_SMD:C_0805_2012Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL21A106KAYNNNE")
+					(name "MPN") "CL31A106KBHNNNE")
+				(field
+					(name "LCSC") "C13585")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1531,7 +1665,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL21A106KAYNNNE")
+				(value "CL31A106KBHNNNE")
+			)
+			(property
+				(name "LCSC")
+				(value "C13585")
 			)
 			(property
 				(name "Manufacturer")
@@ -1575,15 +1713,17 @@
 		(comp
 			(ref "C28")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1597,7 +1737,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -1641,15 +1785,17 @@
 		(comp
 			(ref "C29")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor, small symbol")
 			(fields
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
+				(field
+					(name "LCSC") "C24497")
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1663,7 +1809,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Manufacturer")
@@ -1705,149 +1855,19 @@
 			)
 		)
 		(comp
-			(ref "C30")
-			(value "10uF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL10A106KP8NNNC")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL10A106KP8NNNC")
-			)
-			(property
-				(name "Sheetname")
-				(value "rp2040-retro-console")
-			)
-			(property
-				(name "Sheetfile")
-				(value "rp2040-retro-console.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "afd077d0-a795-4f84-9900-ad74ec6f06e9")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
-			(ref "C31")
-			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
-			(description "Unpolarized capacitor")
-			(fields
-				(field
-					(name "Manufacturer") "Samsung")
-				(field
-					(name "MPN") "CL10B104KB8NNNC")
-				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
-				(field
-					(name "Datasheet")
-				)
-				(field
-					(name "Description") "Unpolarized capacitor")
-			)
-			(libsource
-				(lib "Device")
-				(part "C")
-				(description "Unpolarized capacitor")
-			)
-			(property
-				(name "Manufacturer")
-				(value "Samsung")
-			)
-			(property
-				(name "MPN")
-				(value "CL10B104KB8NNNC")
-			)
-			(property
-				(name "Sheetname")
-				(value "rp2040-retro-console")
-			)
-			(property
-				(name "Sheetfile")
-				(value "rp2040-retro-console.kicad_sch")
-			)
-			(property
-				(name "ki_keywords")
-				(value "cap capacitor")
-			)
-			(property
-				(name "ki_fp_filters")
-				(value "C_*")
-			)
-			(sheetpath
-				(names "/")
-				(tstamps "/")
-			)
-			(tstamps "cb189208-5d12-4d72-947e-7bc6e9689103")
-			(units
-				(unit
-					(name "A")
-					(pins
-						(pin
-							(num "1")
-						)
-						(pin
-							(num "2")
-						)
-					)
-				)
-			)
-		)
-		(comp
 			(ref "C32")
 			(value "100nF")
-			(footprint "Capacitor_SMD:C_0603_1608Metric")
+			(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 			(description "Unpolarized capacitor")
 			(fields
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
-					(name "MPN") "CL10B104KB8NNNC")
+					(name "MPN") "CL31B104KBCNNNC")
 				(field
-					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
+					(name "LCSC") "C24497")
+				(field
+					(name "Footprint") "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1865,7 +1885,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "CL10B104KB8NNNC")
+				(value "CL31B104KBCNNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C24497")
 			)
 			(property
 				(name "Sheetname")
@@ -1905,17 +1929,19 @@
 		(comp
 			(ref "D1")
 			(value "Green")
-			(footprint "LED_SMD:LED_0603_1608Metric")
+			(footprint "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder")
 			(description "Light emitting diode")
 			(fields
 				(field
-					(name "MPN") "LTST-C191KGKT")
+					(name "MPN") "LTST-C150KGKT")
+				(field
+					(name "LCSC") "C125085")
 				(field
 					(name "Manufacturer") "Lite-On")
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
-					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
+					(name "Footprint") "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -1929,7 +1955,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "LTST-C191KGKT")
+				(value "LTST-C150KGKT")
+			)
+			(property
+				(name "LCSC")
+				(value "C125085")
 			)
 			(property
 				(name "Manufacturer")
@@ -1981,7 +2011,9 @@
 			(description "Resettable fuse, polymeric positive temperature coefficient")
 			(fields
 				(field
-					(name "MPN") "1206L150THYR")
+					(name "MPN") "1206L150THWR")
+				(field
+					(name "LCSC") "C118413")
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
@@ -1999,7 +2031,11 @@
 			)
 			(property
 				(name "MPN")
-				(value "1206L150THYR")
+				(value "1206L150THWR")
+			)
+			(property
+				(name "LCSC")
+				(value "C118413")
 			)
 			(property
 				(name "Manufacturer")
@@ -2049,6 +2085,8 @@
 				(field
 					(name "MPN") "1206L050YR")
 				(field
+					(name "LCSC") "C163512")
+				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
 					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
@@ -2066,6 +2104,10 @@
 			(property
 				(name "MPN")
 				(value "1206L050YR")
+			)
+			(property
+				(name "LCSC")
+				(value "C163512")
 			)
 			(property
 				(name "Manufacturer")
@@ -2115,6 +2157,8 @@
 				(field
 					(name "MPN") "1206L050YR")
 				(field
+					(name "LCSC") "C163512")
+				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
 					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
@@ -2132,6 +2176,10 @@
 			(property
 				(name "MPN")
 				(value "1206L050YR")
+			)
+			(property
+				(name "LCSC")
+				(value "C163512")
 			)
 			(property
 				(name "Manufacturer")
@@ -2200,6 +2248,12 @@
 				(value "rp2040-retro-console.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -2245,6 +2299,12 @@
 			(property
 				(name "Sheetfile")
 				(value "rp2040-retro-console.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
 			)
 			(property
 				(name "ki_keywords")
@@ -2294,6 +2354,12 @@
 				(value "rp2040-retro-console.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -2341,6 +2407,12 @@
 				(value "rp2040-retro-console.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
+				(name "exclude_from_pos_files")
+			)
+			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -2370,6 +2442,8 @@
 				(field
 					(name "MPN") "TYPE-C-31-M-12")
 				(field
+					(name "LCSC") "C165948")
+				(field
 					(name "Manufacturer") "HRO (Korean Hroparts)")
 				(field
 					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
@@ -2386,6 +2460,10 @@
 			(property
 				(name "MPN")
 				(value "TYPE-C-31-M-12")
+			)
+			(property
+				(name "LCSC")
+				(value "C165948")
 			)
 			(property
 				(name "Manufacturer")
@@ -2481,6 +2559,8 @@
 				(field
 					(name "MPN") "2086581001")
 				(field
+					(name "LCSC") "C916313")
+				(field
 					(name "Manufacturer") "Molex")
 				(field
 					(name "Footprint") "Connector_Video:HDMI_A_Molex_208658-1001_Horizontal")
@@ -2497,6 +2577,10 @@
 			(property
 				(name "MPN")
 				(value "2086581001")
+			)
+			(property
+				(name "LCSC")
+				(value "C916313")
 			)
 			(property
 				(name "Manufacturer")
@@ -2601,6 +2685,8 @@
 				(field
 					(name "MPN") "693072010801")
 				(field
+					(name "LCSC") "C5912397")
+				(field
 					(name "Manufacturer") "Wurth Elektronik")
 				(field
 					(name "Footprint") "Connector_Card:microSD_HC_Wuerth_693072010801")
@@ -2617,6 +2703,10 @@
 			(property
 				(name "MPN")
 				(value "693072010801")
+			)
+			(property
+				(name "LCSC")
+				(value "C5912397")
 			)
 			(property
 				(name "Manufacturer")
@@ -2685,6 +2775,12 @@
 			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
+					(name "MPN") "2.54-1*3PPin")
+				(field
+					(name "LCSC") "C49257")
+				(field
+					(name "Manufacturer") "BOOMELE")
+				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
 				(field
 					(name "Datasheet")
@@ -2696,6 +2792,18 @@
 				(lib "Connector_Generic")
 				(part "Conn_01x03")
 				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "2.54-1*3PPin")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
+			)
+			(property
+				(name "Manufacturer")
+				(value "BOOMELE")
 			)
 			(property
 				(name "Sheetname")
@@ -2745,6 +2853,8 @@
 				(field
 					(name "MPN") "67643-0910")
 				(field
+					(name "LCSC") "C2798029")
+				(field
 					(name "Manufacturer") "Molex")
 				(field
 					(name "Footprint") "Connector_USB:USB_A_Molex_67643_Horizontal")
@@ -2761,6 +2871,10 @@
 			(property
 				(name "MPN")
 				(value "67643-0910")
+			)
+			(property
+				(name "LCSC")
+				(value "C2798029")
 			)
 			(property
 				(name "Manufacturer")
@@ -2820,6 +2934,8 @@
 				(field
 					(name "MPN") "67643-0910")
 				(field
+					(name "LCSC") "C2798029")
+				(field
 					(name "Manufacturer") "Molex")
 				(field
 					(name "Footprint") "Connector_USB:USB_A_Molex_67643_Horizontal")
@@ -2836,6 +2952,10 @@
 			(property
 				(name "MPN")
 				(value "67643-0910")
+			)
+			(property
+				(name "LCSC")
+				(value "C2798029")
 			)
 			(property
 				(name "Manufacturer")
@@ -2888,15 +3008,17 @@
 		(comp
 			(ref "R1")
 			(value "5.1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-075K1L")
+					(name "MPN") "1206W4F5101T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C26033")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -2910,11 +3032,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-075K1L")
+				(value "1206W4F5101T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C26033")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -2954,15 +3080,17 @@
 		(comp
 			(ref "R2")
 			(value "5.1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-075K1L")
+					(name "MPN") "1206W4F5101T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C26033")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -2976,11 +3104,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-075K1L")
+				(value "1206W4F5101T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C26033")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3020,15 +3152,17 @@
 		(comp
 			(ref "R3")
 			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071KL")
+					(name "MPN") "1206W4F1001T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4410")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3042,11 +3176,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071KL")
+				(value "1206W4F1001T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4410")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3086,15 +3224,17 @@
 		(comp
 			(ref "R4")
 			(value "27")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0727RL")
+					(name "MPN") "1206W4F270JT5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17946")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3108,11 +3248,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0727RL")
+				(value "1206W4F270JT5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17946")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3152,15 +3296,17 @@
 		(comp
 			(ref "R5")
 			(value "27")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0727RL")
+					(name "MPN") "1206W4F270JT5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17946")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3174,11 +3320,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0727RL")
+				(value "1206W4F270JT5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17946")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3218,15 +3368,17 @@
 		(comp
 			(ref "R6")
 			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071KL")
+					(name "MPN") "1206W4F1001T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4410")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3240,11 +3392,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071KL")
+				(value "1206W4F1001T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4410")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3284,15 +3440,17 @@
 		(comp
 			(ref "R7")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3306,11 +3464,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3350,15 +3512,17 @@
 		(comp
 			(ref "R8")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3372,11 +3536,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3416,15 +3584,17 @@
 		(comp
 			(ref "R9")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3438,11 +3608,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3482,15 +3656,17 @@
 		(comp
 			(ref "R10")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3504,11 +3680,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3548,15 +3728,17 @@
 		(comp
 			(ref "R11")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3570,11 +3752,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3614,15 +3800,17 @@
 		(comp
 			(ref "R12")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3636,11 +3824,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3680,15 +3872,17 @@
 		(comp
 			(ref "R13")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3702,11 +3896,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3746,15 +3944,17 @@
 		(comp
 			(ref "R14")
 			(value "270")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07270RL")
+					(name "MPN") "1206W4F2700T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4466")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3768,11 +3968,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07270RL")
+				(value "1206W4F2700T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4466")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3812,15 +4016,17 @@
 		(comp
 			(ref "R15")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3834,11 +4040,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3878,15 +4088,17 @@
 		(comp
 			(ref "R16")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3900,11 +4112,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -3944,15 +4160,17 @@
 		(comp
 			(ref "R17")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -3966,11 +4184,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4010,15 +4232,17 @@
 		(comp
 			(ref "R18")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4032,11 +4256,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4076,15 +4304,17 @@
 		(comp
 			(ref "R19")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4098,11 +4328,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4142,15 +4376,17 @@
 		(comp
 			(ref "R20")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4164,11 +4400,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4208,15 +4448,17 @@
 		(comp
 			(ref "R21")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4230,11 +4472,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4274,15 +4520,17 @@
 		(comp
 			(ref "R22")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4296,11 +4544,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4340,15 +4592,17 @@
 		(comp
 			(ref "R27")
 			(value "1k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-071KL")
+					(name "MPN") "1206W4F1001T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C4410")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4362,11 +4616,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-071KL")
+				(value "1206W4F1001T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C4410")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4406,15 +4664,17 @@
 		(comp
 			(ref "R28")
 			(value "2.7k 1%")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-072K7L")
+					(name "MPN") "1206W4F2701T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17950")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4428,11 +4688,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-072K7L")
+				(value "1206W4F2701T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17950")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4472,15 +4736,17 @@
 		(comp
 			(ref "R29")
 			(value "10k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-0710KL")
+					(name "MPN") "1206W4F1002T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17902")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4494,11 +4760,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-0710KL")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4538,15 +4808,17 @@
 		(comp
 			(ref "R30")
 			(value "100k")
-			(footprint "Resistor_SMD:R_0603_1608Metric")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 			(description "Resistor, small symbol")
 			(fields
 				(field
-					(name "MPN") "RC0603FR-07100KL")
+					(name "MPN") "1206W4F1003T5E")
 				(field
-					(name "Manufacturer") "Yageo")
+					(name "LCSC") "C17900")
 				(field
-					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
 				(field
 					(name "Datasheet")
 				)
@@ -4560,11 +4832,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "RC0603FR-07100KL")
+				(value "1206W4F1003T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17900")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Yageo")
+				(value "UniOhm")
 			)
 			(property
 				(name "Sheetname")
@@ -4587,6 +4863,150 @@
 				(tstamps "/")
 			)
 			(tstamps "dfda5c65-fe59-420f-a688-d12b5f8552fb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R31")
+			(value "10k")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "MPN") "1206W4F1002T5E")
+				(field
+					(name "LCSC") "C17902")
+				(field
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UniOhm")
+			)
+			(property
+				(name "Sheetname")
+				(value "rp2040-retro-console")
+			)
+			(property
+				(name "Sheetfile")
+				(value "rp2040-retro-console.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b4dc4213-7272-413c-9986-37e019b8cd32")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R32")
+			(value "10k")
+			(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+			(description "Resistor, small symbol")
+			(fields
+				(field
+					(name "MPN") "1206W4F1002T5E")
+				(field
+					(name "LCSC") "C17902")
+				(field
+					(name "Manufacturer") "UniOhm")
+				(field
+					(name "Footprint") "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor, small symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "R_Small")
+				(description "Resistor, small symbol")
+			)
+			(property
+				(name "MPN")
+				(value "1206W4F1002T5E")
+			)
+			(property
+				(name "LCSC")
+				(value "C17902")
+			)
+			(property
+				(name "Manufacturer")
+				(value "UniOhm")
+			)
+			(property
+				(name "Sheetname")
+				(value "rp2040-retro-console")
+			)
+			(property
+				(name "Sheetfile")
+				(value "rp2040-retro-console.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "349dce3d-556b-4097-956c-56babfa34910")
 			(units
 				(unit
 					(name "A")
@@ -4747,6 +5167,8 @@
 				(field
 					(name "MPN") "RP2040")
 				(field
+					(name "LCSC") "C2040")
+				(field
 					(name "Manufacturer") "Raspberry Pi")
 				(field
 					(name "Footprint") "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm")
@@ -4763,6 +5185,10 @@
 			(property
 				(name "MPN")
 				(value "RP2040")
+			)
+			(property
+				(name "LCSC")
+				(value "C2040")
 			)
 			(property
 				(name "Manufacturer")
@@ -4978,6 +5404,8 @@
 				(field
 					(name "MPN") "W25Q128JVSIQ")
 				(field
+					(name "LCSC") "C97521")
+				(field
 					(name "Manufacturer") "Winbond")
 				(field
 					(name "Footprint") "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm")
@@ -4994,6 +5422,10 @@
 			(property
 				(name "MPN")
 				(value "W25Q128JVSIQ")
+			)
+			(property
+				(name "LCSC")
+				(value "C97521")
 			)
 			(property
 				(name "Manufacturer")
@@ -5062,6 +5494,8 @@
 				(field
 					(name "MPN") "APS6404L-3SQR-SN")
 				(field
+					(name "LCSC") "C5333729")
+				(field
 					(name "Manufacturer") "AP Memory")
 				(field
 					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
@@ -5078,6 +5512,10 @@
 			(property
 				(name "MPN")
 				(value "APS6404L-3SQR-SN")
+			)
+			(property
+				(name "LCSC")
+				(value "C5333729")
 			)
 			(property
 				(name "Manufacturer")
@@ -5138,21 +5576,23 @@
 		)
 		(comp
 			(ref "U4")
-			(value "AP7361C-33E")
+			(value "MCP1826S-3.3")
 			(footprint "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
-			(datasheet "https://www.diodes.com/assets/Datasheets/AP7361C.pdf")
-			(description "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+			(datasheet "https://ww1.microchip.com/downloads/en/DeviceDoc/22057B.pdf")
+			(description "1A LDO, fixed 3.3V, 2.3-6.0V input, SOT-223-3 (1 VIN, 2/tab GND, 3 VOUT), stable with ceramic output caps")
 			(fields
 				(field
-					(name "MPN") "AP7361C-33E-13")
+					(name "MPN") "MCP1826S-3302E/DB")
 				(field
-					(name "Manufacturer") "Diodes Inc.")
+					(name "LCSC") "C638624")
+				(field
+					(name "Manufacturer") "Microchip")
 				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
 				(field
-					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP7361C.pdf")
+					(name "Datasheet") "https://ww1.microchip.com/downloads/en/DeviceDoc/22057B.pdf")
 				(field
-					(name "Description") "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223")
+					(name "Description") "1A LDO, fixed 3.3V, 2.3-6.0V input, SOT-223-3 (1 VIN, 2/tab GND, 3 VOUT), stable with ceramic output caps")
 			)
 			(libsource
 				(lib "Regulator_Linear")
@@ -5161,11 +5601,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "AP7361C-33E-13")
+				(value "MCP1826S-3302E/DB")
+			)
+			(property
+				(name "LCSC")
+				(value "C638624")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Diodes Inc.")
+				(value "Microchip")
 			)
 			(property
 				(name "Sheetname")
@@ -5215,6 +5659,8 @@
 				(field
 					(name "MPN") "FE1.1s-BSOP28BCNTR")
 				(field
+					(name "LCSC") "C42383361")
+				(field
 					(name "Manufacturer") "Terminus Technology")
 				(field
 					(name "Footprint") "Package_SO:SSOP-28_3.9x9.9mm_P0.635mm")
@@ -5231,6 +5677,10 @@
 			(property
 				(name "MPN")
 				(value "FE1.1s-BSOP28BCNTR")
+			)
+			(property
+				(name "LCSC")
+				(value "C42383361")
 			)
 			(property
 				(name "Manufacturer")
@@ -5355,6 +5805,8 @@
 				(field
 					(name "MPN") "FSUSB42MUX")
 				(field
+					(name "LCSC") "C11355")
+				(field
 					(name "Manufacturer") "onsemi")
 				(field
 					(name "Footprint") "Package_SO:MSOP-10_3x3mm_P0.5mm")
@@ -5371,6 +5823,10 @@
 			(property
 				(name "MPN")
 				(value "FSUSB42MUX")
+			)
+			(property
+				(name "LCSC")
+				(value "C11355")
 			)
 			(property
 				(name "Manufacturer")
@@ -5440,6 +5896,8 @@
 				(field
 					(name "MPN") "ABM8-272-T3")
 				(field
+					(name "LCSC") "C20625731")
+				(field
 					(name "Manufacturer") "Abracon")
 				(field
 					(name "Footprint") "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
@@ -5457,6 +5915,10 @@
 			(property
 				(name "MPN")
 				(value "ABM8-272-T3")
+			)
+			(property
+				(name "LCSC")
+				(value "C20625731")
 			)
 			(property
 				(name "Manufacturer")
@@ -5513,6 +5975,8 @@
 				(field
 					(name "MPN") "ABLS-12.000MHZ-B4-T")
 				(field
+					(name "LCSC") "C596818")
+				(field
 					(name "Manufacturer") "Abracon")
 				(field
 					(name "Footprint") "Crystal:Crystal_SMD_HC49-SD")
@@ -5529,6 +5993,10 @@
 			(property
 				(name "MPN")
 				(value "ABLS-12.000MHZ-B4-T")
+			)
+			(property
+				(name "LCSC")
+				(value "C596818")
 			)
 			(property
 				(name "Manufacturer")
@@ -6858,13 +7326,13 @@
 				)
 				(pin
 					(num "12")
-					(name "VD18_O")
-					(type "power_out")
+					(name "NC")
+					(type "no_connect")
 				)
 				(pin
 					(num "13")
 					(name "VD33")
-					(type "power_in")
+					(type "passive")
 				)
 				(pin
 					(num "14")
@@ -6903,7 +7371,7 @@
 				)
 				(pin
 					(num "21")
-					(name "VD33_O")
+					(name "VD33F")
 					(type "power_in")
 				)
 				(pin
@@ -6938,8 +7406,8 @@
 				)
 				(pin
 					(num "28")
-					(name "VD18")
-					(type "power_in")
+					(name "NC")
+					(type "no_connect")
 				)
 			)
 		)
@@ -7321,7 +7789,7 @@
 				(ref "U5")
 				(pin "13")
 				(pinfunction "VD33_13")
-				(pintype "power_in")
+				(pintype "passive")
 			)
 			(node
 				(ref "U5")
@@ -7337,14 +7805,8 @@
 			)
 			(node
 				(ref "U5")
-				(pin "20")
-				(pinfunction "VDD5_20")
-				(pintype "power_in")
-			)
-			(node
-				(ref "U5")
 				(pin "21")
-				(pinfunction "VD33_O_21")
+				(pinfunction "VD33F_21")
 				(pintype "power_in")
 			)
 			(node
@@ -7998,33 +8460,6 @@
 		)
 		(net
 			(code "37")
-			(name "/VD18")
-			(class "Default")
-			(node
-				(ref "C30")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "C31")
-				(pin "1")
-				(pintype "passive")
-			)
-			(node
-				(ref "U5")
-				(pin "12")
-				(pinfunction "VD18_O_12")
-				(pintype "power_out")
-			)
-			(node
-				(ref "U5")
-				(pin "28")
-				(pinfunction "VD18_28")
-				(pintype "power_in")
-			)
-		)
-		(net
-			(code "38")
 			(name "GND")
 			(class "Power,Default")
 			(node
@@ -8119,16 +8554,6 @@
 			)
 			(node
 				(ref "C3")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C30")
-				(pin "2")
-				(pintype "passive")
-			)
-			(node
-				(ref "C31")
 				(pin "2")
 				(pintype "passive")
 			)
@@ -8302,6 +8727,16 @@
 				(pintype "passive")
 			)
 			(node
+				(ref "R31")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
 				(ref "SW1")
 				(pin "2")
 				(pinfunction "2_2")
@@ -8375,7 +8810,7 @@
 			)
 		)
 		(net
-			(code "39")
+			(code "38")
 			(name "Net-(C17-Pad1)")
 			(class "Default")
 			(node
@@ -8396,7 +8831,7 @@
 			)
 		)
 		(net
-			(code "40")
+			(code "39")
 			(name "Net-(D1-A)")
 			(class "Default")
 			(node
@@ -8412,7 +8847,7 @@
 			)
 		)
 		(net
-			(code "41")
+			(code "40")
 			(name "Net-(F1-Pad1)")
 			(class "Power,Default")
 			(node
@@ -8446,7 +8881,7 @@
 			)
 		)
 		(net
-			(code "42")
+			(code "41")
 			(name "Net-(J1-CC1)")
 			(class "Default")
 			(node
@@ -8462,7 +8897,7 @@
 			)
 		)
 		(net
-			(code "43")
+			(code "42")
 			(name "Net-(J1-CC2)")
 			(class "Default")
 			(node
@@ -8478,7 +8913,7 @@
 			)
 		)
 		(net
-			(code "44")
+			(code "43")
 			(name "Net-(R27-Pad2)")
 			(class "Default")
 			(node
@@ -8494,7 +8929,7 @@
 			)
 		)
 		(net
-			(code "45")
+			(code "44")
 			(name "Net-(U1-GPIO6)")
 			(class "Default")
 			(node
@@ -8510,7 +8945,7 @@
 			)
 		)
 		(net
-			(code "46")
+			(code "45")
 			(name "Net-(U1-GPIO7)")
 			(class "Default")
 			(node
@@ -8526,7 +8961,7 @@
 			)
 		)
 		(net
-			(code "47")
+			(code "46")
 			(name "Net-(U1-GPIO8)")
 			(class "Default")
 			(node
@@ -8542,7 +8977,7 @@
 			)
 		)
 		(net
-			(code "48")
+			(code "47")
 			(name "Net-(U1-GPIO9)")
 			(class "Default")
 			(node
@@ -8558,7 +8993,7 @@
 			)
 		)
 		(net
-			(code "49")
+			(code "48")
 			(name "Net-(U1-GPIO10)")
 			(class "Default")
 			(node
@@ -8574,7 +9009,7 @@
 			)
 		)
 		(net
-			(code "50")
+			(code "49")
 			(name "Net-(U1-GPIO11)")
 			(class "Default")
 			(node
@@ -8590,7 +9025,7 @@
 			)
 		)
 		(net
-			(code "51")
+			(code "50")
 			(name "Net-(U1-GPIO12)")
 			(class "Default")
 			(node
@@ -8606,7 +9041,7 @@
 			)
 		)
 		(net
-			(code "52")
+			(code "51")
 			(name "Net-(U1-GPIO13)")
 			(class "Default")
 			(node
@@ -8622,7 +9057,7 @@
 			)
 		)
 		(net
-			(code "53")
+			(code "52")
 			(name "Net-(U1-QSPI_SCLK)")
 			(class "Default")
 			(node
@@ -8639,7 +9074,7 @@
 			)
 		)
 		(net
-			(code "54")
+			(code "53")
 			(name "Net-(U1-QSPI_SD0)")
 			(class "Default")
 			(node
@@ -8656,7 +9091,7 @@
 			)
 		)
 		(net
-			(code "55")
+			(code "54")
 			(name "Net-(U1-QSPI_SD1)")
 			(class "Default")
 			(node
@@ -8673,7 +9108,7 @@
 			)
 		)
 		(net
-			(code "56")
+			(code "55")
 			(name "Net-(U1-QSPI_SD2)")
 			(class "Default")
 			(node
@@ -8690,7 +9125,7 @@
 			)
 		)
 		(net
-			(code "57")
+			(code "56")
 			(name "Net-(U1-QSPI_SD3)")
 			(class "Default")
 			(node
@@ -8707,7 +9142,7 @@
 			)
 		)
 		(net
-			(code "58")
+			(code "57")
 			(name "Net-(U1-USB_DM)")
 			(class "Default")
 			(node
@@ -8723,7 +9158,7 @@
 			)
 		)
 		(net
-			(code "59")
+			(code "58")
 			(name "Net-(U1-USB_DP)")
 			(class "Default")
 			(node
@@ -8739,7 +9174,7 @@
 			)
 		)
 		(net
-			(code "60")
+			(code "59")
 			(name "Net-(U1-XIN)")
 			(class "Default")
 			(node
@@ -8761,7 +9196,7 @@
 			)
 		)
 		(net
-			(code "61")
+			(code "60")
 			(name "Net-(U1-XOUT)")
 			(class "Default")
 			(node
@@ -8777,7 +9212,7 @@
 			)
 		)
 		(net
-			(code "62")
+			(code "61")
 			(name "Net-(U3-SIO2)")
 			(class "Default")
 			(node
@@ -8793,7 +9228,7 @@
 			)
 		)
 		(net
-			(code "63")
+			(code "62")
 			(name "Net-(U3-SIO3)")
 			(class "Default")
 			(node
@@ -8809,7 +9244,7 @@
 			)
 		)
 		(net
-			(code "64")
+			(code "63")
 			(name "Net-(U5-DMU)")
 			(class "Default")
 			(node
@@ -8826,7 +9261,7 @@
 			)
 		)
 		(net
-			(code "65")
+			(code "64")
 			(name "Net-(U5-DPU)")
 			(class "Default")
 			(node
@@ -8843,7 +9278,39 @@
 			)
 		)
 		(net
+			(code "65")
+			(name "Net-(U5-DRV{slash}CHRGEN)")
+			(class "Default")
+			(node
+				(ref "R31")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "22")
+				(pinfunction "DRV/CHRGEN_22")
+				(pintype "bidirectional")
+			)
+		)
+		(net
 			(code "66")
+			(name "Net-(U5-LED2{slash}JLEDEN)")
+			(class "Default")
+			(node
+				(ref "R32")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U5")
+				(pin "24")
+				(pinfunction "LED2/JLEDEN_24")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "67")
 			(name "Net-(U5-REXT)")
 			(class "Default")
 			(node
@@ -8859,7 +9326,7 @@
 			)
 		)
 		(net
-			(code "67")
+			(code "68")
 			(name "Net-(U5-XIN)")
 			(class "Default")
 			(node
@@ -8876,7 +9343,7 @@
 			)
 		)
 		(net
-			(code "68")
+			(code "69")
 			(name "Net-(U5-XOUT)")
 			(class "Default")
 			(node
@@ -8893,7 +9360,7 @@
 			)
 		)
 		(net
-			(code "69")
+			(code "70")
 			(name "Net-(U5-XRSTJ)")
 			(class "Default")
 			(node
@@ -8909,7 +9376,7 @@
 			)
 		)
 		(net
-			(code "70")
+			(code "71")
 			(name "unconnected-(J1-SBU1-PadA8)")
 			(class "Default")
 			(node
@@ -8920,7 +9387,7 @@
 			)
 		)
 		(net
-			(code "71")
+			(code "72")
 			(name "unconnected-(J1-SBU2-PadB8)")
 			(class "Default")
 			(node
@@ -8931,7 +9398,7 @@
 			)
 		)
 		(net
-			(code "72")
+			(code "73")
 			(name "unconnected-(J2-CEC-Pad13)")
 			(class "Default")
 			(node
@@ -8942,7 +9409,7 @@
 			)
 		)
 		(net
-			(code "73")
+			(code "74")
 			(name "unconnected-(J2-HPD-Pad19)")
 			(class "Default")
 			(node
@@ -8953,7 +9420,7 @@
 			)
 		)
 		(net
-			(code "74")
+			(code "75")
 			(name "unconnected-(J2-SCL-Pad15)")
 			(class "Default")
 			(node
@@ -8964,7 +9431,7 @@
 			)
 		)
 		(net
-			(code "75")
+			(code "76")
 			(name "unconnected-(J2-SDA-Pad16)")
 			(class "Default")
 			(node
@@ -8975,7 +9442,7 @@
 			)
 		)
 		(net
-			(code "76")
+			(code "77")
 			(name "unconnected-(J2-UTILITY-Pad14)")
 			(class "Default")
 			(node
@@ -8986,7 +9453,7 @@
 			)
 		)
 		(net
-			(code "77")
+			(code "78")
 			(name "unconnected-(U1-GPIO0-Pad2)")
 			(class "Default")
 			(node
@@ -8997,7 +9464,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "79")
 			(name "unconnected-(U1-GPIO1-Pad3)")
 			(class "Default")
 			(node
@@ -9008,7 +9475,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "80")
 			(name "unconnected-(U1-GPIO14-Pad17)")
 			(class "Default")
 			(node
@@ -9019,7 +9486,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "81")
 			(name "unconnected-(U1-GPIO15-Pad18)")
 			(class "Default")
 			(node
@@ -9030,7 +9497,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "82")
 			(name "unconnected-(U1-GPIO16-Pad27)")
 			(class "Default")
 			(node
@@ -9041,7 +9508,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "83")
 			(name "unconnected-(U1-GPIO17-Pad28)")
 			(class "Default")
 			(node
@@ -9052,7 +9519,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "84")
 			(name "unconnected-(U1-GPIO23-Pad35)")
 			(class "Default")
 			(node
@@ -9063,7 +9530,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "85")
 			(name "unconnected-(U1-GPIO24-Pad36)")
 			(class "Default")
 			(node
@@ -9074,7 +9541,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "86")
 			(name "unconnected-(U1-GPIO25-Pad37)")
 			(class "Default")
 			(node
@@ -9085,7 +9552,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "87")
 			(name "unconnected-(U1-GPIO26{slash}ADC0-Pad38)")
 			(class "Default")
 			(node
@@ -9096,7 +9563,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "88")
 			(name "unconnected-(U1-GPIO27{slash}ADC1-Pad39)")
 			(class "Default")
 			(node
@@ -9107,7 +9574,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "89")
 			(name "unconnected-(U1-GPIO28{slash}ADC2-Pad40)")
 			(class "Default")
 			(node
@@ -9118,7 +9585,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "90")
 			(name "unconnected-(U1-GPIO29{slash}ADC3-Pad41)")
 			(class "Default")
 			(node
@@ -9129,7 +9596,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "91")
 			(name "unconnected-(U5-DM3-Pad6)")
 			(class "Default")
 			(node
@@ -9140,7 +9607,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "92")
 			(name "unconnected-(U5-DM4-Pad4)")
 			(class "Default")
 			(node
@@ -9151,7 +9618,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "93")
 			(name "unconnected-(U5-DP3-Pad7)")
 			(class "Default")
 			(node
@@ -9162,24 +9629,13 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "94")
 			(name "unconnected-(U5-DP4-Pad5)")
 			(class "Default")
 			(node
 				(ref "U5")
 				(pin "5")
 				(pinfunction "DP4_5")
-				(pintype "bidirectional+no_connect")
-			)
-		)
-		(net
-			(code "94")
-			(name "unconnected-(U5-DRV{slash}CHRGEN-Pad22)")
-			(class "Default")
-			(node
-				(ref "U5")
-				(pin "22")
-				(pinfunction "DRV/CHRGEN_22")
 				(pintype "bidirectional+no_connect")
 			)
 		)
@@ -9196,17 +9652,28 @@
 		)
 		(net
 			(code "96")
-			(name "unconnected-(U5-LED2{slash}JLEDEN-Pad24)")
+			(name "unconnected-(U5-NC-Pad12)")
 			(class "Default")
 			(node
 				(ref "U5")
-				(pin "24")
-				(pinfunction "LED2/JLEDEN_24")
-				(pintype "bidirectional+no_connect")
+				(pin "12")
+				(pinfunction "NC_12")
+				(pintype "no_connect")
 			)
 		)
 		(net
 			(code "97")
+			(name "unconnected-(U5-NC-Pad28)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "28")
+				(pinfunction "NC_28")
+				(pintype "no_connect")
+			)
+		)
+		(net
+			(code "98")
 			(name "unconnected-(U5-PWRJ-Pad25)")
 			(class "Default")
 			(node
@@ -9217,7 +9684,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "99")
 			(name "unconnected-(U5-TESTJ{slash}EESDA-Pad27)")
 			(class "Default")
 			(node
@@ -9225,6 +9692,17 @@
 				(pin "27")
 				(pinfunction "TESTJ/EESDA_27")
 				(pintype "open_collector+no_connect")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(U5-VDD5-Pad20)")
+			(class "Default")
+			(node
+				(ref "U5")
+				(pin "20")
+				(pinfunction "VDD5_20")
+				(pintype "power_in+no_connect")
 			)
 		)
 	)

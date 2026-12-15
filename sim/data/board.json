@@ -1,0 +1,4931 @@
+{
+ "source": "rp2040-retro-console/rp2040-retro-console.kicad_sch",
+ "sha256": "92488ba8b5b461cc8cdb9b0f32006bacfda2bbdb0beb364bced003274e768811",
+ "components": {
+  "C1": {
+   "lib_id": "Device:C_Small",
+   "value": "10uF",
+   "mpn": "CL31A106KBHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31A106KBHNNNE",
+    "LCSC": "C13585",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C2": {
+   "lib_id": "Device:C_Small",
+   "value": "10uF",
+   "mpn": "CL31A106KBHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31A106KBHNNNE",
+    "LCSC": "C13585",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C3": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C4": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C5": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C6": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C7": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C8": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C9": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C10": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C11": {
+   "lib_id": "Device:C_Small",
+   "value": "1uF",
+   "mpn": "CL31B105KBHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B105KBHNNNE",
+    "LCSC": "C1848",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C12": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+1V1"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C13": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+1V1"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C14": {
+   "lib_id": "Device:C_Small",
+   "value": "1uF",
+   "mpn": "CL31B105KBHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B105KBHNNNE",
+    "LCSC": "C1848",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+1V1"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C15": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C16": {
+   "lib_id": "Device:C_Small",
+   "value": "15pF",
+   "mpn": "CC1206JRNPO9BN150",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CC1206JRNPO9BN150",
+    "LCSC": "C541476",
+    "Manufacturer": "Yageo"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-XIN)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C17": {
+   "lib_id": "Device:C_Small",
+   "value": "15pF",
+   "mpn": "CC1206JRNPO9BN150",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CC1206JRNPO9BN150",
+    "LCSC": "C541476",
+    "Manufacturer": "Yageo"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(C17-Pad1)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C18": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C19": {
+   "lib_id": "Device:C_Small",
+   "value": "10uF",
+   "mpn": "CL31A106KBHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31A106KBHNNNE",
+    "LCSC": "C13585",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C20": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C25": {
+   "lib_id": "Device:C_Small",
+   "value": "22uF",
+   "mpn": "CL31A226KAHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31A226KAHNNNE",
+    "LCSC": "C12891",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "/VBUS1"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C26": {
+   "lib_id": "Device:C_Small",
+   "value": "22uF",
+   "mpn": "CL31A226KAHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31A226KAHNNNE",
+    "LCSC": "C12891",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "/VBUS2"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C27": {
+   "lib_id": "Device:C_Small",
+   "value": "10uF",
+   "mpn": "CL31A106KBHNNNE",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31A106KBHNNNE",
+    "LCSC": "C13585",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C28": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C29": {
+   "lib_id": "Device:C_Small",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor, small symbol",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497",
+    "Manufacturer": "Samsung"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "C32": {
+   "lib_id": "Device:C",
+   "value": "100nF",
+   "mpn": "CL31B104KBCNNNC",
+   "footprint": "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder",
+   "fields": {
+    "Description": "Unpolarized capacitor",
+    "Manufacturer": "Samsung",
+    "MPN": "CL31B104KBCNNNC",
+    "LCSC": "C24497"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "D1": {
+   "lib_id": "Device:LED",
+   "value": "Green",
+   "mpn": "LTST-C150KGKT",
+   "footprint": "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Light emitting diode",
+    "MPN": "LTST-C150KGKT",
+    "LCSC": "C125085",
+    "Manufacturer": "Lite-On",
+    "Sim.Pins": "1=K 2=A"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "K",
+     "type": "passive",
+     "net": "GND"
+    },
+    "2": {
+     "name": "A",
+     "type": "passive",
+     "net": "Net-(D1-A)"
+    }
+   }
+  },
+  "F1": {
+   "lib_id": "Device:Polyfuse",
+   "value": "1.5A",
+   "mpn": "1206L150THWR",
+   "footprint": "Fuse:Fuse_1206_3216Metric",
+   "fields": {
+    "Description": "Resettable fuse, polymeric positive temperature coefficient",
+    "MPN": "1206L150THWR",
+    "LCSC": "C118413",
+    "Manufacturer": "Littelfuse"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(F1-Pad1)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "+5V"
+    }
+   }
+  },
+  "F2": {
+   "lib_id": "Device:Polyfuse",
+   "value": "500mA",
+   "mpn": "1206L050YR",
+   "footprint": "Fuse:Fuse_1206_3216Metric",
+   "fields": {
+    "Description": "Resettable fuse, polymeric positive temperature coefficient",
+    "MPN": "1206L050YR",
+    "LCSC": "C163512",
+    "Manufacturer": "Littelfuse"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/VBUS1"
+    }
+   }
+  },
+  "F3": {
+   "lib_id": "Device:Polyfuse",
+   "value": "500mA",
+   "mpn": "1206L050YR",
+   "footprint": "Fuse:Fuse_1206_3216Metric",
+   "fields": {
+    "Description": "Resettable fuse, polymeric positive temperature coefficient",
+    "MPN": "1206L050YR",
+    "LCSC": "C163512",
+    "Manufacturer": "Littelfuse"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/VBUS2"
+    }
+   }
+  },
+  "H1": {
+   "lib_id": "Mechanical:MountingHole",
+   "value": "M3",
+   "mpn": null,
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "fields": {
+    "Description": "Mounting Hole without connection"
+   },
+   "in_bom": false,
+   "on_board": true,
+   "dnp": false,
+   "pins": {}
+  },
+  "H2": {
+   "lib_id": "Mechanical:MountingHole",
+   "value": "M3",
+   "mpn": null,
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "fields": {
+    "Description": "Mounting Hole without connection"
+   },
+   "in_bom": false,
+   "on_board": true,
+   "dnp": false,
+   "pins": {}
+  },
+  "H3": {
+   "lib_id": "Mechanical:MountingHole",
+   "value": "M3",
+   "mpn": null,
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "fields": {
+    "Description": "Mounting Hole without connection"
+   },
+   "in_bom": false,
+   "on_board": true,
+   "dnp": false,
+   "pins": {}
+  },
+  "H4": {
+   "lib_id": "Mechanical:MountingHole",
+   "value": "M3",
+   "mpn": null,
+   "footprint": "MountingHole:MountingHole_3.2mm_M3",
+   "fields": {
+    "Description": "Mounting Hole without connection"
+   },
+   "in_bom": false,
+   "on_board": true,
+   "dnp": false,
+   "pins": {}
+  },
+  "J1": {
+   "lib_id": "Connector:USB_C_Receptacle_USB2.0_16P",
+   "value": "USB-C",
+   "mpn": "TYPE-C-31-M-12",
+   "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+   "fields": {
+    "Datasheet": "https://www.usb.org/sites/default/files/documents/usb_type-c.zip",
+    "Description": "USB 2.0-only 16P Type-C Receptacle connector",
+    "MPN": "TYPE-C-31-M-12",
+    "LCSC": "C165948",
+    "Manufacturer": "HRO (Korean Hroparts)"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "A1": {
+     "name": "GND",
+     "type": "passive",
+     "net": "GND"
+    },
+    "A4": {
+     "name": "VBUS",
+     "type": "passive",
+     "net": "Net-(F1-Pad1)"
+    },
+    "A5": {
+     "name": "CC1",
+     "type": "bidirectional",
+     "net": "Net-(J1-CC1)"
+    },
+    "A6": {
+     "name": "D+",
+     "type": "bidirectional",
+     "net": "/USB_DP"
+    },
+    "A7": {
+     "name": "D-",
+     "type": "bidirectional",
+     "net": "/USB_DM"
+    },
+    "A8": {
+     "name": "SBU1",
+     "type": "bidirectional",
+     "net": "unconnected-(J1-SBU1-PadA8)",
+     "no_connect": true
+    },
+    "A9": {
+     "name": "VBUS",
+     "type": "passive",
+     "net": "Net-(F1-Pad1)"
+    },
+    "A12": {
+     "name": "GND",
+     "type": "passive",
+     "net": "GND"
+    },
+    "B1": {
+     "name": "GND",
+     "type": "passive",
+     "net": "GND"
+    },
+    "B4": {
+     "name": "VBUS",
+     "type": "passive",
+     "net": "Net-(F1-Pad1)"
+    },
+    "B5": {
+     "name": "CC2",
+     "type": "bidirectional",
+     "net": "Net-(J1-CC2)"
+    },
+    "B6": {
+     "name": "D+",
+     "type": "bidirectional",
+     "net": "/USB_DP"
+    },
+    "B7": {
+     "name": "D-",
+     "type": "bidirectional",
+     "net": "/USB_DM"
+    },
+    "B8": {
+     "name": "SBU2",
+     "type": "bidirectional",
+     "net": "unconnected-(J1-SBU2-PadB8)",
+     "no_connect": true
+    },
+    "B9": {
+     "name": "VBUS",
+     "type": "passive",
+     "net": "Net-(F1-Pad1)"
+    },
+    "B12": {
+     "name": "GND",
+     "type": "passive",
+     "net": "GND"
+    },
+    "SH": {
+     "name": "SHIELD",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "J2": {
+   "lib_id": "Connector:HDMI_A",
+   "value": "HDMI_A",
+   "mpn": "2086581001",
+   "footprint": "Connector_Video:HDMI_A_Molex_208658-1001_Horizontal",
+   "fields": {
+    "Datasheet": "https://en.wikipedia.org/wiki/HDMI",
+    "Description": "HDMI type A connector",
+    "MPN": "2086581001",
+    "LCSC": "C916313",
+    "Manufacturer": "Molex"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "D2+",
+     "type": "passive",
+     "net": "/TMDS_D2_P"
+    },
+    "2": {
+     "name": "D2S",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "3": {
+     "name": "D2-",
+     "type": "passive",
+     "net": "/TMDS_D2_N"
+    },
+    "4": {
+     "name": "D1+",
+     "type": "passive",
+     "net": "/TMDS_D1_P"
+    },
+    "5": {
+     "name": "D1S",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "6": {
+     "name": "D1-",
+     "type": "passive",
+     "net": "/TMDS_D1_N"
+    },
+    "7": {
+     "name": "D0+",
+     "type": "passive",
+     "net": "/TMDS_D0_P"
+    },
+    "8": {
+     "name": "D0S",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "9": {
+     "name": "D0-",
+     "type": "passive",
+     "net": "/TMDS_D0_N"
+    },
+    "10": {
+     "name": "CK+",
+     "type": "passive",
+     "net": "/TMDS_CK_P"
+    },
+    "11": {
+     "name": "CKS",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "12": {
+     "name": "CK-",
+     "type": "passive",
+     "net": "/TMDS_CK_N"
+    },
+    "13": {
+     "name": "CEC",
+     "type": "bidirectional",
+     "net": "unconnected-(J2-CEC-Pad13)",
+     "no_connect": true
+    },
+    "14": {
+     "name": "UTILITY",
+     "type": "passive",
+     "net": "unconnected-(J2-UTILITY-Pad14)",
+     "no_connect": true
+    },
+    "15": {
+     "name": "SCL",
+     "type": "passive",
+     "net": "unconnected-(J2-SCL-Pad15)",
+     "no_connect": true
+    },
+    "16": {
+     "name": "SDA",
+     "type": "bidirectional",
+     "net": "unconnected-(J2-SDA-Pad16)",
+     "no_connect": true
+    },
+    "17": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "18": {
+     "name": "+5V",
+     "type": "power_in",
+     "net": "+5V"
+    },
+    "19": {
+     "name": "HPD",
+     "type": "passive",
+     "net": "unconnected-(J2-HPD-Pad19)",
+     "no_connect": true
+    },
+    "SH": {
+     "name": "SH",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "J3": {
+   "lib_id": "Connector:Micro_SD_Card",
+   "value": "microSD",
+   "mpn": "693072010801",
+   "footprint": "Connector_Card:microSD_HC_Wuerth_693072010801",
+   "fields": {
+    "Datasheet": "https://www.we-online.com/components/products/datasheet/693072010801.pdf",
+    "Description": "Micro SD Card Socket",
+    "MPN": "693072010801",
+    "LCSC": "C5912397",
+    "Manufacturer": "Wurth Elektronik"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "DAT2",
+     "type": "bidirectional",
+     "net": "/SD_DAT2"
+    },
+    "2": {
+     "name": "DAT3/CD",
+     "type": "bidirectional",
+     "net": "/SD_CS"
+    },
+    "3": {
+     "name": "CMD",
+     "type": "input",
+     "net": "/SD_MOSI"
+    },
+    "4": {
+     "name": "VDD",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "5": {
+     "name": "CLK",
+     "type": "input",
+     "net": "/SD_SCK"
+    },
+    "6": {
+     "name": "VSS",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "7": {
+     "name": "DAT0",
+     "type": "bidirectional",
+     "net": "/SD_MISO"
+    },
+    "8": {
+     "name": "DAT1",
+     "type": "bidirectional",
+     "net": "/SD_DAT1"
+    },
+    "SH": {
+     "name": "SHIELD",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "J7": {
+   "lib_id": "Connector_Generic:Conn_01x03",
+   "value": "SWD",
+   "mpn": "2.54-1*3PPin",
+   "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+   "fields": {
+    "MPN": "2.54-1*3PPin",
+    "LCSC": "C49257",
+    "Manufacturer": "BOOMELE",
+    "Description": "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "Pin_1",
+     "type": "passive",
+     "net": "/SWCLK"
+    },
+    "2": {
+     "name": "Pin_2",
+     "type": "passive",
+     "net": "/SWDIO"
+    },
+    "3": {
+     "name": "Pin_3",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "J8": {
+   "lib_id": "Connector:USB_A",
+   "value": "USB-A (P1)",
+   "mpn": "67643-0910",
+   "footprint": "Connector_USB:USB_A_Molex_67643_Horizontal",
+   "fields": {
+    "Datasheet": "https://www.molex.com/en-us/products/part-detail/676430910",
+    "Description": "USB 2.0 Type-A receptacle, right angle, through hole",
+    "MPN": "67643-0910",
+    "LCSC": "C2798029",
+    "Manufacturer": "Molex"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "VBUS",
+     "type": "power_in",
+     "net": "/VBUS1"
+    },
+    "2": {
+     "name": "D-",
+     "type": "bidirectional",
+     "net": "/USB1_DM_C"
+    },
+    "3": {
+     "name": "D+",
+     "type": "bidirectional",
+     "net": "/USB1_DP_C"
+    },
+    "4": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "SH": {
+     "name": "Shield",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "J9": {
+   "lib_id": "Connector:USB_A",
+   "value": "USB-A (P2)",
+   "mpn": "67643-0910",
+   "footprint": "Connector_USB:USB_A_Molex_67643_Horizontal",
+   "fields": {
+    "Datasheet": "https://www.molex.com/en-us/products/part-detail/676430910",
+    "Description": "USB 2.0 Type-A receptacle, right angle, through hole",
+    "MPN": "67643-0910",
+    "LCSC": "C2798029",
+    "Manufacturer": "Molex"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "VBUS",
+     "type": "power_in",
+     "net": "/VBUS2"
+    },
+    "2": {
+     "name": "D-",
+     "type": "bidirectional",
+     "net": "/USB2_DM_C"
+    },
+    "3": {
+     "name": "D+",
+     "type": "bidirectional",
+     "net": "/USB2_DP_C"
+    },
+    "4": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "SH": {
+     "name": "Shield",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "R1": {
+   "lib_id": "Device:R_Small",
+   "value": "5.1k",
+   "mpn": "1206W4F5101T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F5101T5E",
+    "LCSC": "C26033",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(J1-CC1)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "R2": {
+   "lib_id": "Device:R_Small",
+   "value": "5.1k",
+   "mpn": "1206W4F5101T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F5101T5E",
+    "LCSC": "C26033",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(J1-CC2)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "R3": {
+   "lib_id": "Device:R",
+   "value": "1k",
+   "mpn": "1206W4F1001T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor",
+    "MPN": "1206W4F1001T5E",
+    "LCSC": "C4410",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(D1-A)"
+    }
+   }
+  },
+  "R4": {
+   "lib_id": "Device:R_Small",
+   "value": "27",
+   "mpn": "1206W4F270JT5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F270JT5E",
+    "LCSC": "C17946",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-USB_DM)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/USB_MCU_DM"
+    }
+   }
+  },
+  "R5": {
+   "lib_id": "Device:R_Small",
+   "value": "27",
+   "mpn": "1206W4F270JT5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F270JT5E",
+    "LCSC": "C17946",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-USB_DP)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/USB_MCU_DP"
+    }
+   }
+  },
+  "R6": {
+   "lib_id": "Device:R_Small",
+   "value": "1k",
+   "mpn": "1206W4F1001T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1001T5E",
+    "LCSC": "C4410",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-XOUT)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(C17-Pad1)"
+    }
+   }
+  },
+  "R7": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO6)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_CK_N"
+    }
+   }
+  },
+  "R8": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO7)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_CK_P"
+    }
+   }
+  },
+  "R9": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO8)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_D0_N"
+    }
+   }
+  },
+  "R10": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO9)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_D0_P"
+    }
+   }
+  },
+  "R11": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO10)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_D1_N"
+    }
+   }
+  },
+  "R12": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO11)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_D1_P"
+    }
+   }
+  },
+  "R13": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO12)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_D2_N"
+    }
+   }
+  },
+  "R14": {
+   "lib_id": "Device:R_Small",
+   "value": "270",
+   "mpn": "1206W4F2700T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2700T5E",
+    "LCSC": "C4466",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U1-GPIO13)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/TMDS_D2_P"
+    }
+   }
+  },
+  "R15": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U3-SIO2)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    }
+   }
+  },
+  "R16": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U3-SIO3)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    }
+   }
+  },
+  "R17": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/SD_CS"
+    }
+   }
+  },
+  "R18": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/SD_MOSI"
+    }
+   }
+  },
+  "R19": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/SD_MISO"
+    }
+   }
+  },
+  "R20": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/SD_DAT1"
+    }
+   }
+  },
+  "R21": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/SD_DAT2"
+    }
+   }
+  },
+  "R22": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "/PSRAM_CS"
+    }
+   }
+  },
+  "R27": {
+   "lib_id": "Device:R_Small",
+   "value": "1k",
+   "mpn": "1206W4F1001T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1001T5E",
+    "LCSC": "C4410",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "/QSPI_SS"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(R27-Pad2)"
+    }
+   }
+  },
+  "R28": {
+   "lib_id": "Device:R_Small",
+   "value": "2.7k 1%",
+   "mpn": "1206W4F2701T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F2701T5E",
+    "LCSC": "C17950",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U5-REXT)"
+    }
+   }
+  },
+  "R29": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U5-XRSTJ)"
+    }
+   }
+  },
+  "R30": {
+   "lib_id": "Device:R_Small",
+   "value": "100k",
+   "mpn": "1206W4F1003T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1003T5E",
+    "LCSC": "C17900",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "/USB_SEL"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "R31": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U5-DRV{slash}CHRGEN)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "R32": {
+   "lib_id": "Device:R_Small",
+   "value": "10k",
+   "mpn": "1206W4F1002T5E",
+   "footprint": "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder",
+   "fields": {
+    "Description": "Resistor, small symbol",
+    "MPN": "1206W4F1002T5E",
+    "LCSC": "C17902",
+    "Manufacturer": "UniOhm"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "",
+     "type": "passive",
+     "net": "Net-(U5-LED2{slash}JLEDEN)"
+    },
+    "2": {
+     "name": "",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "SW1": {
+   "lib_id": "Switch:SW_Push",
+   "value": "RESET",
+   "mpn": "UK-B0240G25-SP25Y",
+   "footprint": "rp2040-retro-console:SW_SPST_USAKRO_UK-B0240G25-SP25Y",
+   "fields": {
+    "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200316/C493277_F3FD7D7F040CBA81DE5659CFDDFFED62.pdf",
+    "Description": "Push button switch, generic, two pins",
+    "MPN": "UK-B0240G25-SP25Y",
+    "LCSC": "C493277",
+    "Manufacturer": "USAKRO"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "1",
+     "type": "passive",
+     "net": "/RUN"
+    },
+    "2": {
+     "name": "2",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "SW2": {
+   "lib_id": "Switch:SW_Push",
+   "value": "BOOTSEL",
+   "mpn": "UK-B0240G25-SP25Y",
+   "footprint": "rp2040-retro-console:SW_SPST_USAKRO_UK-B0240G25-SP25Y",
+   "fields": {
+    "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200316/C493277_F3FD7D7F040CBA81DE5659CFDDFFED62.pdf",
+    "Description": "Push button switch, generic, two pins",
+    "MPN": "UK-B0240G25-SP25Y",
+    "LCSC": "C493277",
+    "Manufacturer": "USAKRO"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "1",
+     "type": "passive",
+     "net": "Net-(R27-Pad2)"
+    },
+    "2": {
+     "name": "2",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "U1": {
+   "lib_id": "MCU_RaspberryPi:RP2040",
+   "value": "RP2040",
+   "mpn": "RP2040",
+   "footprint": "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+   "fields": {
+    "Datasheet": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "Description": "A microcontroller by Raspberry Pi, Dual ARM Cortex-M0+, 133MHz, no flash, 264KB SRAM, 8 PIO state machines, VQFN-56",
+    "MPN": "RP2040",
+    "LCSC": "C2040",
+    "Manufacturer": "Raspberry Pi"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "IOVDD",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "GPIO0",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO0-Pad2)",
+     "no_connect": true
+    },
+    "3": {
+     "name": "GPIO1",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO1-Pad3)",
+     "no_connect": true
+    },
+    "4": {
+     "name": "GPIO2",
+     "type": "bidirectional",
+     "net": "/SD_SCK"
+    },
+    "5": {
+     "name": "GPIO3",
+     "type": "bidirectional",
+     "net": "/SD_MOSI"
+    },
+    "6": {
+     "name": "GPIO4",
+     "type": "bidirectional",
+     "net": "/SD_MISO"
+    },
+    "7": {
+     "name": "GPIO5",
+     "type": "bidirectional",
+     "net": "/SD_CS"
+    },
+    "8": {
+     "name": "GPIO6",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO6)"
+    },
+    "9": {
+     "name": "GPIO7",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO7)"
+    },
+    "10": {
+     "name": "IOVDD",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "11": {
+     "name": "GPIO8",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO8)"
+    },
+    "12": {
+     "name": "GPIO9",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO9)"
+    },
+    "13": {
+     "name": "GPIO10",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO10)"
+    },
+    "14": {
+     "name": "GPIO11",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO11)"
+    },
+    "15": {
+     "name": "GPIO12",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO12)"
+    },
+    "16": {
+     "name": "GPIO13",
+     "type": "bidirectional",
+     "net": "Net-(U1-GPIO13)"
+    },
+    "17": {
+     "name": "GPIO14",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO14-Pad17)",
+     "no_connect": true
+    },
+    "18": {
+     "name": "GPIO15",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO15-Pad18)",
+     "no_connect": true
+    },
+    "19": {
+     "name": "TESTEN",
+     "type": "input",
+     "net": "GND"
+    },
+    "20": {
+     "name": "XIN",
+     "type": "input",
+     "net": "Net-(U1-XIN)"
+    },
+    "21": {
+     "name": "XOUT",
+     "type": "output",
+     "net": "Net-(U1-XOUT)"
+    },
+    "22": {
+     "name": "IOVDD",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "23": {
+     "name": "DVDD",
+     "type": "power_in",
+     "net": "+1V1"
+    },
+    "24": {
+     "name": "SWCLK",
+     "type": "input",
+     "net": "/SWCLK"
+    },
+    "25": {
+     "name": "SWDIO",
+     "type": "bidirectional",
+     "net": "/SWDIO"
+    },
+    "26": {
+     "name": "RUN",
+     "type": "input",
+     "net": "/RUN"
+    },
+    "27": {
+     "name": "GPIO16",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO16-Pad27)",
+     "no_connect": true
+    },
+    "28": {
+     "name": "GPIO17",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO17-Pad28)",
+     "no_connect": true
+    },
+    "29": {
+     "name": "GPIO18",
+     "type": "bidirectional",
+     "net": "/PSRAM_CS"
+    },
+    "30": {
+     "name": "GPIO19",
+     "type": "bidirectional",
+     "net": "/PSRAM_SCK"
+    },
+    "31": {
+     "name": "GPIO20",
+     "type": "bidirectional",
+     "net": "/PSRAM_MOSI"
+    },
+    "32": {
+     "name": "GPIO21",
+     "type": "bidirectional",
+     "net": "/PSRAM_MISO"
+    },
+    "33": {
+     "name": "IOVDD",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "34": {
+     "name": "GPIO22",
+     "type": "bidirectional",
+     "net": "/USB_SEL"
+    },
+    "35": {
+     "name": "GPIO23",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO23-Pad35)",
+     "no_connect": true
+    },
+    "36": {
+     "name": "GPIO24",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO24-Pad36)",
+     "no_connect": true
+    },
+    "37": {
+     "name": "GPIO25",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO25-Pad37)",
+     "no_connect": true
+    },
+    "38": {
+     "name": "GPIO26/ADC0",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO26{slash}ADC0-Pad38)",
+     "no_connect": true
+    },
+    "39": {
+     "name": "GPIO27/ADC1",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO27{slash}ADC1-Pad39)",
+     "no_connect": true
+    },
+    "40": {
+     "name": "GPIO28/ADC2",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO28{slash}ADC2-Pad40)",
+     "no_connect": true
+    },
+    "41": {
+     "name": "GPIO29/ADC3",
+     "type": "bidirectional",
+     "net": "unconnected-(U1-GPIO29{slash}ADC3-Pad41)",
+     "no_connect": true
+    },
+    "42": {
+     "name": "IOVDD",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "43": {
+     "name": "ADC_AVDD",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "44": {
+     "name": "VREG_VIN",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "45": {
+     "name": "VREG_VOUT",
+     "type": "power_out",
+     "net": "+1V1"
+    },
+    "46": {
+     "name": "USB_DM",
+     "type": "bidirectional",
+     "net": "Net-(U1-USB_DM)"
+    },
+    "47": {
+     "name": "USB_DP",
+     "type": "bidirectional",
+     "net": "Net-(U1-USB_DP)"
+    },
+    "48": {
+     "name": "USB_VDD",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "49": {
+     "name": "IOVDD",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "50": {
+     "name": "DVDD",
+     "type": "passive",
+     "net": "+1V1"
+    },
+    "51": {
+     "name": "QSPI_SD3",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD3)"
+    },
+    "52": {
+     "name": "QSPI_SCLK",
+     "type": "output",
+     "net": "Net-(U1-QSPI_SCLK)"
+    },
+    "53": {
+     "name": "QSPI_SD0",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD0)"
+    },
+    "54": {
+     "name": "QSPI_SD2",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD2)"
+    },
+    "55": {
+     "name": "QSPI_SD1",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD1)"
+    },
+    "56": {
+     "name": "~{QSPI_SS}",
+     "type": "output",
+     "net": "/QSPI_SS"
+    },
+    "57": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    }
+   }
+  },
+  "U2": {
+   "lib_id": "Memory_Flash:W25Q128JVS",
+   "value": "W25Q128JVSIQ",
+   "mpn": "W25Q128JVSIQ",
+   "footprint": "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm",
+   "fields": {
+    "Datasheet": "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf",
+    "Description": "128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8",
+    "MPN": "W25Q128JVSIQ",
+    "LCSC": "C97521",
+    "Manufacturer": "Winbond"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "~{CS}",
+     "type": "input",
+     "net": "/QSPI_SS"
+    },
+    "2": {
+     "name": "DO/IO_{1}",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD1)"
+    },
+    "3": {
+     "name": "~{WP}/IO_{2}",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD2)"
+    },
+    "4": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "5": {
+     "name": "DI/IO_{0}",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD0)"
+    },
+    "6": {
+     "name": "CLK",
+     "type": "input",
+     "net": "Net-(U1-QSPI_SCLK)"
+    },
+    "7": {
+     "name": "~{HOLD}/~{RESET}/IO_{3}",
+     "type": "bidirectional",
+     "net": "Net-(U1-QSPI_SD3)"
+    },
+    "8": {
+     "name": "VCC",
+     "type": "power_in",
+     "net": "+3V3"
+    }
+   }
+  },
+  "U3": {
+   "lib_id": "Memory_RAM:APS6404L-3SQRx-SN",
+   "value": "APS6404L-3SQR-SN",
+   "mpn": "APS6404L-3SQR-SN",
+   "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+   "fields": {
+    "Datasheet": "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf",
+    "Description": "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)",
+    "MPN": "APS6404L-3SQR-SN",
+    "LCSC": "C5333729",
+    "Manufacturer": "AP Memory"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "~{CE}",
+     "type": "input",
+     "net": "/PSRAM_CS"
+    },
+    "2": {
+     "name": "SO/SIO1",
+     "type": "bidirectional",
+     "net": "/PSRAM_MISO"
+    },
+    "3": {
+     "name": "SIO2",
+     "type": "bidirectional",
+     "net": "Net-(U3-SIO2)"
+    },
+    "4": {
+     "name": "VSS",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "5": {
+     "name": "SI/SIO0",
+     "type": "bidirectional",
+     "net": "/PSRAM_MOSI"
+    },
+    "6": {
+     "name": "SCLK",
+     "type": "input",
+     "net": "/PSRAM_SCK"
+    },
+    "7": {
+     "name": "SIO3",
+     "type": "bidirectional",
+     "net": "Net-(U3-SIO3)"
+    },
+    "8": {
+     "name": "VDD",
+     "type": "power_in",
+     "net": "+3V3"
+    }
+   }
+  },
+  "U4": {
+   "lib_id": "Regulator_Linear:AP7361C-33E",
+   "value": "MCP1826S-3.3",
+   "mpn": "MCP1826S-3302E/DB",
+   "footprint": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+   "fields": {
+    "Datasheet": "https://ww1.microchip.com/downloads/en/DeviceDoc/22057B.pdf",
+    "Description": "1A LDO, fixed 3.3V, 2.3-6.0V input, SOT-223-3 (1 VIN, 2/tab GND, 3 VOUT), stable with ceramic output caps",
+    "MPN": "MCP1826S-3302E/DB",
+    "LCSC": "C638624",
+    "Manufacturer": "Microchip"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "VI",
+     "type": "power_in",
+     "net": "+5V"
+    },
+    "2": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "3": {
+     "name": "VO",
+     "type": "power_out",
+     "net": "+3V3"
+    }
+   }
+  },
+  "U5": {
+   "lib_id": "rp2040-retro-console-parts:FE1.1s",
+   "value": "FE1.1s",
+   "mpn": "FE1.1s-BSOP28BCNTR",
+   "footprint": "Package_SO:SSOP-28_3.9x9.9mm_P0.635mm",
+   "fields": {
+    "Datasheet": "https://datasheet.lcsc.com/datasheet/pdf/8efa8612c1a2f686a78bf25f13e77c9f.pdf",
+    "Description": "USB 2.0 4-port hub controller, SSOP-28 (Terminus FE1.1s Rev. B)",
+    "MPN": "FE1.1s-BSOP28BCNTR",
+    "LCSC": "C42383361",
+    "Manufacturer": "Terminus Technology"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "VSS",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "2": {
+     "name": "XOUT",
+     "type": "output",
+     "net": "Net-(U5-XOUT)"
+    },
+    "3": {
+     "name": "XIN",
+     "type": "input",
+     "net": "Net-(U5-XIN)"
+    },
+    "4": {
+     "name": "DM4",
+     "type": "bidirectional",
+     "net": "unconnected-(U5-DM4-Pad4)",
+     "no_connect": true
+    },
+    "5": {
+     "name": "DP4",
+     "type": "bidirectional",
+     "net": "unconnected-(U5-DP4-Pad5)",
+     "no_connect": true
+    },
+    "6": {
+     "name": "DM3",
+     "type": "bidirectional",
+     "net": "unconnected-(U5-DM3-Pad6)",
+     "no_connect": true
+    },
+    "7": {
+     "name": "DP3",
+     "type": "bidirectional",
+     "net": "unconnected-(U5-DP3-Pad7)",
+     "no_connect": true
+    },
+    "8": {
+     "name": "DM2",
+     "type": "bidirectional",
+     "net": "/USB2_DM_C"
+    },
+    "9": {
+     "name": "DP2",
+     "type": "bidirectional",
+     "net": "/USB2_DP_C"
+    },
+    "10": {
+     "name": "DM1",
+     "type": "bidirectional",
+     "net": "/USB1_DM_C"
+    },
+    "11": {
+     "name": "DP1",
+     "type": "bidirectional",
+     "net": "/USB1_DP_C"
+    },
+    "12": {
+     "name": "NC",
+     "type": "no_connect",
+     "net": "unconnected-(U5-NC-Pad12)",
+     "no_connect": true
+    },
+    "13": {
+     "name": "VD33",
+     "type": "passive",
+     "net": "+3V3"
+    },
+    "14": {
+     "name": "REXT",
+     "type": "passive",
+     "net": "Net-(U5-REXT)"
+    },
+    "15": {
+     "name": "DMU",
+     "type": "bidirectional",
+     "net": "Net-(U5-DMU)"
+    },
+    "16": {
+     "name": "DPU",
+     "type": "bidirectional",
+     "net": "Net-(U5-DPU)"
+    },
+    "17": {
+     "name": "XRSTJ",
+     "type": "input",
+     "net": "Net-(U5-XRSTJ)"
+    },
+    "18": {
+     "name": "VBUSM",
+     "type": "input",
+     "net": "+3V3"
+    },
+    "19": {
+     "name": "BUSJ",
+     "type": "input",
+     "net": "+3V3"
+    },
+    "20": {
+     "name": "VDD5",
+     "type": "power_in",
+     "net": "unconnected-(U5-VDD5-Pad20)",
+     "no_connect": true
+    },
+    "21": {
+     "name": "VD33F",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "22": {
+     "name": "DRV/CHRGEN",
+     "type": "bidirectional",
+     "net": "Net-(U5-DRV{slash}CHRGEN)"
+    },
+    "23": {
+     "name": "LED1/EESCL",
+     "type": "bidirectional",
+     "net": "unconnected-(U5-LED1{slash}EESCL-Pad23)",
+     "no_connect": true
+    },
+    "24": {
+     "name": "LED2/JLEDEN",
+     "type": "bidirectional",
+     "net": "Net-(U5-LED2{slash}JLEDEN)"
+    },
+    "25": {
+     "name": "PWRJ",
+     "type": "open_collector",
+     "net": "unconnected-(U5-PWRJ-Pad25)",
+     "no_connect": true
+    },
+    "26": {
+     "name": "OVCJ",
+     "type": "input",
+     "net": "+3V3"
+    },
+    "27": {
+     "name": "TESTJ/EESDA",
+     "type": "open_collector",
+     "net": "unconnected-(U5-TESTJ{slash}EESDA-Pad27)",
+     "no_connect": true
+    },
+    "28": {
+     "name": "NC",
+     "type": "no_connect",
+     "net": "unconnected-(U5-NC-Pad28)",
+     "no_connect": true
+    }
+   }
+  },
+  "U6": {
+   "lib_id": "rp2040-retro-console-parts:FSUSB42",
+   "value": "FSUSB42MUX",
+   "mpn": "FSUSB42MUX",
+   "footprint": "Package_SO:MSOP-10_3x3mm_P0.5mm",
+   "fields": {
+    "Datasheet": "https://www.onsemi.com/download/data-sheet/pdf/fsusb42-d.pdf",
+    "Description": "USB 2.0 high-speed DPDT switch, MSOP-10 (onsemi FSUSB42MUX)",
+    "MPN": "FSUSB42MUX",
+    "LCSC": "C11355",
+    "Manufacturer": "onsemi"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "VCC",
+     "type": "power_in",
+     "net": "+3V3"
+    },
+    "2": {
+     "name": "SEL",
+     "type": "input",
+     "net": "/USB_SEL"
+    },
+    "3": {
+     "name": "D+",
+     "type": "bidirectional",
+     "net": "/USB_MCU_DP"
+    },
+    "4": {
+     "name": "D-",
+     "type": "bidirectional",
+     "net": "/USB_MCU_DM"
+    },
+    "5": {
+     "name": "GND",
+     "type": "power_in",
+     "net": "GND"
+    },
+    "6": {
+     "name": "HSD1-",
+     "type": "bidirectional",
+     "net": "/USB_DM"
+    },
+    "7": {
+     "name": "HSD1+",
+     "type": "bidirectional",
+     "net": "/USB_DP"
+    },
+    "8": {
+     "name": "HSD2-",
+     "type": "bidirectional",
+     "net": "Net-(U5-DMU)"
+    },
+    "9": {
+     "name": "HSD2+",
+     "type": "bidirectional",
+     "net": "Net-(U5-DPU)"
+    },
+    "10": {
+     "name": "~{OE}",
+     "type": "input",
+     "net": "GND"
+    }
+   }
+  },
+  "Y1": {
+   "lib_id": "Device:Crystal_GND24",
+   "value": "12MHz",
+   "mpn": "ABM8-272-T3",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "fields": {
+    "Description": "Four pin crystal, GND on pins 2 and 4",
+    "MPN": "ABM8-272-T3",
+    "LCSC": "C20625731",
+    "Manufacturer": "Abracon"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "1",
+     "type": "passive",
+     "net": "Net-(U1-XIN)"
+    },
+    "2": {
+     "name": "G",
+     "type": "passive",
+     "net": "GND"
+    },
+    "3": {
+     "name": "3",
+     "type": "passive",
+     "net": "Net-(C17-Pad1)"
+    },
+    "4": {
+     "name": "G",
+     "type": "passive",
+     "net": "GND"
+    }
+   }
+  },
+  "Y2": {
+   "lib_id": "Device:Crystal",
+   "value": "12MHz",
+   "mpn": "ABLS-12.000MHZ-B4-T",
+   "footprint": "Crystal:Crystal_SMD_HC49-SD",
+   "fields": {
+    "Datasheet": "https://abracon.com/Resonators/ABLS.pdf",
+    "Description": "Two pin crystal",
+    "MPN": "ABLS-12.000MHZ-B4-T",
+    "LCSC": "C596818",
+    "Manufacturer": "Abracon"
+   },
+   "in_bom": true,
+   "on_board": true,
+   "dnp": false,
+   "pins": {
+    "1": {
+     "name": "1",
+     "type": "passive",
+     "net": "Net-(U5-XOUT)"
+    },
+    "2": {
+     "name": "2",
+     "type": "passive",
+     "net": "Net-(U5-XIN)"
+    }
+   }
+  }
+ },
+ "nets": {
+  "+1V1": [
+   [
+    "C12",
+    "1"
+   ],
+   [
+    "C13",
+    "1"
+   ],
+   [
+    "C14",
+    "1"
+   ],
+   [
+    "U1",
+    "23"
+   ],
+   [
+    "U1",
+    "45"
+   ],
+   [
+    "U1",
+    "50"
+   ]
+  ],
+  "+3V3": [
+   [
+    "C2",
+    "1"
+   ],
+   [
+    "C3",
+    "1"
+   ],
+   [
+    "C4",
+    "1"
+   ],
+   [
+    "C5",
+    "1"
+   ],
+   [
+    "C6",
+    "1"
+   ],
+   [
+    "C7",
+    "1"
+   ],
+   [
+    "C8",
+    "1"
+   ],
+   [
+    "C9",
+    "1"
+   ],
+   [
+    "C10",
+    "1"
+   ],
+   [
+    "C11",
+    "1"
+   ],
+   [
+    "C15",
+    "1"
+   ],
+   [
+    "C18",
+    "1"
+   ],
+   [
+    "C19",
+    "1"
+   ],
+   [
+    "C20",
+    "1"
+   ],
+   [
+    "C27",
+    "1"
+   ],
+   [
+    "C28",
+    "1"
+   ],
+   [
+    "C29",
+    "1"
+   ],
+   [
+    "C32",
+    "1"
+   ],
+   [
+    "J3",
+    "4"
+   ],
+   [
+    "R3",
+    "1"
+   ],
+   [
+    "R15",
+    "2"
+   ],
+   [
+    "R16",
+    "2"
+   ],
+   [
+    "R17",
+    "1"
+   ],
+   [
+    "R18",
+    "1"
+   ],
+   [
+    "R19",
+    "1"
+   ],
+   [
+    "R20",
+    "1"
+   ],
+   [
+    "R21",
+    "1"
+   ],
+   [
+    "R22",
+    "1"
+   ],
+   [
+    "R29",
+    "1"
+   ],
+   [
+    "U1",
+    "1"
+   ],
+   [
+    "U1",
+    "10"
+   ],
+   [
+    "U1",
+    "22"
+   ],
+   [
+    "U1",
+    "33"
+   ],
+   [
+    "U1",
+    "42"
+   ],
+   [
+    "U1",
+    "43"
+   ],
+   [
+    "U1",
+    "44"
+   ],
+   [
+    "U1",
+    "48"
+   ],
+   [
+    "U1",
+    "49"
+   ],
+   [
+    "U2",
+    "8"
+   ],
+   [
+    "U3",
+    "8"
+   ],
+   [
+    "U4",
+    "3"
+   ],
+   [
+    "U5",
+    "13"
+   ],
+   [
+    "U5",
+    "18"
+   ],
+   [
+    "U5",
+    "19"
+   ],
+   [
+    "U5",
+    "21"
+   ],
+   [
+    "U5",
+    "26"
+   ],
+   [
+    "U6",
+    "1"
+   ]
+  ],
+  "+5V": [
+   [
+    "C1",
+    "1"
+   ],
+   [
+    "F1",
+    "2"
+   ],
+   [
+    "F2",
+    "1"
+   ],
+   [
+    "F3",
+    "1"
+   ],
+   [
+    "J2",
+    "18"
+   ],
+   [
+    "U4",
+    "1"
+   ]
+  ],
+  "/PSRAM_CS": [
+   [
+    "R22",
+    "2"
+   ],
+   [
+    "U1",
+    "29"
+   ],
+   [
+    "U3",
+    "1"
+   ]
+  ],
+  "/PSRAM_MISO": [
+   [
+    "U1",
+    "32"
+   ],
+   [
+    "U3",
+    "2"
+   ]
+  ],
+  "/PSRAM_MOSI": [
+   [
+    "U1",
+    "31"
+   ],
+   [
+    "U3",
+    "5"
+   ]
+  ],
+  "/PSRAM_SCK": [
+   [
+    "U1",
+    "30"
+   ],
+   [
+    "U3",
+    "6"
+   ]
+  ],
+  "/QSPI_SS": [
+   [
+    "R27",
+    "1"
+   ],
+   [
+    "U1",
+    "56"
+   ],
+   [
+    "U2",
+    "1"
+   ]
+  ],
+  "/RUN": [
+   [
+    "SW1",
+    "1"
+   ],
+   [
+    "U1",
+    "26"
+   ]
+  ],
+  "/SD_CS": [
+   [
+    "J3",
+    "2"
+   ],
+   [
+    "R17",
+    "2"
+   ],
+   [
+    "U1",
+    "7"
+   ]
+  ],
+  "/SD_DAT1": [
+   [
+    "J3",
+    "8"
+   ],
+   [
+    "R20",
+    "2"
+   ]
+  ],
+  "/SD_DAT2": [
+   [
+    "J3",
+    "1"
+   ],
+   [
+    "R21",
+    "2"
+   ]
+  ],
+  "/SD_MISO": [
+   [
+    "J3",
+    "7"
+   ],
+   [
+    "R19",
+    "2"
+   ],
+   [
+    "U1",
+    "6"
+   ]
+  ],
+  "/SD_MOSI": [
+   [
+    "J3",
+    "3"
+   ],
+   [
+    "R18",
+    "2"
+   ],
+   [
+    "U1",
+    "5"
+   ]
+  ],
+  "/SD_SCK": [
+   [
+    "J3",
+    "5"
+   ],
+   [
+    "U1",
+    "4"
+   ]
+  ],
+  "/SWCLK": [
+   [
+    "J7",
+    "1"
+   ],
+   [
+    "U1",
+    "24"
+   ]
+  ],
+  "/SWDIO": [
+   [
+    "J7",
+    "2"
+   ],
+   [
+    "U1",
+    "25"
+   ]
+  ],
+  "/TMDS_CK_N": [
+   [
+    "J2",
+    "12"
+   ],
+   [
+    "R7",
+    "2"
+   ]
+  ],
+  "/TMDS_CK_P": [
+   [
+    "J2",
+    "10"
+   ],
+   [
+    "R8",
+    "2"
+   ]
+  ],
+  "/TMDS_D0_N": [
+   [
+    "J2",
+    "9"
+   ],
+   [
+    "R9",
+    "2"
+   ]
+  ],
+  "/TMDS_D0_P": [
+   [
+    "J2",
+    "7"
+   ],
+   [
+    "R10",
+    "2"
+   ]
+  ],
+  "/TMDS_D1_N": [
+   [
+    "J2",
+    "6"
+   ],
+   [
+    "R11",
+    "2"
+   ]
+  ],
+  "/TMDS_D1_P": [
+   [
+    "J2",
+    "4"
+   ],
+   [
+    "R12",
+    "2"
+   ]
+  ],
+  "/TMDS_D2_N": [
+   [
+    "J2",
+    "3"
+   ],
+   [
+    "R13",
+    "2"
+   ]
+  ],
+  "/TMDS_D2_P": [
+   [
+    "J2",
+    "1"
+   ],
+   [
+    "R14",
+    "2"
+   ]
+  ],
+  "/USB1_DM_C": [
+   [
+    "J8",
+    "2"
+   ],
+   [
+    "U5",
+    "10"
+   ]
+  ],
+  "/USB1_DP_C": [
+   [
+    "J8",
+    "3"
+   ],
+   [
+    "U5",
+    "11"
+   ]
+  ],
+  "/USB2_DM_C": [
+   [
+    "J9",
+    "2"
+   ],
+   [
+    "U5",
+    "8"
+   ]
+  ],
+  "/USB2_DP_C": [
+   [
+    "J9",
+    "3"
+   ],
+   [
+    "U5",
+    "9"
+   ]
+  ],
+  "/USB_DM": [
+   [
+    "J1",
+    "A7"
+   ],
+   [
+    "J1",
+    "B7"
+   ],
+   [
+    "U6",
+    "6"
+   ]
+  ],
+  "/USB_DP": [
+   [
+    "J1",
+    "A6"
+   ],
+   [
+    "J1",
+    "B6"
+   ],
+   [
+    "U6",
+    "7"
+   ]
+  ],
+  "/USB_MCU_DM": [
+   [
+    "R4",
+    "2"
+   ],
+   [
+    "U6",
+    "4"
+   ]
+  ],
+  "/USB_MCU_DP": [
+   [
+    "R5",
+    "2"
+   ],
+   [
+    "U6",
+    "3"
+   ]
+  ],
+  "/USB_SEL": [
+   [
+    "R30",
+    "1"
+   ],
+   [
+    "U1",
+    "34"
+   ],
+   [
+    "U6",
+    "2"
+   ]
+  ],
+  "/VBUS1": [
+   [
+    "C25",
+    "1"
+   ],
+   [
+    "F2",
+    "2"
+   ],
+   [
+    "J8",
+    "1"
+   ]
+  ],
+  "/VBUS2": [
+   [
+    "C26",
+    "1"
+   ],
+   [
+    "F3",
+    "2"
+   ],
+   [
+    "J9",
+    "1"
+   ]
+  ],
+  "GND": [
+   [
+    "C1",
+    "2"
+   ],
+   [
+    "C2",
+    "2"
+   ],
+   [
+    "C3",
+    "2"
+   ],
+   [
+    "C4",
+    "2"
+   ],
+   [
+    "C5",
+    "2"
+   ],
+   [
+    "C6",
+    "2"
+   ],
+   [
+    "C7",
+    "2"
+   ],
+   [
+    "C8",
+    "2"
+   ],
+   [
+    "C9",
+    "2"
+   ],
+   [
+    "C10",
+    "2"
+   ],
+   [
+    "C11",
+    "2"
+   ],
+   [
+    "C12",
+    "2"
+   ],
+   [
+    "C13",
+    "2"
+   ],
+   [
+    "C14",
+    "2"
+   ],
+   [
+    "C15",
+    "2"
+   ],
+   [
+    "C16",
+    "2"
+   ],
+   [
+    "C17",
+    "2"
+   ],
+   [
+    "C18",
+    "2"
+   ],
+   [
+    "C19",
+    "2"
+   ],
+   [
+    "C20",
+    "2"
+   ],
+   [
+    "C25",
+    "2"
+   ],
+   [
+    "C26",
+    "2"
+   ],
+   [
+    "C27",
+    "2"
+   ],
+   [
+    "C28",
+    "2"
+   ],
+   [
+    "C29",
+    "2"
+   ],
+   [
+    "C32",
+    "2"
+   ],
+   [
+    "D1",
+    "1"
+   ],
+   [
+    "J1",
+    "A1"
+   ],
+   [
+    "J1",
+    "A12"
+   ],
+   [
+    "J1",
+    "B1"
+   ],
+   [
+    "J1",
+    "B12"
+   ],
+   [
+    "J1",
+    "SH"
+   ],
+   [
+    "J2",
+    "2"
+   ],
+   [
+    "J2",
+    "5"
+   ],
+   [
+    "J2",
+    "8"
+   ],
+   [
+    "J2",
+    "11"
+   ],
+   [
+    "J2",
+    "17"
+   ],
+   [
+    "J2",
+    "SH"
+   ],
+   [
+    "J3",
+    "6"
+   ],
+   [
+    "J3",
+    "SH"
+   ],
+   [
+    "J7",
+    "3"
+   ],
+   [
+    "J8",
+    "4"
+   ],
+   [
+    "J8",
+    "SH"
+   ],
+   [
+    "J9",
+    "4"
+   ],
+   [
+    "J9",
+    "SH"
+   ],
+   [
+    "R1",
+    "2"
+   ],
+   [
+    "R2",
+    "2"
+   ],
+   [
+    "R28",
+    "1"
+   ],
+   [
+    "R30",
+    "2"
+   ],
+   [
+    "R31",
+    "2"
+   ],
+   [
+    "R32",
+    "2"
+   ],
+   [
+    "SW1",
+    "2"
+   ],
+   [
+    "SW2",
+    "2"
+   ],
+   [
+    "U1",
+    "19"
+   ],
+   [
+    "U1",
+    "57"
+   ],
+   [
+    "U2",
+    "4"
+   ],
+   [
+    "U3",
+    "4"
+   ],
+   [
+    "U4",
+    "2"
+   ],
+   [
+    "U5",
+    "1"
+   ],
+   [
+    "U6",
+    "5"
+   ],
+   [
+    "U6",
+    "10"
+   ],
+   [
+    "Y1",
+    "2"
+   ],
+   [
+    "Y1",
+    "4"
+   ]
+  ],
+  "Net-(C17-Pad1)": [
+   [
+    "C17",
+    "1"
+   ],
+   [
+    "R6",
+    "2"
+   ],
+   [
+    "Y1",
+    "3"
+   ]
+  ],
+  "Net-(D1-A)": [
+   [
+    "D1",
+    "2"
+   ],
+   [
+    "R3",
+    "2"
+   ]
+  ],
+  "Net-(F1-Pad1)": [
+   [
+    "F1",
+    "1"
+   ],
+   [
+    "J1",
+    "A4"
+   ],
+   [
+    "J1",
+    "A9"
+   ],
+   [
+    "J1",
+    "B4"
+   ],
+   [
+    "J1",
+    "B9"
+   ]
+  ],
+  "Net-(J1-CC1)": [
+   [
+    "J1",
+    "A5"
+   ],
+   [
+    "R1",
+    "1"
+   ]
+  ],
+  "Net-(J1-CC2)": [
+   [
+    "J1",
+    "B5"
+   ],
+   [
+    "R2",
+    "1"
+   ]
+  ],
+  "Net-(R27-Pad2)": [
+   [
+    "R27",
+    "2"
+   ],
+   [
+    "SW2",
+    "1"
+   ]
+  ],
+  "Net-(U1-GPIO6)": [
+   [
+    "R7",
+    "1"
+   ],
+   [
+    "U1",
+    "8"
+   ]
+  ],
+  "Net-(U1-GPIO7)": [
+   [
+    "R8",
+    "1"
+   ],
+   [
+    "U1",
+    "9"
+   ]
+  ],
+  "Net-(U1-GPIO8)": [
+   [
+    "R9",
+    "1"
+   ],
+   [
+    "U1",
+    "11"
+   ]
+  ],
+  "Net-(U1-GPIO9)": [
+   [
+    "R10",
+    "1"
+   ],
+   [
+    "U1",
+    "12"
+   ]
+  ],
+  "Net-(U1-GPIO10)": [
+   [
+    "R11",
+    "1"
+   ],
+   [
+    "U1",
+    "13"
+   ]
+  ],
+  "Net-(U1-GPIO11)": [
+   [
+    "R12",
+    "1"
+   ],
+   [
+    "U1",
+    "14"
+   ]
+  ],
+  "Net-(U1-GPIO12)": [
+   [
+    "R13",
+    "1"
+   ],
+   [
+    "U1",
+    "15"
+   ]
+  ],
+  "Net-(U1-GPIO13)": [
+   [
+    "R14",
+    "1"
+   ],
+   [
+    "U1",
+    "16"
+   ]
+  ],
+  "Net-(U1-QSPI_SCLK)": [
+   [
+    "U1",
+    "52"
+   ],
+   [
+    "U2",
+    "6"
+   ]
+  ],
+  "Net-(U1-QSPI_SD0)": [
+   [
+    "U1",
+    "53"
+   ],
+   [
+    "U2",
+    "5"
+   ]
+  ],
+  "Net-(U1-QSPI_SD1)": [
+   [
+    "U1",
+    "55"
+   ],
+   [
+    "U2",
+    "2"
+   ]
+  ],
+  "Net-(U1-QSPI_SD2)": [
+   [
+    "U1",
+    "54"
+   ],
+   [
+    "U2",
+    "3"
+   ]
+  ],
+  "Net-(U1-QSPI_SD3)": [
+   [
+    "U1",
+    "51"
+   ],
+   [
+    "U2",
+    "7"
+   ]
+  ],
+  "Net-(U1-USB_DM)": [
+   [
+    "R4",
+    "1"
+   ],
+   [
+    "U1",
+    "46"
+   ]
+  ],
+  "Net-(U1-USB_DP)": [
+   [
+    "R5",
+    "1"
+   ],
+   [
+    "U1",
+    "47"
+   ]
+  ],
+  "Net-(U1-XIN)": [
+   [
+    "C16",
+    "1"
+   ],
+   [
+    "U1",
+    "20"
+   ],
+   [
+    "Y1",
+    "1"
+   ]
+  ],
+  "Net-(U1-XOUT)": [
+   [
+    "R6",
+    "1"
+   ],
+   [
+    "U1",
+    "21"
+   ]
+  ],
+  "Net-(U3-SIO2)": [
+   [
+    "R15",
+    "1"
+   ],
+   [
+    "U3",
+    "3"
+   ]
+  ],
+  "Net-(U3-SIO3)": [
+   [
+    "R16",
+    "1"
+   ],
+   [
+    "U3",
+    "7"
+   ]
+  ],
+  "Net-(U5-DMU)": [
+   [
+    "U5",
+    "15"
+   ],
+   [
+    "U6",
+    "8"
+   ]
+  ],
+  "Net-(U5-DPU)": [
+   [
+    "U5",
+    "16"
+   ],
+   [
+    "U6",
+    "9"
+   ]
+  ],
+  "Net-(U5-DRV{slash}CHRGEN)": [
+   [
+    "R31",
+    "1"
+   ],
+   [
+    "U5",
+    "22"
+   ]
+  ],
+  "Net-(U5-LED2{slash}JLEDEN)": [
+   [
+    "R32",
+    "1"
+   ],
+   [
+    "U5",
+    "24"
+   ]
+  ],
+  "Net-(U5-REXT)": [
+   [
+    "R28",
+    "2"
+   ],
+   [
+    "U5",
+    "14"
+   ]
+  ],
+  "Net-(U5-XIN)": [
+   [
+    "U5",
+    "3"
+   ],
+   [
+    "Y2",
+    "2"
+   ]
+  ],
+  "Net-(U5-XOUT)": [
+   [
+    "U5",
+    "2"
+   ],
+   [
+    "Y2",
+    "1"
+   ]
+  ],
+  "Net-(U5-XRSTJ)": [
+   [
+    "R29",
+    "2"
+   ],
+   [
+    "U5",
+    "17"
+   ]
+  ],
+  "unconnected-(J1-SBU1-PadA8)": [
+   [
+    "J1",
+    "A8"
+   ]
+  ],
+  "unconnected-(J1-SBU2-PadB8)": [
+   [
+    "J1",
+    "B8"
+   ]
+  ],
+  "unconnected-(J2-CEC-Pad13)": [
+   [
+    "J2",
+    "13"
+   ]
+  ],
+  "unconnected-(J2-HPD-Pad19)": [
+   [
+    "J2",
+    "19"
+   ]
+  ],
+  "unconnected-(J2-SCL-Pad15)": [
+   [
+    "J2",
+    "15"
+   ]
+  ],
+  "unconnected-(J2-SDA-Pad16)": [
+   [
+    "J2",
+    "16"
+   ]
+  ],
+  "unconnected-(J2-UTILITY-Pad14)": [
+   [
+    "J2",
+    "14"
+   ]
+  ],
+  "unconnected-(U1-GPIO0-Pad2)": [
+   [
+    "U1",
+    "2"
+   ]
+  ],
+  "unconnected-(U1-GPIO1-Pad3)": [
+   [
+    "U1",
+    "3"
+   ]
+  ],
+  "unconnected-(U1-GPIO14-Pad17)": [
+   [
+    "U1",
+    "17"
+   ]
+  ],
+  "unconnected-(U1-GPIO15-Pad18)": [
+   [
+    "U1",
+    "18"
+   ]
+  ],
+  "unconnected-(U1-GPIO16-Pad27)": [
+   [
+    "U1",
+    "27"
+   ]
+  ],
+  "unconnected-(U1-GPIO17-Pad28)": [
+   [
+    "U1",
+    "28"
+   ]
+  ],
+  "unconnected-(U1-GPIO23-Pad35)": [
+   [
+    "U1",
+    "35"
+   ]
+  ],
+  "unconnected-(U1-GPIO24-Pad36)": [
+   [
+    "U1",
+    "36"
+   ]
+  ],
+  "unconnected-(U1-GPIO25-Pad37)": [
+   [
+    "U1",
+    "37"
+   ]
+  ],
+  "unconnected-(U1-GPIO26{slash}ADC0-Pad38)": [
+   [
+    "U1",
+    "38"
+   ]
+  ],
+  "unconnected-(U1-GPIO27{slash}ADC1-Pad39)": [
+   [
+    "U1",
+    "39"
+   ]
+  ],
+  "unconnected-(U1-GPIO28{slash}ADC2-Pad40)": [
+   [
+    "U1",
+    "40"
+   ]
+  ],
+  "unconnected-(U1-GPIO29{slash}ADC3-Pad41)": [
+   [
+    "U1",
+    "41"
+   ]
+  ],
+  "unconnected-(U5-DM3-Pad6)": [
+   [
+    "U5",
+    "6"
+   ]
+  ],
+  "unconnected-(U5-DM4-Pad4)": [
+   [
+    "U5",
+    "4"
+   ]
+  ],
+  "unconnected-(U5-DP3-Pad7)": [
+   [
+    "U5",
+    "7"
+   ]
+  ],
+  "unconnected-(U5-DP4-Pad5)": [
+   [
+    "U5",
+    "5"
+   ]
+  ],
+  "unconnected-(U5-LED1{slash}EESCL-Pad23)": [
+   [
+    "U5",
+    "23"
+   ]
+  ],
+  "unconnected-(U5-NC-Pad12)": [
+   [
+    "U5",
+    "12"
+   ]
+  ],
+  "unconnected-(U5-NC-Pad28)": [
+   [
+    "U5",
+    "28"
+   ]
+  ],
+  "unconnected-(U5-PWRJ-Pad25)": [
+   [
+    "U5",
+    "25"
+   ]
+  ],
+  "unconnected-(U5-TESTJ{slash}EESDA-Pad27)": [
+   [
+    "U5",
+    "27"
+   ]
+  ],
+  "unconnected-(U5-VDD5-Pad20)": [
+   [
+    "U5",
+    "20"
+   ]
+  ]
+ },
+ "net_info": {
+  "+1V1": {
+   "labels": [
+    "+1V1"
+   ],
+   "power": true,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "+3V3": {
+   "labels": [
+    "+3V3"
+   ],
+   "power": true,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "+5V": {
+   "labels": [
+    "+5V"
+   ],
+   "power": true,
+   "pwr_flag": true,
+   "no_connect": false
+  },
+  "/PSRAM_CS": {
+   "labels": [
+    "/PSRAM_CS"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/PSRAM_MISO": {
+   "labels": [
+    "/PSRAM_MISO"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/PSRAM_MOSI": {
+   "labels": [
+    "/PSRAM_MOSI"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/PSRAM_SCK": {
+   "labels": [
+    "/PSRAM_SCK"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/QSPI_SS": {
+   "labels": [
+    "/QSPI_SS"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/RUN": {
+   "labels": [
+    "/RUN"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SD_CS": {
+   "labels": [
+    "/SD_CS"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SD_DAT1": {
+   "labels": [
+    "/SD_DAT1"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SD_DAT2": {
+   "labels": [
+    "/SD_DAT2"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SD_MISO": {
+   "labels": [
+    "/SD_MISO"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SD_MOSI": {
+   "labels": [
+    "/SD_MOSI"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SD_SCK": {
+   "labels": [
+    "/SD_SCK"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SWCLK": {
+   "labels": [
+    "/SWCLK"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/SWDIO": {
+   "labels": [
+    "/SWDIO"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_CK_N": {
+   "labels": [
+    "/TMDS_CK_N"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_CK_P": {
+   "labels": [
+    "/TMDS_CK_P"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_D0_N": {
+   "labels": [
+    "/TMDS_D0_N"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_D0_P": {
+   "labels": [
+    "/TMDS_D0_P"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_D1_N": {
+   "labels": [
+    "/TMDS_D1_N"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_D1_P": {
+   "labels": [
+    "/TMDS_D1_P"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_D2_N": {
+   "labels": [
+    "/TMDS_D2_N"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/TMDS_D2_P": {
+   "labels": [
+    "/TMDS_D2_P"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB1_DM_C": {
+   "labels": [
+    "/USB1_DM_C"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB1_DP_C": {
+   "labels": [
+    "/USB1_DP_C"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB2_DM_C": {
+   "labels": [
+    "/USB2_DM_C"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB2_DP_C": {
+   "labels": [
+    "/USB2_DP_C"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB_DM": {
+   "labels": [
+    "/USB_DM"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB_DP": {
+   "labels": [
+    "/USB_DP"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB_MCU_DM": {
+   "labels": [
+    "/USB_MCU_DM"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB_MCU_DP": {
+   "labels": [
+    "/USB_MCU_DP"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/USB_SEL": {
+   "labels": [
+    "/USB_SEL"
+   ],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "/VBUS1": {
+   "labels": [
+    "/VBUS1"
+   ],
+   "power": false,
+   "pwr_flag": true,
+   "no_connect": false
+  },
+  "/VBUS2": {
+   "labels": [
+    "/VBUS2"
+   ],
+   "power": false,
+   "pwr_flag": true,
+   "no_connect": false
+  },
+  "GND": {
+   "labels": [
+    "GND"
+   ],
+   "power": true,
+   "pwr_flag": true,
+   "no_connect": false
+  },
+  "Net-(C17-Pad1)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(D1-A)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(F1-Pad1)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(J1-CC1)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(J1-CC2)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(R27-Pad2)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO6)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO7)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO8)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO9)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO10)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO11)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO12)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-GPIO13)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-QSPI_SCLK)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-QSPI_SD0)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-QSPI_SD1)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-QSPI_SD2)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-QSPI_SD3)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-USB_DM)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-USB_DP)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-XIN)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U1-XOUT)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U3-SIO2)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U3-SIO3)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-DMU)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-DPU)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-DRV{slash}CHRGEN)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-LED2{slash}JLEDEN)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-REXT)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-XIN)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-XOUT)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "Net-(U5-XRSTJ)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": false
+  },
+  "unconnected-(J1-SBU1-PadA8)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(J1-SBU2-PadB8)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(J2-CEC-Pad13)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(J2-HPD-Pad19)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(J2-SCL-Pad15)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(J2-SDA-Pad16)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(J2-UTILITY-Pad14)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO0-Pad2)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO1-Pad3)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO14-Pad17)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO15-Pad18)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO16-Pad27)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO17-Pad28)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO23-Pad35)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO24-Pad36)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO25-Pad37)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO26{slash}ADC0-Pad38)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO27{slash}ADC1-Pad39)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO28{slash}ADC2-Pad40)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U1-GPIO29{slash}ADC3-Pad41)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-DM3-Pad6)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-DM4-Pad4)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-DP3-Pad7)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-DP4-Pad5)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-LED1{slash}EESCL-Pad23)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-NC-Pad12)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-NC-Pad28)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-PWRJ-Pad25)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-TESTJ{slash}EESDA-Pad27)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  },
+  "unconnected-(U5-VDD5-Pad20)": {
+   "labels": [],
+   "power": false,
+   "pwr_flag": false,
+   "no_connect": true
+  }
+ },
+ "warnings": []
+}

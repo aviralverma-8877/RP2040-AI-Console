@@ -1,0 +1,222 @@
+scenario,status,check,detail
+power_up,PASS,source detects Rd and enables VBUS,"0.0001005 (limit Rd 5.1k on CC); CC1 0.941 V, sink reads '1.5A'"
+power_up,PASS,sink reads the advertised current from CC,1.5A (limit 1.5A); Type-C Table 4-36 vRd windows
+power_up,PASS,inrush peak current vs F1 I_trip,1.183 (limit 3); VBUS rise 1 ms + U4 soft start 100 us
+power_up,FAIL,inrush charge into board caps (C*V) vs USB 2.0 10 uF x 5 V,0.0002555 (limit 5e-05); = 51.1 uF equivalent at 5 V; USB 2.0 sec 7.2.4.1 limit (compliance; chargers tolerate more)
+power_up,PASS,+3V3 reaches USB_VDD_min after VBUS on,0.0006506 (limit 0.01); 10-90 % rise 137 us
+power_up,PASS,+3V3 start-up overshoot,3.326 (limit 3.382)
+power_up,PASS,+3V3 ramp monotonic (largest dip),0.02859 (limit 0.05)
+power_up,PASS,RP2040 RUN released (V > VIH),"0.0005332 (limit 0.01); internal pull-up only, no RUN RC on the board; POR on DVDD"
+power_up,PASS,RUN stays high after release (no reset glitch),2.021 (limit 0.8); includes the load steps
+power_up,PASS,+3V3 min at RP2040 pads during load steps,3.279 (limit 3.135); step boot -> max load in 1 us
+power_up,PASS,+3V3 overshoot on load release,3.303 (limit 3.382)
+power_up,PASS,U4 headroom during load steps (VIN-VOUT-Vdrop_max),1.345 (limit 0); +5V at U4 min 4.771 V
+power_up,PASS,J8 VBUS droop when J9 device plugged,0.1055 (limit 0.33); USB 2.0 sec 7.2.4.2 droop limit 330 mV
+power_up,PASS,F1 not tripped during power-up,23 (limit 125); PTC temperature at end 23.0 C
+power_up,PASS,F2 not tripped during power-up,23 (limit 125); PTC temperature at end 23.0 C
+power_up,PASS,F3 not tripped during power-up,23 (limit 125); PTC temperature at end 23.0 C
+power_up,PASS,U4 never in current limit,1.034 (limit 2.2)
+power_up,PASS,U4 output capacitance / ESR (stability rule),"2.877e-05 (limit 1e-06); C_out 28.8 uF (min 1.0 uF), ESR 10 mohm (allowed 0-2 ohm); model loop f_n 84 kHz, zeta 0.72"
+budget,PASS,total VBUS current (max load) vs 1.5 A source,1.378 (limit 1.5); source advertises 1.5A (CC reads 1.5A)
+budget,PASS,J1 VBUS contacts current,1.378 (limit 3); sum of 4 VBUS pins
+budget,PASS,U4 output current vs rating,0.323 (limit 1)
+budget,PASS,F1 hold margin at 25 C (max load),"1.073 (limit 1); I=1.378 A, I_hold derated 1.479 A"
+budget,FAIL,F1 hold margin at 40 C (max load),"0.9589 (limit 1); I=1.378 A, I_hold derated 1.321 A"
+budget,FAIL,F2 hold margin at 25 C (J8 at 500 mA),"0.986 (limit 1); I_hold derated 0.493 A; PTC at 53 C, R=192 mohm"
+budget,FAIL,F2 hold margin at 40 C (J8 at 500 mA),"0.881 (limit 1); I_hold derated 0.441 A; PTC at 53 C, R=192 mohm"
+budget,FAIL,J8 VBUS at 500 mA (self-powered port),"4.58 (limit 4.75); USB 2.0 Table 7-7: 4.75 V self-powered, 4.40 V bus-powered hub"
+budget,FAIL,F3 hold margin at 25 C (J9 at 500 mA),"0.986 (limit 1); I_hold derated 0.493 A; PTC at 53 C, R=192 mohm"
+budget,FAIL,F3 hold margin at 40 C (J9 at 500 mA),"0.881 (limit 1); I_hold derated 0.441 A; PTC at 53 C, R=192 mohm"
+budget,FAIL,J9 VBUS at 500 mA (self-powered port),"4.588 (limit 4.75); USB 2.0 Table 7-7: 4.75 V self-powered, 4.40 V bus-powered hub"
+budget,PASS,copper IR drop +5V,"0.04937 (limit 0.05); worst pad F3.1, copper loss 50.56 mW"
+budget,PASS,copper IR drop /VBUS1,"0.01522 (limit 0.05); worst pad J8.1, copper loss 7.61 mW"
+budget,PASS,copper IR drop +3V3,"0.01425 (limit 0.033); worst pad J3.4, copper loss 3.80 mW"
+budget,PASS,copper IR drop /VBUS2,"0.006038 (limit 0.05); worst pad J9.1, copper loss 3.02 mW"
+budget,PASS,copper IR drop Net-(F1-Pad1),"0.005315 (limit 0.02); worst pad F1.1, copper loss 9.83 mW"
+budget,PASS,copper IR drop GND,"0.0001378 (limit 0.05); worst pad J1.A1, copper loss 0.33 mW"
+budget,PASS,+3V3 at RP2040 pads (min) vs USB_VDD_min,3.282 (limit 3.135)
+budget,PASS,total VBUS current (typ load) vs 500 mA PC port,0.3608 (limit 0.5); two 100 mA gamepads
+budget,FAIL,total VBUS current (max load) vs 500 mA PC port,1.378 (limit 0.5); full gamepad draw needs a 1.5 A charger
+budget,PASS,"U4 dissipation at VBUS 5.5 V, max load",0.6334 (limit 1.371); theta_JA 62 C/W
+budget,PASS,U4 junction temp at 40 C ambient,79.27 (limit 125); shutdown at 150 C
+budget,PASS,U4 headroom at VBUS 4.75 V (VIN-VOUT-Vdrop_max),"1.083 (limit 0); VIN=4.508 V, I=0.323 A"
+budget,PASS,+3V3 regulation at VBUS 4.75 V,3.296 (limit 3.217)
+boot,PASS,normal: BOOTSEL sampled high,QSPI_SS = 3.297 V
+boot,PASS,normal: JEDEC ID EF 40 18,EF 40 18
+boot,PASS,normal: application running,mode=app
+boot,PASS,normal: VREG output in range,DVDD 1.100 V
+boot,PASS,BOOTSEL: BOOTSEL sampled low,QSPI_SS = 0.050 V
+boot,PASS,BOOTSEL: USB boot mode,mode=usb_boot
+boot,PASS,BOOTSEL: D+ pull-up on (device attach),D+ pad 3.30 V
+boot,PASS,BOOTSEL: flash not read,jedec=None
+boot,PASS,BOOTSEL: VREG output in range,DVDD 1.100 V
+boot,PASS,demo: boot,firmware 'Murmulator 1 / infonesPlus HW_CONFIG 12' started at 130.0 us
+boot,PASS,demo: GPIO22 USB_SEL high,GPIO22 pad 3.291 V
+boot,INFO,demo: USB mux model,no FSUSB42 model in circuit
+boot,PASS,demo: SD CMD0 -> idle,R1=0x01
+boot,PASS,demo: SD CMD8 (v2 card),R1=0x01 R7=000001aa
+boot,PASS,demo: SD ACMD41 ready,R1=0x00
+boot,PASS,demo: SD CMD58 OCR,OCR=c0ff8000 SDHC
+boot,PASS,demo: SD CMD17 read block,"LBA 2149, R1=0x00, 16 bytes at 12.50 MHz"
+boot,PASS,demo: ROM header (iNES),"PRG 32 KB, CHR 8 KB, mapper 0"
+boot,PASS,demo: PSRAM read ID,MF 0x0D KGD 0x5D (expect 0x0D 0x5D)
+boot,PASS,demo: PSRAM write/read-back,wrote a55a00ff12345678 read a55a00ff12345678; MISO misreads 0
+boot,PASS,demo: TMDS CK toggles (GPIO7/6),pad Vdiff +3.291 / -3.291 V
+boot,PASS,demo: TMDS D0 toggles (GPIO9/8),pad Vdiff +3.291 / -3.291 V
+boot,PASS,demo: TMDS D1 toggles (GPIO11/10),pad Vdiff +3.291 / -3.291 V
+boot,PASS,demo: TMDS D2 toggles (GPIO13/12),pad Vdiff +3.291 / -3.291 V
+boot,INFO,demo: HDMI sink model,no HDMI sink model: pad levels only
+usb_mux,PASS,reset: SEL defaults low,"SEL 0.000 V, route HSD1, indeterminate=False"
+usb_mux,PASS,reset: PC on USB-C sees the RP2040,"PC sees U1.USB, J1 D+ 2.99 V"
+usb_mux,PASS,USB-C CC (5.1k Rd) in default-power vRd window,"CC 0.418 V, 0.418 V"
+usb_mux,PASS,game: GPIO22 high routes to hub,"SEL 3.286 V, route HSD2"
+usb_mux,PASS,game: RP2040 host sees the FE1.1s,"RP2040 sees U5, D+ 2.99 V"
+usb_mux,PASS,game: PC no longer sees a device,PC sees None
+usb_mux,PASS,game: PAD1 enumerated through the hub,"VBUS 4.946 V, 98.9 mA"
+usb_mux,PASS,game: PAD1 VBUS >= 4.75 V,4.946 V
+usb_mux,PASS,game: PAD2 enumerated through the hub,"VBUS 4.947 V, 98.9 mA"
+usb_mux,PASS,game: PAD2 VBUS >= 4.75 V,4.947 V
+usb_mux,PASS,game: mux D+ on-resistance as modelled,4.50 ohm at -0.199 mA
+usb_mux,PASS,FE1.1s straps not floating,ok
+usb_mux,PASS,FE1.1s Rev B power-pin config,ok
+usb_mux,PASS,flash: GPIO22 low routes back to J1,"route HSD1, PC sees U1.USB"
+usb_mux,PASS,flash: gamepads deconfigured,
+sd_read,PASS,host transactions complete,ok
+sd_read,PASS,ROM header read matches file,4e 45 53 1a 02 01 00 00 00 00 00 00 00 00 00 00
+sd_read,PASS,iNES magic,
+sd_read,PASS,card protocol / timing violations,none
+sd_read,PASS,pull-up DAT2 (/SD_DAT2),10.0 k to +3V3
+sd_read,PASS,pull-up DAT3 (/SD_CS),10.0 k to +3V3
+sd_read,PASS,pull-up CMD (/SD_MOSI),10.0 k to +3V3
+sd_read,PASS,pull-up DAT0 (/SD_MISO),10.0 k to +3V3
+sd_read,PASS,pull-up DAT1 (/SD_DAT1),10.0 k to +3V3
+sd_read,PASS,MISO samples between VIL and VIH,0
+psram,PASS,host transactions complete,ok
+psram,PASS,read ID 0x0D / KGD 0x5D,13 / 93
+psram,PASS,write + 0x03 read back,
+psram,PASS,0x0B fast read,
+psram,PASS,CE# idle high with host released (R22),3.300 V
+psram,PASS,PSRAM protocol / timing violations,none
+psram,INFO,hardware SPI usable on GPIO18-21,pin roles do not match: PIO SPI needed
+psram,PASS,SIO2 held high (1-bit SPI),3.300 V
+psram,PASS,SIO3 held high (1-bit SPI),3.300 V
+hdmi_levels,PASS,CK: single-ended swing in 150-1200 mV,"P 456 mV, N 456 mV"
+hdmi_levels,PASS,CK: swing in PicoDVI reference window 350-600 mV,456 mV
+hdmi_levels,PASS,CK: common mode in 2.7-3.3 V,3.072 V
+hdmi_levels,PASS,D0: single-ended swing in 150-1200 mV,"P 456 mV, N 456 mV"
+hdmi_levels,PASS,D0: swing in PicoDVI reference window 350-600 mV,456 mV
+hdmi_levels,PASS,D0: common mode in 2.7-3.3 V,3.072 V
+hdmi_levels,PASS,D1: single-ended swing in 150-1200 mV,"P 456 mV, N 456 mV"
+hdmi_levels,PASS,D1: swing in PicoDVI reference window 350-600 mV,456 mV
+hdmi_levels,PASS,D1: common mode in 2.7-3.3 V,3.072 V
+hdmi_levels,PASS,D2: single-ended swing in 150-1200 mV,"P 456 mV, N 456 mV"
+hdmi_levels,PASS,D2: swing in PicoDVI reference window 350-600 mV,456 mV
+hdmi_levels,PASS,D2: common mode in 2.7-3.3 V,3.072 V
+hdmi_levels,PASS,per-GPIO sink current <= 12 mA drive setting,9.12 mA
+hdmi_levels,PASS,total IOVSS current (4 lines low) <= 50 mA,36.5 mA
+hdmi_levels,PASS,"solver matches hand formula (low level, +/-20 mV)","solver 2.8439 V, formula 2.8438 V"
+hdmi_levels,PASS,CK: intra-pair skew <= 595 ps,0.05 mm = 0.3 ps
+hdmi_levels,PASS,D0: intra-pair skew <= 595 ps,0.04 mm = 0.2 ps
+hdmi_levels,PASS,D1: intra-pair skew <= 595 ps,0.07 mm = 0.4 ps
+hdmi_levels,PASS,D2: intra-pair skew <= 595 ps,0.02 mm = 0.1 ps
+hdmi_levels,PASS,inter-pair skew <= 7.9 ns,39.8 ps
+crystals,PASS,Y1: load caps on both pins,"XIN [('C16', 1.5e-11)], XOUT side [('C17', 1.5e-11)]"
+crystals,PASS,Y1: CL_eff within 2 pF of CL 10 pF,15/15 pF + 3 pF stray = 10.50 pF
+crystals,PASS,Y1: pulling + tolerance + stability within USB FS +/-2500 ppm,"pull -5.7 ppm, total 46 ppm"
+crystals,PASS,Y1: negative-resistance margin >= 5x ESR [est gm],|R_neg| 1268 ohm (Rd 1000) vs ESR 50 ohm = 25.4x
+crystals,PASS,Y1: drive level below max,6.5 uW vs 200 uW [est amplitude]
+crystals,PASS,Y2: on FE1.1s XIN/XOUT,"nets Net-(U5-XOUT), Net-(U5-XIN)"
+crystals,PASS,Y2: no external load caps (vendor app circuit),caps []
+crystals,WARN,Y2: pulling + tolerance + stability within USB HS +/-500 ppm,"CL_eff 3.0 pF vs spec 18 pF -> +450 ppm, total 550 ppm (FE1.1s internal load caps unknown, stray only [est]; external 30 pF each would centre it)"
+crystals,PASS,Y2: oscillation margin (very large with no load caps) [est gm],|R_neg| ~12173 ohm vs ESR 50 ohm
+static_rules,PASS,power: U1.1 IOVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.10 IOVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.22 IOVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.33 IOVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.42 IOVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.49 IOVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.43 ADC_AVDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.44 VREG_VIN,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.48 USB_VDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U1.23 DVDD,"on +1V1, expected +1V1"
+static_rules,PASS,power: U1.50 DVDD,"on +1V1, expected +1V1"
+static_rules,PASS,power: U1.45 VREG_VOUT,"on +1V1, expected +1V1"
+static_rules,PASS,power: U1.57 GND,"on GND, expected GND"
+static_rules,PASS,power: U1.19 TESTEN,"on GND, expected GND"
+static_rules,PASS,power: U2.8 VCC,"on +3V3, expected +3V3"
+static_rules,PASS,power: U2.4 GND,"on GND, expected GND"
+static_rules,PASS,power: U3.8 VDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: U3.4 VSS,"on GND, expected GND"
+static_rules,PASS,power: U4.1 VI,"on +5V, expected +5V"
+static_rules,PASS,power: U4.2 GND,"on GND, expected GND"
+static_rules,PASS,power: U4.3 VO,"on +3V3, expected +3V3"
+static_rules,PASS,power: U5.1 VSS,"on GND, expected GND"
+static_rules,PASS,power: U5.21 VD33F,"on +3V3, expected +3V3"
+static_rules,PASS,power: U5.13 VD33,"on +3V3, expected ('NC', '+3V3')"
+static_rules,PASS,power: U5.12 NC,"on NC, expected NC"
+static_rules,PASS,power: U5.28 NC,"on NC, expected NC"
+static_rules,PASS,power: U5.20 VDD5,"on NC, expected NC"
+static_rules,PASS,power: U6.1 VCC,"on +3V3, expected +3V3"
+static_rules,PASS,power: U6.5 GND,"on GND, expected GND"
+static_rules,PASS,power: J3.4 VDD,"on +3V3, expected +3V3"
+static_rules,PASS,power: J3.6 VSS,"on GND, expected GND"
+static_rules,PASS,power: U5 FE1.1s Rev B config,3.3 V-only config as per Rev B
+static_rules,PASS,"floating: U5.22 DRV/CHRGEN strap, no internal pull (fix list A1 d)",R31 10000 ohm to GND
+static_rules,PASS,"floating: U5.24 LED2/JLEDEN strap, no internal pull (fix list A1 d)",R32 10000 ohm to GND
+static_rules,PASS,floating: U5.17 XRSTJ reset,R29 10000 ohm to +3V3
+static_rules,PASS,floating: U5.18 VBUSM,tied to +3V3
+static_rules,PASS,floating: U5.19 BUSJ,tied to +3V3
+static_rules,PASS,floating: U5.26 OVCJ,tied to +3V3
+static_rules,PASS,floating: U6.2 SEL,R30 100000 ohm to GND
+static_rules,PASS,floating: U6.10 /OE,tied to GND
+static_rules,PASS,floating: U2.1 /CS,driven by U1.56 ~{QSPI_SS}
+static_rules,PASS,floating: U2.3 /WP-IO2,driven by U1.54 QSPI_SD2
+static_rules,PASS,floating: U2.7 /HOLD-IO3,driven by U1.51 QSPI_SD3
+static_rules,PASS,floating: U3.1 /CE,R22 10000 ohm to +3V3
+static_rules,PASS,floating: U3.3 SIO2 (SPI mode needs it high),R15 10000 ohm to +3V3
+static_rules,PASS,floating: U3.7 SIO3,R16 10000 ohm to +3V3
+static_rules,PASS,floating: J3.1 DAT2,R21 10000 ohm to +3V3
+static_rules,PASS,floating: J3.2 DAT3/CS,R17 10000 ohm to +3V3
+static_rules,PASS,floating: J3.8 DAT1,R20 10000 ohm to +3V3
+static_rules,PASS,floating: U1.26 RUN,RUN internal pull-up (params.RP2040 RUN_pullup)
+static_rules,PASS,floating: U1.56 QSPI_SS (BOOTSEL),QSPI_SS internal pull-up
+static_rules,PASS,floating: U1.19 TESTEN,tied to GND
+static_rules,PASS,floating: U1.20 XIN,crystal Y1
+static_rules,PASS,floating: U1.24 SWCLK,SWCLK internal pull-up
+static_rules,PASS,floating: U2.6 CLK,driven by U1.52 QSPI_SCLK
+static_rules,WARN,floating: U3.6 SCLK,only RP2040 GPIO19: high-Z (pad pull-down) until firmware drives it
+static_rules,PASS,floating: U5.3 XIN,crystal Y2
+static_rules,PASS,nc: no-connect flags,"30 NC pins, all alone"
+static_rules,PASS,gpio_map: GPIO2 -> J3 CLK,net /SD_SCK
+static_rules,PASS,gpio_map: GPIO3 -> J3 CMD,net /SD_MOSI
+static_rules,PASS,gpio_map: GPIO4 -> J3 DAT0,net /SD_MISO
+static_rules,PASS,gpio_map: GPIO5 -> J3 DAT3/CD,net /SD_CS
+static_rules,PASS,gpio_map: GPIO6 -> J2 CK-,net Net-(U1-GPIO6)
+static_rules,PASS,gpio_map: GPIO7 -> J2 CK+,net Net-(U1-GPIO7)
+static_rules,PASS,gpio_map: GPIO8 -> J2 D0-,net Net-(U1-GPIO8)
+static_rules,PASS,gpio_map: GPIO9 -> J2 D0+,net Net-(U1-GPIO9)
+static_rules,PASS,gpio_map: GPIO10 -> J2 D1-,net Net-(U1-GPIO10)
+static_rules,PASS,gpio_map: GPIO11 -> J2 D1+,net Net-(U1-GPIO11)
+static_rules,PASS,gpio_map: GPIO12 -> J2 D2-,net Net-(U1-GPIO12)
+static_rules,PASS,gpio_map: GPIO13 -> J2 D2+,net Net-(U1-GPIO13)
+static_rules,PASS,gpio_map: GPIO18 -> U3 ~{CE},net /PSRAM_CS
+static_rules,PASS,gpio_map: GPIO19 -> U3 SCLK,net /PSRAM_SCK
+static_rules,PASS,gpio_map: GPIO20 -> U3 SI/SIO0,net /PSRAM_MOSI
+static_rules,PASS,gpio_map: GPIO21 -> U3 SO/SIO1,net /PSRAM_MISO
+static_rules,PASS,gpio_map: GPIO22 -> U6 SEL,net /USB_SEL
+static_rules,PASS,gpio_map: free GPIOs unconnected,"[0, 1, 14, 15, 16, 17, 23, 24, 25, 26, 27, 28, 29] free"
+static_rules,PASS,pulls: /USB_SEL pull-down,R30 100000 ohm to GND; FSUSB42 SEL low at reset -> USB-C (R30 100k)
+static_rules,PASS,pulls: Net-(J1-CC1) pull-down,R1 5100 ohm to GND; Type-C sink Rd 5.1k +/-10 % (spec 4.11.1)
+static_rules,PASS,pulls: Net-(J1-CC2) pull-down,R2 5100 ohm to GND; Type-C sink Rd 5.1k +/-10 %
+static_rules,PASS,pulls: /RUN pull-up,internal pull-up of U1.26 only; RUN high = run (internal pull-up accepted)
+static_rules,PASS,pulls: /QSPI_SS pull-up,internal pull-up of U1.56 only; QSPI_SS high at boot = boot from flash (internal pull-up accepted)
+static_rules,PASS,pulls: /PSRAM_CS pull-up,R22 10000 ohm to +3V3; PSRAM CE# idle high
+static_rules,PASS,pulls: Net-(U3-SIO2) pull-up,R15 10000 ohm to +3V3; PSRAM SIO2 high (SPI mode)
+static_rules,PASS,pulls: Net-(U3-SIO3) pull-up,R16 10000 ohm to +3V3; PSRAM SIO3 high (SPI mode)
+static_rules,PASS,pulls: /SD_CS pull-up,R17 10000 ohm to +3V3; SD DAT3/CS pull-up (SD spec 6.3)
+static_rules,PASS,pulls: /SD_MOSI pull-up,R18 10000 ohm to +3V3; SD CMD pull-up
+static_rules,PASS,pulls: /SD_MISO pull-up,R19 10000 ohm to +3V3; SD DAT0 pull-up
+static_rules,PASS,pulls: /SD_DAT1 pull-up,R20 10000 ohm to +3V3; SD DAT1 pull-up
+static_rules,PASS,pulls: /SD_DAT2 pull-up,R21 10000 ohm to +3V3; SD DAT2 pull-up
+static_rules,PASS,pulls: Net-(U5-XRSTJ) pull-up,R29 10000 ohm to +3V3; FE1.1s reset released
+static_rules,PASS,pulls: /QSPI_SS no hard pull-down,BOOTSEL only via R27 + SW2

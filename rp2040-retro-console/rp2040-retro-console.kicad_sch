@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "36c92b3f-f7cc-454f-bf2f-171b238f9728")
 	(paper "A3")
+	(title_block
+		(title "RP2040 Retro Console")
+		(date "2026-12-10")
+		(rev "1.0a")
+		(comment 1 "Rev 1.0 + JLCPCB order fixes (U4 MCP1826S, J1 stock slots, JLC DRC rules)")
+	)
 	(lib_symbols
 		(symbol "Connector:HDMI_A"
 			(exclude_from_sim no)
@@ -7932,10 +7938,10 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin no_connect line
 					(at 5.08 -25.4 90)
 					(length 2.54)
-					(name "VD18_O"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7950,7 +7956,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 7.62 -25.4 90)
 					(length 2.54)
 					(name "VD33"
@@ -8097,7 +8103,7 @@
 				(pin power_in line
 					(at 2.54 25.4 270)
 					(length 2.54)
-					(name "VD33_O"
+					(name "VD33F"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8220,10 +8226,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin no_connect line
 					(at 10.16 -25.4 90)
 					(length 2.54)
-					(name "VD18"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8556,7 +8562,7 @@
 		)
 		(uuid "3a332a3b-15e0-4506-834e-2d11cab3bf48")
 	)
-	(text "GP22 (USB_SEL) high = U5 FE1.1s hub -> 2x USB-A J8/J9 for gamepads. Hub runs from +3V3 (VDD5 unused)."
+	(text "GP22 (USB_SEL) high = U5 FE1.1s hub -> 2x USB-A J8/J9 for gamepads. FE1.1s Rev B: 3.3 V-only supply into VD33F (pin 21); VDD5 (pin 20) NC per datasheet."
 		(exclude_from_sim no)
 		(at 23.114 278.384 0)
 		(effects
@@ -8622,7 +8628,7 @@
 		)
 		(uuid "817c0f9f-10d1-4b67-b6cf-a3331ebf8661")
 	)
-	(text "VIDEO: HDMI connector (DVI signalling, PicoDVI)"
+	(text "VIDEO + AUDIO: HDMI (PicoDVI), audio in data islands"
 		(exclude_from_sim no)
 		(at 304.8 30.48 0)
 		(effects
@@ -8633,7 +8639,7 @@
 		)
 		(uuid "90287d83-8754-4f60-bab1-89226769015b")
 	)
-	(text "Decoupling: one cap at each supply pin"
+	(text "Decoupling: 100 nF per supply pin (rev 1.1 C1 moves them closer)"
 		(exclude_from_sim no)
 		(at 154.94 66.04 0)
 		(effects
@@ -8758,22 +8764,10 @@
 		(uuid "3a72028a-5f64-4cdd-83f1-9cfd9cd4de23")
 	)
 	(junction
-		(at 153.67 270.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b634716-4cdf-4a3c-a593-b8f84ff85a68")
-	)
-	(junction
 		(at 71.12 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e1418c5-2427-4bfa-83dc-540fe66e2e13")
-	)
-	(junction
-		(at 151.13 209.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40f6b72e-315d-4a9a-92d7-e5f89d891af8")
 	)
 	(junction
 		(at 151.13 207.01)
@@ -8810,12 +8804,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83092c3b-00a7-4a21-a8b8-ba50c20bd9b0")
-	)
-	(junction
-		(at 158.75 270.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "84507a71-ce7b-4546-8a1b-131b0074cf8b")
 	)
 	(junction
 		(at 200.66 101.6)
@@ -8914,10 +8902,6 @@
 		(uuid "50fdf421-6b96-4a82-badb-8fec3ff63fc8")
 	)
 	(no_connect
-		(at 163.83 250.19)
-		(uuid "51c2b301-c7d7-4457-817f-0a863823523b")
-	)
-	(no_connect
 		(at 228.6 172.72)
 		(uuid "5567fcb6-739a-4ae7-acc0-05d5bbde83a0")
 	)
@@ -8928,10 +8912,6 @@
 	(no_connect
 		(at 228.6 152.4)
 		(uuid "59c4325c-a812-47f2-b505-a48181cac229")
-	)
-	(no_connect
-		(at 163.83 245.11)
-		(uuid "6e04cab3-f43a-42ca-80aa-e861690fd2e3")
 	)
 	(no_connect
 		(at 53.34 71.12)
@@ -8992,6 +8972,262 @@
 	(no_connect
 		(at 320.04 71.12)
 		(uuid "f2143ae3-3938-4ede-9eef-ac3618bf6d3f")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 168.91 245.11 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b4dc4213-7272-413c-9986-37e019b8cd32")
+		(property "Reference" "R31"
+			(at 168.91 241.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 168.91 243.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 168.91 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 168.91 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206W4F1002T5E"
+			(at 168.91 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17902"
+			(at 168.91 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UniOhm"
+			(at 168.91 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc4bd496-1409-4abb-9ef0-6cc4241f7139")
+		)
+		(pin "2"
+			(uuid "04ef5ba3-a8f1-4028-905f-77b10aaeb027")
+		)
+		(instances
+			(project "rp2040-retro-console"
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 176.53 250.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "349dce3d-556b-4097-956c-56babfa34910")
+		(property "Reference" "R32"
+			(at 176.53 246.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 176.53 248.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+			(at 176.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 176.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1206W4F1002T5E"
+			(at 176.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17902"
+			(at 176.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UniOhm"
+			(at 176.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51a6e335-3aac-4e1e-8103-d34afbcca573")
+		)
+		(pin "2"
+			(uuid "02cd58a0-1086-4735-8a44-963352a98521")
+		)
+		(instances
+			(project "rp2040-retro-console"
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 163.83 245.11) (xy 166.37 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e762d50-0c4a-45e8-b4dd-532cfadc4405")
+	)
+	(wire
+		(pts
+			(xy 163.83 250.19) (xy 173.99 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e06075c5-638f-4a0c-8404-d375bd80b4bf")
+	)
+	(no_connect
+		(at 146.05 212.09)
+		(uuid "bd5677b0-ff4c-4599-af07-4d6d52ff7adb")
+	)
+	(no_connect
+		(at 153.67 262.89)
+		(uuid "cb0ded8d-868b-4271-ac15-00e1ef565301")
+	)
+	(no_connect
+		(at 158.75 262.89)
+		(uuid "4d81c73d-4118-4b99-8d88-c7538287e576")
 	)
 	(wire
 		(pts
@@ -9905,16 +10141,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 209.55) (xy 151.13 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "574ccf88-ac2d-44ff-950a-2e7b5e4b16c9")
-	)
-	(wire
-		(pts
 			(xy 45.72 170.18) (xy 40.64 170.18)
 		)
 		(stroke
@@ -10295,16 +10521,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 262.89) (xy 153.67 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84b959e6-9be5-4588-a723-0df9aec4786a")
-	)
-	(wire
-		(pts
 			(xy 53.34 48.26) (xy 55.88 48.26)
 		)
 		(stroke
@@ -10402,16 +10618,6 @@
 			(type default)
 		)
 		(uuid "906f3e23-ccd2-4829-a3cc-bb7abb0b9e38")
-	)
-	(wire
-		(pts
-			(xy 158.75 262.89) (xy 158.75 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90ad82bb-7e63-472c-92a4-e425b6f8750e")
 	)
 	(wire
 		(pts
@@ -10782,16 +10988,6 @@
 			(type default)
 		)
 		(uuid "baa6b121-01bb-4909-a69a-64219d760c0f")
-	)
-	(wire
-		(pts
-			(xy 153.67 270.51) (xy 158.75 270.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb19c18b-7c51-44da-8904-a2f079bb551f")
 	)
 	(wire
 		(pts
@@ -11342,16 +11538,6 @@
 			(type default)
 		)
 		(uuid "f30a4676-5a8e-4c29-a9e3-c530ffc6f9c7")
-	)
-	(wire
-		(pts
-			(xy 146.05 212.09) (xy 146.05 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3e24067-4559-4300-89e7-9fcda2314906")
 	)
 	(wire
 		(pts
@@ -12033,16 +12219,6 @@
 		)
 		(uuid "d364d5ff-08a9-4ad2-b832-24a919784d2f")
 	)
-	(label "VD18"
-		(at 156.21 270.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d7bf72d6-67d3-4351-8aa7-e7a236da750c")
-	)
 	(label "SWCLK"
 		(at 175.26 185.42 180)
 		(effects
@@ -12184,7 +12360,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12217,7 +12393,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12228,7 +12404,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12239,7 +12415,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12605,7 +12781,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -12638,7 +12814,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -12649,7 +12825,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -12660,7 +12836,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -13231,7 +13407,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13264,7 +13440,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C191KGKT"
+		(property "MPN" "LTST-C150KGKT"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13275,7 +13451,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C125098"
+		(property "LCSC" "C125085"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13509,7 +13685,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -13542,7 +13718,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -13553,7 +13729,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -13564,7 +13740,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -14124,7 +14300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14157,7 +14333,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14168,7 +14344,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14179,7 +14355,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14313,7 +14489,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14346,7 +14522,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14357,7 +14533,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14579,7 +14755,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14612,7 +14788,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14623,7 +14799,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14847,7 +15023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -14880,7 +15056,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -14891,7 +15067,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -14902,7 +15078,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -15190,7 +15366,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15223,7 +15399,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15234,7 +15410,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15302,7 +15478,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15335,7 +15511,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15346,7 +15522,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15416,7 +15592,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15449,7 +15625,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15460,7 +15636,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15471,7 +15647,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15682,7 +15858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15715,7 +15891,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "1206W4F1001T5E"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15726,7 +15902,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C4410"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15737,7 +15913,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -16027,7 +16203,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16060,7 +16236,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "1206W4F5101T5E"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16071,7 +16247,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105580"
+		(property "LCSC" "C26033"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16082,7 +16258,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16216,7 +16392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16249,7 +16425,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16260,7 +16436,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16328,7 +16504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16361,7 +16537,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16372,7 +16548,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16440,7 +16616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16473,7 +16649,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16484,7 +16660,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16702,7 +16878,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16735,7 +16911,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16746,7 +16922,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16757,7 +16933,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16891,7 +17067,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16924,7 +17100,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16935,7 +17111,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16946,7 +17122,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17157,7 +17333,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 218.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17190,7 +17366,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 218.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17201,7 +17377,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 218.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17537,7 +17713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17570,7 +17746,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0727RL"
+		(property "MPN" "1206W4F270JT5E"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17581,7 +17757,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137753"
+		(property "LCSC" "C17946"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17592,7 +17768,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17803,7 +17979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17836,7 +18012,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17847,7 +18023,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17858,7 +18034,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -18496,7 +18672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 187.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18529,7 +18705,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 187.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18540,7 +18716,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 187.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18608,7 +18784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18641,7 +18817,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18652,7 +18828,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C13585"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18797,7 +18973,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 325.12 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18830,7 +19006,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 325.12 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18841,7 +19017,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C13585"
 			(at 325.12 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18909,7 +19085,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18942,7 +19118,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL31B105KBHNNNE"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18953,7 +19129,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5673"
+		(property "LCSC" "C1848"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19175,7 +19351,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 226.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19208,7 +19384,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL31B105KBHNNNE"
 			(at 226.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19219,7 +19395,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5673"
+		(property "LCSC" "C1848"
 			(at 226.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19287,7 +19463,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 171.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19320,7 +19496,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 171.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19331,7 +19507,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C13585"
 			(at 171.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19399,7 +19575,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19432,7 +19608,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19443,7 +19619,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19710,7 +19886,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19743,7 +19919,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19754,7 +19930,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19765,7 +19941,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19897,7 +20073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19930,7 +20106,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19941,7 +20117,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19952,7 +20128,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -20164,7 +20340,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20197,7 +20373,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20208,7 +20384,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20219,7 +20395,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20811,7 +20987,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20844,7 +21020,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "1206W4F5101T5E"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20855,7 +21031,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105580"
+		(property "LCSC" "C26033"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20866,7 +21042,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20923,7 +21099,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20956,7 +21132,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C150JB8NNNC"
+		(property "MPN" "CC1206JRNPO9BN150"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20967,7 +21143,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1644"
+		(property "LCSC" "C541476"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20978,7 +21154,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Yageo"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -21265,7 +21441,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21298,7 +21474,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21309,7 +21485,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21872,7 +22048,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 172.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -21905,7 +22081,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 172.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -21916,7 +22092,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 172.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22249,7 +22425,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22282,7 +22458,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22293,7 +22469,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22332,7 +22508,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 153.67 278.13 0)
+		(at 171.45 245.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22342,7 +22518,7 @@
 		(dnp no)
 		(uuid "99de3066-4bf0-47de-bde1-17434b1d2712")
 		(property "Reference" "#PWR106"
-			(at 148.844 276.86 0)
+			(at 175.26 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22352,7 +22528,8 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 156.21 280.67 0)
+			(at 175.26 245.11 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22362,7 +22539,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 283.21 0)
+			(at 171.45 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22373,7 +22550,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 285.75 0)
+			(at 171.45 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22384,7 +22561,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 156.21 288.29 0)
+			(at 171.45 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22485,7 +22662,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 278.13 0)
+		(at 179.07 250.19 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22495,7 +22672,7 @@
 		(dnp no)
 		(uuid "a1d997f6-adf2-4875-85c4-cd5ef533d91c")
 		(property "Reference" "#PWR107"
-			(at 159.258 278.892 0)
+			(at 182.88 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22505,7 +22682,8 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 161.29 280.67 0)
+			(at 182.88 250.19 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22515,7 +22693,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 283.21 0)
+			(at 179.07 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22526,7 +22704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 285.75 0)
+			(at 179.07 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22537,7 +22715,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 161.29 288.29 0)
+			(at 179.07 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22592,7 +22770,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22625,7 +22803,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22636,7 +22814,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22647,7 +22825,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22780,7 +22958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22813,7 +22991,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C150JB8NNNC"
+		(property "MPN" "CC1206JRNPO9BN150"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22824,7 +23002,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1644"
+		(property "LCSC" "C541476"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22835,7 +23013,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Yageo"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22894,7 +23072,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22927,7 +23105,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22938,7 +23116,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22949,7 +23127,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -23118,7 +23296,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23151,7 +23329,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31A106KBHNNNE"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23162,7 +23340,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C13585"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23307,7 +23485,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 168.91 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23351,7 +23529,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 168.91 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23362,7 +23540,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 168.91 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23419,7 +23597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23452,7 +23630,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23463,7 +23641,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23667,118 +23845,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 153.67 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "afd077d0-a795-4f84-9900-ad74ec6f06e9")
-		(property "Reference" "C30"
-			(at 156.21 274.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 156.21 276.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 156.21 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 156.21 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 156.21 284.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 156.21 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10A106KP8NNNC"
-			(at 156.21 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C19702"
-			(at 156.21 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d4ce2f2-22a2-4c38-8bf2-70443eadd0e4")
-		)
-		(pin "2"
-			(uuid "1b885216-b259-4238-801d-ac2c8475b292")
-		)
-		(instances
-			(project "rp2040-retro-console"
-				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 129.54 149.86 0)
 		(unit 1)
@@ -23953,7 +24019,7 @@
 				)
 			)
 		)
-		(property "Value" "MIC5209-3.3"
+		(property "Value" "MCP1826S-3.3"
 			(at 83.82 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23974,7 +24040,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22057B.pdf"
 			(at 86.36 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -23985,7 +24051,7 @@
 				)
 			)
 		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+		(property "Description" "1A LDO, fixed 3.3V, 2.3-6.0V input, SOT-223-3 (1 VIN, 2/tab GND, 3 VOUT), stable with ceramic output caps"
 			(at 86.36 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23996,7 +24062,7 @@
 				)
 			)
 		)
-		(property "MPN" "MIC5209-3.3YS-TR"
+		(property "MPN" "MCP1826S-3302E/DB"
 			(at 86.36 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -24007,7 +24073,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C144220"
+		(property "LCSC" "C638624"
 			(at 86.36 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -24344,7 +24410,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24377,7 +24443,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24388,7 +24454,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24920,7 +24986,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -24953,7 +25019,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -24964,7 +25030,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -24975,7 +25041,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -25597,118 +25663,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 158.75 274.32 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cb189208-5d12-4d72-947e-7bc6e9689103")
-		(property "Reference" "C31"
-			(at 161.29 274.32 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 161.29 276.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 161.29 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 281.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 161.29 284.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung"
-			(at 161.29 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL10B104KB8NNNC"
-			(at 161.29 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C1591"
-			(at 161.29 279.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b49a7de8-9720-44b4-9d22-81c85105c016")
-		)
-		(pin "2"
-			(uuid "fa2c4f1b-3140-46df-b6ce-d4cb94dd1950")
-		)
-		(instances
-			(project "rp2040-retro-console"
-				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
-					(reference "C31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 309.88 157.48 90)
 		(unit 1)
@@ -25970,7 +25924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26003,7 +25957,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K7L"
+		(property "MPN" "1206W4F2701T5E"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26014,7 +25968,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C114612"
+		(property "LCSC" "C17950"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26025,7 +25979,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26236,7 +26190,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 176.53 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -26269,7 +26223,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 176.53 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -26280,7 +26234,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 176.53 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -26711,7 +26665,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26744,7 +26698,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0727RL"
+		(property "MPN" "1206W4F270JT5E"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26755,7 +26709,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137753"
+		(property "LCSC" "C17946"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26766,7 +26720,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26823,7 +26777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26856,7 +26810,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "1206W4F1003T5E"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26867,7 +26821,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14675"
+		(property "LCSC" "C17900"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26878,7 +26832,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26935,7 +26889,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26968,7 +26922,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26979,7 +26933,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -27203,7 +27157,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27236,7 +27190,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "1206W4F2700T5E"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27247,7 +27201,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C4466"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27258,7 +27212,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27472,7 +27426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27505,7 +27459,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "1206W4F1002T5E"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27516,7 +27470,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C17902"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27527,7 +27481,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27584,7 +27538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27617,7 +27571,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "1206W4F1001T5E"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27628,7 +27582,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C4410"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27639,7 +27593,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27696,7 +27650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27729,7 +27683,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "1206W4F1001T5E"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27740,7 +27694,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C4410"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27751,7 +27705,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UniOhm"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)

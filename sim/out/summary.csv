@@ -1,0 +1,10 @@
+scenario,status,pass,warn,fail,seconds,error
+power_up,FAIL,17,0,1,0.84,
+budget,FAIL,16,0,8,0.14,
+boot,PASS,23,0,0,32.67,
+usb_mux,PASS,15,0,0,0.06,
+sd_read,PASS,10,0,0,7.34,
+psram,PASS,8,0,0,0.43,
+hdmi_levels,PASS,20,0,0,0.02,
+crystals,WARN,8,1,0,0.00,
+static_rules,WARN,90,1,0,0.00,

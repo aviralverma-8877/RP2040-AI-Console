@@ -1,0 +1,4 @@
+step,v_sel,route,sel_indeterminate,pc_sees,pc_dp_V,rp2040_sees,rp2040_dp_V,cc_ok,vbus_in_A,+5V,ldo_stub_A,hub_I_A,mux_dp_drop_V,mux_dp_I_A,mux_dp_R_ohm
+reset,0.0003544,HSD1,False,U1.USB,2.994,,3.001,True,0.09963,4.989,0.04645,0.04496,0.0008983,0.0001996,4.5
+game,3.286,HSD2,False,,4.495e-05,U5,2.992,True,0.198,4.978,0.04665,0.04496,-0.0008975,-0.0001994,4.5
+flash,1.122e-06,HSD1,False,U1.USB,2.994,,3.001,True,0.09963,4.989,0.04645,0.04496,0.0008983,0.0001996,4.5

@@ -4217,6 +4217,17 @@
 			(uuid "39dd0c67-fa8e-4c38-bf1f-ca773d18713a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/SW_SPST_USAKRO_UK-B0240G25-SP25Y.step"
+			(offset
+				(xyz 0 0 1.4)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -4962,8 +4973,8 @@
 		)
 		(pad "SH" thru_hole oval
 			(at -4.32 -3.13 180)
-			(size 1.15 2.1)
-			(drill oval 0.8 1.7)
+			(size 1 2.1)
+			(drill oval 0.6 1.7)
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -4973,8 +4984,8 @@
 		)
 		(pad "SH" thru_hole oval
 			(at -4.32 1.05 180)
-			(size 1.15 1.6)
-			(drill oval 0.8 1.2)
+			(size 1 1.6)
+			(drill oval 0.6 1.2)
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -4984,8 +4995,8 @@
 		)
 		(pad "SH" thru_hole oval
 			(at 4.32 -3.13 180)
-			(size 1.15 2.1)
-			(drill oval 0.8 1.7)
+			(size 1 2.1)
+			(drill oval 0.6 1.7)
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -4995,8 +5006,8 @@
 		)
 		(pad "SH" thru_hole oval
 			(at 4.32 1.05 180)
-			(size 1.15 1.6)
-			(drill oval 0.8 1.2)
+			(size 1 1.6)
+			(drill oval 0.6 1.2)
 			(property pad_prop_mechanical)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -5005,9 +5016,9 @@
 			(uuid "d6df8a04-17d8-45ca-8299-a04b18efc012")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/3dmodels/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.05 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -6857,7 +6868,7 @@
 			(uuid "0de349fd-cfb8-4385-a5ad-2ae0a7f3ef31")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Card.3dshapes/microSD_HC_Wuerth_693072010801.step"
+		(model "${KIPRJMOD}/3dmodels/microSD_Wuerth_693072010801_envelope.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8360,6 +8371,17 @@
 			(uuid "7593c41f-775c-4169-aea9-c076b54ab8c6")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/SW_SPST_USAKRO_UK-B0240G25-SP25Y.step"
+			(offset
+				(xyz 0 0 1.4)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
@@ -16245,7 +16267,7 @@
 				)
 			)
 		)
-		(property "Value" "MIC5209-3.3"
+		(property "Value" "MCP1826S-3.3"
 			(at 0 4.5 0)
 			(layer "F.Fab")
 			(uuid "65640c17-c52a-4ab4-bda1-350894dc9fa0")
@@ -16256,7 +16278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22057B.pdf"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16269,7 +16291,7 @@
 				)
 			)
 		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+		(property "Description" "1A LDO, fixed 3.3V, 2.3-6.0V input, SOT-223-3 (1 VIN, 2/tab GND, 3 VOUT), stable with ceramic output caps"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16282,7 +16304,7 @@
 				)
 			)
 		)
-		(property "MPN" "MIC5209-3.3YS-TR"
+		(property "MPN" "MCP1826S-3302E/DB"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -16294,7 +16316,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C144220"
+		(property "LCSC" "C638624"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17924,8 +17946,8 @@
 		(uuid "03ce8b88-1f40-4440-bced-807cb6a62542")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.16)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -17935,8 +17957,8 @@
 		(uuid "f2224b96-0ee1-4b9b-b300-41e3a145e860")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.16)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -17946,8 +17968,8 @@
 		(uuid "aac7943c-65b7-4588-a887-04a985b3c8b7")
 		(effects
 			(font
-				(size 0.9 0.9)
-				(thickness 0.16)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
