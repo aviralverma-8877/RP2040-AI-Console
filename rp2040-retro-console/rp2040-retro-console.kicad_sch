@@ -8672,7 +8672,7 @@
 		)
 		(uuid "c1c02d6a-cda7-4534-8061-ce2ae608c335")
 	)
-	(text "C30 at U5 pin 12, C31 at pin 28, C32 at pin 13"
+	(text "C32 at U5 pin 13 (VD33); pins 12, 20, 28 NC (Rev B)"
 		(exclude_from_sim no)
 		(at 151.13 283.21 0)
 		(effects
