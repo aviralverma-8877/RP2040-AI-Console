@@ -1,9 +1,9 @@
 (export
 	(version "E")
 	(design
-		(source "C:\\Users\\avira\\OneDrive\\Documents\\Vector\\2026-12-08_05-13-00\\rp2040-retro-console\\rp2040-retro-console.kicad_sch")
-		(date "2026-12-09T12:24:40")
-		(tool "Eeschema 10.0.8")
+		(source "rp2040-retro-console.kicad_sch")
+		(date "2026-12-22T07:15:31")
+		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
 			(name "/")
@@ -2593,34 +2593,34 @@
 		)
 		(comp
 			(ref "J3")
-			(value "microSD")
-			(footprint "Connector_Card:microSD_HC_Wuerth_693072010801")
-			(datasheet "https://www.we-online.com/components/products/datasheet/693072010801.pdf")
+			(value "104031-0811")
+			(footprint "Connector_Card:microSD_HC_Molex_104031-0811")
+			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf")
 			(description "Micro SD Card Socket")
 			(fields
 				(field
-					(name "MPN") "693072010801")
+					(name "MPN") "104031-0811")
 				(field
-					(name "Manufacturer") "Wurth Elektronik")
+					(name "Manufacturer") "Molex")
 				(field
-					(name "Footprint") "Connector_Card:microSD_HC_Wuerth_693072010801")
+					(name "Footprint") "Connector_Card:microSD_HC_Molex_104031-0811")
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/693072010801.pdf")
+					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf")
 				(field
 					(name "Description") "Micro SD Card Socket")
 			)
 			(libsource
 				(lib "Connector")
-				(part "Micro_SD_Card")
-				(description "Micro SD Card Socket")
+				(part "Micro_SD_Card_Det2")
+				(description "Micro SD Card Socket with two card detection pins")
 			)
 			(property
 				(name "MPN")
-				(value "693072010801")
+				(value "104031-0811")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Wurth Elektronik")
+				(value "Molex")
 			)
 			(property
 				(name "Sheetname")
@@ -2670,6 +2670,12 @@
 						)
 						(pin
 							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
 						)
 						(pin
 							(num "SH")
@@ -4842,22 +4848,22 @@
 							(num "43")
 						)
 						(pin
-							(num "1")
-						)
-						(pin
-							(num "22")
+							(num "49")
 						)
 						(pin
 							(num "10")
-						)
-						(pin
-							(num "49")
 						)
 						(pin
 							(num "42")
 						)
 						(pin
 							(num "33")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "22")
 						)
 						(pin
 							(num "57")
@@ -4869,10 +4875,10 @@
 							(num "45")
 						)
 						(pin
-							(num "23")
+							(num "50")
 						)
 						(pin
-							(num "50")
+							(num "23")
 						)
 						(pin
 							(num "2")
@@ -5699,9 +5705,9 @@
 		)
 		(libpart
 			(lib "Connector")
-			(part "Micro_SD_Card")
-			(description "Micro SD Card Socket")
-			(docs "https://www.we-online.com/components/products/datasheet/693072010801.pdf")
+			(part "Micro_SD_Card_Det2")
+			(description "Micro SD Card Socket with two card detection pins")
+			(docs "https://www.hirose.com/en/product/document?clcode=&productname=&series=DM3&documenttype=Catalog&lang=en&documentid=D49662_en")
 			(footprints
 				(fp "microSD*")
 			)
@@ -5709,14 +5715,14 @@
 				(field
 					(name "Reference") "J")
 				(field
-					(name "Value") "Micro_SD_Card")
+					(name "Value") "Micro_SD_Card_Det2")
 				(field
 					(name "Footprint")
 				)
 				(field
-					(name "Datasheet") "https://www.we-online.com/components/products/datasheet/693072010801.pdf")
+					(name "Datasheet") "https://www.hirose.com/en/product/document?clcode=&productname=&series=DM3&documenttype=Catalog&lang=en&documentid=D49662_en")
 				(field
-					(name "Description") "Micro SD Card Socket")
+					(name "Description") "Micro SD Card Socket with two card detection pins")
 			)
 			(pins
 				(pin
@@ -5758,6 +5764,16 @@
 					(num "8")
 					(name "DAT1")
 					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "DET_B")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "DET_A")
+					(type "passive")
 				)
 				(pin
 					(num "SH")
@@ -8987,6 +9003,28 @@
 		)
 		(net
 			(code "77")
+			(name "unconnected-(J3-DET_A-Pad10)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "10")
+				(pinfunction "DET_A_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "78")
+			(name "unconnected-(J3-DET_B-Pad9)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "9")
+				(pinfunction "DET_B_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "79")
 			(name "unconnected-(U1-GPIO0-Pad2)")
 			(class "Default")
 			(node
@@ -8997,7 +9035,7 @@
 			)
 		)
 		(net
-			(code "78")
+			(code "80")
 			(name "unconnected-(U1-GPIO1-Pad3)")
 			(class "Default")
 			(node
@@ -9008,7 +9046,7 @@
 			)
 		)
 		(net
-			(code "79")
+			(code "81")
 			(name "unconnected-(U1-GPIO14-Pad17)")
 			(class "Default")
 			(node
@@ -9019,7 +9057,7 @@
 			)
 		)
 		(net
-			(code "80")
+			(code "82")
 			(name "unconnected-(U1-GPIO15-Pad18)")
 			(class "Default")
 			(node
@@ -9030,7 +9068,7 @@
 			)
 		)
 		(net
-			(code "81")
+			(code "83")
 			(name "unconnected-(U1-GPIO16-Pad27)")
 			(class "Default")
 			(node
@@ -9041,7 +9079,7 @@
 			)
 		)
 		(net
-			(code "82")
+			(code "84")
 			(name "unconnected-(U1-GPIO17-Pad28)")
 			(class "Default")
 			(node
@@ -9052,7 +9090,7 @@
 			)
 		)
 		(net
-			(code "83")
+			(code "85")
 			(name "unconnected-(U1-GPIO23-Pad35)")
 			(class "Default")
 			(node
@@ -9063,7 +9101,7 @@
 			)
 		)
 		(net
-			(code "84")
+			(code "86")
 			(name "unconnected-(U1-GPIO24-Pad36)")
 			(class "Default")
 			(node
@@ -9074,7 +9112,7 @@
 			)
 		)
 		(net
-			(code "85")
+			(code "87")
 			(name "unconnected-(U1-GPIO25-Pad37)")
 			(class "Default")
 			(node
@@ -9085,7 +9123,7 @@
 			)
 		)
 		(net
-			(code "86")
+			(code "88")
 			(name "unconnected-(U1-GPIO26{slash}ADC0-Pad38)")
 			(class "Default")
 			(node
@@ -9096,7 +9134,7 @@
 			)
 		)
 		(net
-			(code "87")
+			(code "89")
 			(name "unconnected-(U1-GPIO27{slash}ADC1-Pad39)")
 			(class "Default")
 			(node
@@ -9107,7 +9145,7 @@
 			)
 		)
 		(net
-			(code "88")
+			(code "90")
 			(name "unconnected-(U1-GPIO28{slash}ADC2-Pad40)")
 			(class "Default")
 			(node
@@ -9118,7 +9156,7 @@
 			)
 		)
 		(net
-			(code "89")
+			(code "91")
 			(name "unconnected-(U1-GPIO29{slash}ADC3-Pad41)")
 			(class "Default")
 			(node
@@ -9129,7 +9167,7 @@
 			)
 		)
 		(net
-			(code "90")
+			(code "92")
 			(name "unconnected-(U5-DM3-Pad6)")
 			(class "Default")
 			(node
@@ -9140,7 +9178,7 @@
 			)
 		)
 		(net
-			(code "91")
+			(code "93")
 			(name "unconnected-(U5-DM4-Pad4)")
 			(class "Default")
 			(node
@@ -9151,7 +9189,7 @@
 			)
 		)
 		(net
-			(code "92")
+			(code "94")
 			(name "unconnected-(U5-DP3-Pad7)")
 			(class "Default")
 			(node
@@ -9162,7 +9200,7 @@
 			)
 		)
 		(net
-			(code "93")
+			(code "95")
 			(name "unconnected-(U5-DP4-Pad5)")
 			(class "Default")
 			(node
@@ -9173,7 +9211,7 @@
 			)
 		)
 		(net
-			(code "94")
+			(code "96")
 			(name "unconnected-(U5-DRV{slash}CHRGEN-Pad22)")
 			(class "Default")
 			(node
@@ -9184,7 +9222,7 @@
 			)
 		)
 		(net
-			(code "95")
+			(code "97")
 			(name "unconnected-(U5-LED1{slash}EESCL-Pad23)")
 			(class "Default")
 			(node
@@ -9195,7 +9233,7 @@
 			)
 		)
 		(net
-			(code "96")
+			(code "98")
 			(name "unconnected-(U5-LED2{slash}JLEDEN-Pad24)")
 			(class "Default")
 			(node
@@ -9206,7 +9244,7 @@
 			)
 		)
 		(net
-			(code "97")
+			(code "99")
 			(name "unconnected-(U5-PWRJ-Pad25)")
 			(class "Default")
 			(node
@@ -9217,7 +9255,7 @@
 			)
 		)
 		(net
-			(code "98")
+			(code "100")
 			(name "unconnected-(U5-TESTJ{slash}EESDA-Pad27)")
 			(class "Default")
 			(node

@@ -11,7 +11,7 @@
 "H1,H2,H3,H4","4","M3","","","","","${EXCLUDE_FROM_POS_FILES}","MountingHole:MountingHole_3.2mm_M3","",""
 "J1","1","USB-C","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12","https://www.usb.org/sites/default/files/documents/usb_type-c.zip",""
 "J2","1","HDMI_A","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_Video:HDMI_A_Molex_208658-1001_Horizontal","https://en.wikipedia.org/wiki/HDMI",""
-"J3","1","microSD","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_Card:microSD_HC_Wuerth_693072010801","https://www.we-online.com/components/products/datasheet/693072010801.pdf",""
+"J3","1","104031-0811","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_Card:microSD_HC_Molex_104031-0811","https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf",""
 "J7","1","SWD","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","",""
 "J8","1","USB-A (P1)","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_USB:USB_A_Molex_67643_Horizontal","https://www.molex.com/en-us/products/part-detail/676430910",""
 "J9","1","USB-A (P2)","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_USB:USB_A_Molex_67643_Horizontal","https://www.molex.com/en-us/products/part-detail/676430910",""
