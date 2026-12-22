@@ -12274,6 +12274,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 365.76 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "68d2e900-a705-4343-a2b8-9f165e6de8b1")
 		)
@@ -12674,6 +12685,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 233.68 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -13092,6 +13114,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5333729"
+			(at 332.74 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "28779564-694d-48d5-90cf-fd945e47c20e")
 		)
@@ -13289,6 +13322,17 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
+			(at 114.3 54.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C125098"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13555,6 +13599,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 314.96 231.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2ddaebf9-79e2-44fc-aa1c-e2fd0afea2ff")
 		)
@@ -13734,6 +13789,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2798029"
+			(at 274.32 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "af57d64c-d98e-4d31-894c-515b10d82e56")
 		)
@@ -13841,7 +13907,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -14148,6 +14214,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 388.62 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fd1eab99-c37b-497d-a3ae-976fb4f8d935")
 		)
@@ -14316,6 +14393,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 199.39 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14581,6 +14669,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 203.2 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "04aa48cd-7554-4c56-8def-5a220dd3360f")
 		)
@@ -14828,6 +14927,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 314.96 233.68 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -15170,6 +15280,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 199.39 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "121955de-dfac-4dbd-ad9c-d7eeb0b15833")
 		)
@@ -15261,6 +15382,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 105.41 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15364,6 +15496,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 233.68 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15619,6 +15762,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 43.18 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22548"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15963,6 +16117,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 58.42 48.26 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "db99c77d-50f4-4ee6-aaef-d96a008c8685")
 		)
@@ -16141,6 +16306,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 165.1 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7c59ddb5-5653-4daf-9490-53987ea8376e")
 		)
@@ -16232,6 +16408,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 195.58 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16343,6 +16530,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 347.98 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ca7993cf-9e7b-428d-b243-fa187b10da53")
 		)
@@ -16441,7 +16639,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16584,6 +16782,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 381 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16762,6 +16971,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 381 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C98220"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17027,6 +17247,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 218.44 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "36591c90-d06b-4517-9112-ec3727be8d4b")
 		)
@@ -17118,6 +17349,17 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
+			(at 193.04 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C163512"
 			(at 193.04 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -17385,6 +17627,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137753"
+			(at 172.72 139.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a5863dc0-73a1-4fe5-9eb4-f87a37756b83")
 		)
@@ -17640,6 +17893,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 373.38 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3d5547a0-01a5-4f97-ae59-ec8ec6ed9dfa")
 		)
@@ -17796,6 +18060,39 @@
 				)
 			)
 		)
+		(property "MPN" "2.54-1*3P"
+			(at 53.34 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOOMELE"
+			(at 53.34 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49257"
+			(at 53.34 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "122e00f0-1eed-41d1-b632-5bba9c68eacf")
 		)
@@ -17900,6 +18197,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C596818"
+			(at 128.27 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ca5d1899-d4c4-48ef-9317-32cc95875217")
 		)
@@ -17991,6 +18299,17 @@
 			)
 		)
 		(property "Manufacturer" "Raspberry Pi"
+			(at 205.74 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2040"
 			(at 205.74 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -18267,6 +18586,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 187.96 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d6def5dd-bf2f-4279-8e59-181c6d548e16")
 		)
@@ -18358,6 +18688,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 73.66 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18546,6 +18887,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 325.12 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc013093-2480-4a15-9fa0-4b8774f495a7")
 		)
@@ -18637,6 +18989,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 254 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C5673"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18902,6 +19265,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C5673"
+			(at 226.06 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "5bdc3a47-7cbb-449a-95bd-76b1fe1b2ab1")
 		)
@@ -19003,6 +19377,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 171.45 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46a7e88f-af60-407b-9c05-8e4e4d25db5f")
 		)
@@ -19094,6 +19479,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 180.34 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19283,6 +19679,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C2798029"
+			(at 274.32 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "53a01925-4ee3-408c-bb5a-932cc879ac69")
 		)
@@ -19393,6 +19800,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 373.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ca66c6c5-ff59-4538-b126-213d32040d3a")
 		)
@@ -19414,7 +19832,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -19559,6 +19977,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 233.68 132.08 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19815,6 +20244,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 233.68 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20229,7 +20669,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -20461,6 +20901,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C105580"
+			(at 58.42 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb966b06-0f73-439a-b1a4-adcf4c244526")
 		)
@@ -20552,6 +21003,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 158.75 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1644"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20883,6 +21345,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 314.96 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21478,6 +21951,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 172.72 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c20e70db-f9ec-4d5c-81f6-ae58341f02b9")
 		)
@@ -21844,6 +22328,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 210.82 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "06bef187-7c49-4447-8160-ae66ea82dd06")
 		)
@@ -22176,6 +22671,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137754"
+			(at 233.68 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c2015b96-634f-4f8a-9281-420916745a27")
 		)
@@ -22353,6 +22859,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1644"
+			(at 166.37 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6bd0035-859b-4ed0-a931-9fca962e2d9a")
 		)
@@ -22446,6 +22963,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 233.68 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C137754"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22557,6 +23085,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C163512"
+			(at 193.04 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4e8eb5e5-ab16-4827-a65a-5936f664b3cc")
 		)
@@ -22648,6 +23187,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -22836,6 +23386,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 168.91 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cb999d60-4002-4c49-b47e-63ac4d969e01")
 		)
@@ -22937,6 +23498,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 238.76 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "97ce6d54-b71c-44b8-a6ca-559246a16918")
 		)
@@ -23028,6 +23600,17 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
+			(at 332.74 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C916313"
 			(at 332.74 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -23183,6 +23766,17 @@
 			)
 		)
 		(property "MPN" "CL10A106KP8NNNC"
+			(at 156.21 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 156.21 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23438,6 +24032,17 @@
 			)
 		)
 		(property "Manufacturer" "Diodes Inc."
+			(at 86.36 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C500795"
 			(at 86.36 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -23808,6 +24413,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 246.38 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24383,6 +24999,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137754"
+			(at 233.68 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d917a5e1-25b2-4fef-b715-d8ee3caf187a")
 		)
@@ -24627,6 +25254,17 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
+			(at 100.33 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C11355"
 			(at 100.33 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -25068,6 +25706,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 161.29 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b49a7de8-9720-44b4-9d22-81c85105c016")
 		)
@@ -25400,6 +26049,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C114612"
+			(at 130.81 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85121ab9-9547-414f-9e43-27ce0779ea2b")
 		)
@@ -25655,6 +26315,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1591"
+			(at 176.53 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ba90b05-9626-4bd5-a6cc-cedf37961158")
 		)
@@ -25823,6 +26494,17 @@
 			)
 		)
 		(property "Manufacturer" "Winbond"
+			(at 144.78 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C97521"
 			(at 144.78 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26108,6 +26790,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137753"
+			(at 172.72 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ee06b683-3ffa-4cd5-8841-59b69f7866d6")
 		)
@@ -26209,6 +26902,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14675"
+			(at 87.63 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5de9092d-77e5-41a5-99d2-ed6558318f10")
 		)
@@ -26300,6 +27004,17 @@
 			)
 		)
 		(property "Manufacturer" "Samsung"
+			(at 132.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1591"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26567,6 +27282,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C137754"
+			(at 233.68 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8e54bd2a-a3a8-49a9-b001-e9ef79be4de5")
 		)
@@ -26646,7 +27372,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C-31-M-12"
+		(property "MPN" "USB-C-16P-S"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -26657,7 +27383,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "HRO (Korean Hroparts)"
+		(property "Manufacturer" "JLCPCB Assembly"
+			(at 40.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C9900000831"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -26814,6 +27551,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C98220"
+			(at 130.81 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a75846c1-85b4-4e4e-9771-5af239818f2e")
 		)
@@ -26915,6 +27663,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C22548"
+			(at 114.3 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "77797b99-fcdf-44e2-9117-7a4b1556c63e")
 		)
@@ -27006,6 +27765,17 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
+			(at 172.72 177.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22548"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27129,7 +27899,7 @@
 				)
 			)
 		)
-		(property "Value" "104031-0811"
+		(property "Value" "TF PUSH"
 			(at 337.82 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27139,7 +27909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Card:microSD_HC_Molex_104031-0811"
+		(property "Footprint" "rp2040-retro-console:microSD_SHOUHAN_TF-PUSH"
 			(at 337.82 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -27150,7 +27920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/dc83ceb7bc09989eab2815b685da60e4.pdf?productCode=C393941"
 			(at 337.82 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -27172,7 +27942,7 @@
 				)
 			)
 		)
-		(property "MPN" "104031-0811"
+		(property "MPN" "TF PUSH"
 			(at 337.82 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -27183,7 +27953,18 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Molex"
+		(property "Manufacturer" "SHOU HAN"
+			(at 337.82 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C393941"
 			(at 337.82 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -27625,6 +28406,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C20625731"
+			(at 162.56 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "afc1de79-dda5-4b01-93e7-56d988cbb16d")
 		)
@@ -27722,6 +28514,17 @@
 			)
 		)
 		(property "Manufacturer" "Terminus Technology"
+			(at 151.13 242.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C42383361"
 			(at 151.13 242.57 0)
 			(hide yes)
 			(show_name no)

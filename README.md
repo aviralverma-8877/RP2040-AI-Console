@@ -14,7 +14,7 @@ built.
 - **Flash:** 16 MB QSPI flash (Winbond W25Q128JV)
 - **PSRAM:** 8 MB QSPI PSRAM (APMemory APS6404L) for extra working memory
 - **Video out:** HDMI connector (DVI/HDMI signalling driven from the RP2040 PIO)
-- **Storage:** Molex 104031-0811 push-pull microSD socket (J3) for games and assets
+- **Storage:** SHOU HAN TF PUSH push-push microSD socket (J3) for games and assets
 - **Controllers:** two USB-A host ports (P1 / P2) behind an **FE1.1s** USB 2.0
   hub, with an FSUSB42 USB mux
 - **Power:** USB-C input with CC resistors, polyfuse protection, and an
@@ -32,13 +32,14 @@ rp2040-retro-console/                 KiCad project (schematic, PCB, libraries)
 ├─ rp2040-retro-console.net           Netlist
 ├─ *-for-order.*                      Variant prepared for fabrication
 ├─ rp2040-retro-console.pretty/       Custom footprint library
+├─ 3dmodels/                          STEP models missing from KiCad's library
 ├─ vector-drafts/                     Earlier schematic drafts & SVG exports
 └─ *.png                              Layout detail renders
 
 rp2040-retro-console-manufacturing/   Fab & assembly outputs
 ├─ gerbers/                           Gerber + drill files
 ├─ rp2040-retro-console-gerbers.zip   Zipped Gerbers for upload to a fab
-├─ rp2040-retro-console-3d.png        3D preview (some models missing)
+├─ rp2040-retro-console-3d.png        3D preview of the assembled board
 ├─ rp2040-retro-console-placement.csv Component positions in mm
 ├─ J3-orientation.png                 Top view of the socket and card
 ├─ design-rules-check.json            DRC report
@@ -55,31 +56,91 @@ rp2040-retro-console-manufacturing/   Fab & assembly outputs
 
 ### Fitting the microSD socket
 
-Use **Molex 104031-0811** for J3. The old Würth socket and the uxcell socket
-are not approved substitutes for this footprint. See the [Molex drawing](https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf).
+Use the **SHOU HAN TF PUSH** (LCSC [C393941](https://www.lcsc.com/product-detail/C393941.html))
+for J3. Its footprint is `rp2040-retro-console:microSD_SHOUHAN_TF-PUSH`; other
+sockets, including the earlier Molex 104031-0811, do not fit it. See the
+[datasheet](https://datasheet.lcsc.com/datasheet/pdf/dc83ceb7bc09989eab2815b685da60e4.pdf?productCode=C393941).
+It is a push-push socket: push the card in to latch it, push again to eject.
 
 Viewed from the component side with the USB-A ports on the right, slide the
 card in from the **left edge** toward the RP2040. The row of eight terminals
-faces the left edge, with pin 1 (DAT2) nearest HDMI and pin 8 (DAT1) nearest
-the upper left mounting hole. The seated card extends about 2.9 mm past the
-board. Leave room to grip it and pull it out.
+is at the back of the socket, facing the board interior, with pin 1 (DAT2)
+nearest HDMI and pin 8 (DAT1) nearest the upper left mounting hole. The socket
+front is flush with the board edge, and a latched card sticks out a little
+past it so it can be pushed to eject. Keep the enclosure opening clear for that
+stroke.
 
 ![Top view of J3 with the card outline extending left of the vertical PCB edge and solder mask openings in purple](rp2040-retro-console-manufacturing/J3-orientation.png)
 
-For hand assembly, align the terminals, tack opposite shell tabs and recheck
-alignment before soldering the remaining joints. Pads 9 and 10 are unused
-card-detect contacts. All four shell tabs connect to ground. The 3D preview
-omits J3 because its STEP model was unavailable.
+For hand assembly, seat the two locating posts in their holes, tack opposite
+shell tabs and recheck alignment before soldering the remaining joints. Pad 9
+is the unused card-detect contact. The schematic symbol's second detect pin
+(pin 10) has no pad on this socket, so a schematic-parity check reports it;
+that warning is expected. All four shell tabs connect to ground.
 
 For factory assembly, the [placement CSV](rp2040-retro-console-manufacturing/rp2040-retro-console-placement.csv)
-uses KiCad coordinates in mm and lists J3 on top at +90°. Check the assembler's
+uses KiCad coordinates in mm and lists J3 on top at −90° (270°). Check the assembler's
 preview against the terminal row above because library rotation conventions vary.
+
+## Design checks
+
+The [DRC report](rp2040-retro-console-manufacturing/design-rules-check.json)
+has no unconnected nets and no clearance errors. It lists five
+`lib_footprint_mismatch` warnings for J1, J2, J8, J9 and U6, whose footprints
+differ from KiCad's stock copies, and the expected J3 pin 10 parity note
+described above. The [ERC report](rp2040-retro-console-manufacturing/electrical-rules-check.json)
+has no violations.
+
+The microSD lines (SCK, MOSI, MISO, CS) were simulated in ngspice. Each line was
+modelled as the driver, then the routed trace as a transmission line, then the
+receiver. The model used worst-case RP2040 drive (170 Ω at 4 mA, 57 Ω at 12 mA),
+a 10 pF card input and the 10k pull-ups. Each line carries about 19 pF, half the
+SD limit of 40 pF. No line rings: overshoot stays below 0.25 V.
+
+| Setting | Clock rise time | 25 MHz | 50 MHz (high speed) |
+|---|---|---|---|
+| RP2040 default 4 mA drive | about 7 ns | pass | fail: the limit is 3 ns |
+| RP2040 12 mA drive, fast slew | about 2.2 ns | pass | pass |
+
+SPI-mode SD at 25 MHz works with the default pin settings. To run the card at
+50 MHz, set the SD pins to 12 mA drive and fast slew in firmware with
+`gpio_set_drive_strength(pin, GPIO_DRIVE_STRENGTH_12MA)` and
+`gpio_set_slew_rate(pin, GPIO_SLEW_RATE_FAST)`.
 
 ## Bill of materials
 
 The full BOM lives in
-[`rp2040-retro-console/rp2040-retro-console.csv`](rp2040-retro-console/rp2040-retro-console.csv),
-including LCSC part numbers and datasheet links for the key ICs.
+[`rp2040-retro-console/rp2040-retro-console.csv`](rp2040-retro-console/rp2040-retro-console.csv).
+Each line gives the references, quantity, value, footprint, manufacturer, MPN,
+LCSC part number and datasheet link. The values come from the symbol fields in
+the schematic, so a BOM exported from KiCad carries the same data. Mounting
+holes H1–H4 are excluded because they are not purchased parts.
+
+F1 has no LCSC number because LCSC does not stock the Littelfuse 1206L150THYR.
+Order it elsewhere or choose a 1206 PTC fuse rated 1.5 A hold, at least 6 V.
+
+J1 uses JLCPCB part C9900000831 (USB-C-16P-S), a generic 16-pin USB-C
+receptacle. Its pinout and its shell and peg positions match the HRO
+TYPE-C-31-M-12 footprint. JLCPCB lists no stock or datasheet for it, so confirm
+availability with JLCPCB before ordering assembly. HRO TYPE-C-31-M-12 (LCSC
+C165948) fits the same footprint.
+
+## 3D models
+
+KiCad's 3D library has no model for J1, J3, SW1 or SW2, so the board uses
+these stand-ins:
+
+- **J1 (USB-C):** KiCad's GCT USB4105 16-pin top-mount model. Its outline,
+  pegs and shell legs match the HRO TYPE-C-31-M-12 footprint.
+- **J3 (microSD):** KiCad's Hirose DM3AT push-push model, shifted so its front
+  lines up with the TF PUSH. It is about 1 mm narrower than the real socket and
+  its contacts sit about 1.3 mm off the TF PUSH pads, so use it for looks only.
+- **SW1, SW2:** simplified STEP models in
+  [`rp2040-retro-console/3dmodels/`](rp2040-retro-console/3dmodels/).
+
+That folder also keeps simplified block models of J1 and J3 as a fallback.
+`make_models.py` rebuilds them from the footprint outlines; run
+`python3 make_models.py` in that folder. No extra packages are needed.
 
 ## License
 

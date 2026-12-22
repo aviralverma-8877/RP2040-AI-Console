@@ -2,8 +2,8 @@
 	(version "E")
 	(design
 		(source "rp2040-retro-console.kicad_sch")
-		(date "2026-12-22T07:15:31")
-		(tool "Eeschema 10.0.9")
+		(date "2026-12-22T08:41:46")
+		(tool "Eeschema 10.0.9-10.0.9~ubuntu24.04.1")
 		(sheet
 			(number "1")
 			(name "/")
@@ -65,6 +65,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C15850")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
@@ -84,6 +86,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
 			)
 			(property
 				(name "Sheetname")
@@ -131,6 +137,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C15850")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
@@ -150,6 +158,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
 			)
 			(property
 				(name "Sheetname")
@@ -197,6 +209,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -216,6 +230,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -263,6 +281,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -282,6 +302,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -329,6 +353,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -348,6 +374,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -395,6 +425,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -414,6 +446,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -461,6 +497,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -480,6 +518,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -527,6 +569,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -546,6 +590,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -593,6 +641,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -612,6 +662,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -659,6 +713,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -678,6 +734,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -725,6 +785,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C5673")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -744,6 +806,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C5673")
 			)
 			(property
 				(name "Sheetname")
@@ -791,6 +857,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -810,6 +878,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -857,6 +929,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -876,6 +950,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -923,6 +1001,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C5673")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -942,6 +1022,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C5673")
 			)
 			(property
 				(name "Sheetname")
@@ -989,6 +1073,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1008,6 +1094,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1055,6 +1145,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1644")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1074,6 +1166,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1644")
 			)
 			(property
 				(name "Sheetname")
@@ -1121,6 +1217,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1644")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1140,6 +1238,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1644")
 			)
 			(property
 				(name "Sheetname")
@@ -1187,6 +1289,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1206,6 +1310,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1253,6 +1361,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C15850")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
@@ -1272,6 +1382,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
 			)
 			(property
 				(name "Sheetname")
@@ -1319,6 +1433,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1338,6 +1454,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1385,6 +1505,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C45783")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
@@ -1404,6 +1526,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
 			)
 			(property
 				(name "Sheetname")
@@ -1451,6 +1577,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C45783")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
@@ -1470,6 +1598,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C45783")
 			)
 			(property
 				(name "Sheetname")
@@ -1517,6 +1649,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C15850")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0805_2012Metric")
 				(field
 					(name "Datasheet")
@@ -1536,6 +1670,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C15850")
 			)
 			(property
 				(name "Sheetname")
@@ -1583,6 +1721,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1602,6 +1742,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1649,6 +1793,8 @@
 				(field
 					(name "Manufacturer") "Samsung")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1668,6 +1814,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Samsung")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1715,6 +1865,8 @@
 				(field
 					(name "MPN") "CL10A106KP8NNNC")
 				(field
+					(name "LCSC") "C19702")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1734,6 +1886,10 @@
 			(property
 				(name "MPN")
 				(value "CL10A106KP8NNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C19702")
 			)
 			(property
 				(name "Sheetname")
@@ -1781,6 +1937,8 @@
 				(field
 					(name "MPN") "CL10B104KB8NNNC")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1800,6 +1958,10 @@
 			(property
 				(name "MPN")
 				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1847,6 +2009,8 @@
 				(field
 					(name "MPN") "CL10B104KB8NNNC")
 				(field
+					(name "LCSC") "C1591")
+				(field
 					(name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1866,6 +2030,10 @@
 			(property
 				(name "MPN")
 				(value "CL10B104KB8NNNC")
+			)
+			(property
+				(name "LCSC")
+				(value "C1591")
 			)
 			(property
 				(name "Sheetname")
@@ -1915,6 +2083,8 @@
 				(field
 					(name "Sim.Pins") "1=K 2=A")
 				(field
+					(name "LCSC") "C125098")
+				(field
 					(name "Footprint") "LED_SMD:LED_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -1938,6 +2108,10 @@
 			(property
 				(name "Sim.Pins")
 				(value "1=K 2=A")
+			)
+			(property
+				(name "LCSC")
+				(value "C125098")
 			)
 			(property
 				(name "Sheetname")
@@ -2051,6 +2225,8 @@
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
+					(name "LCSC") "C163512")
+				(field
 					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
 				(field
 					(name "Datasheet")
@@ -2070,6 +2246,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Littelfuse")
+			)
+			(property
+				(name "LCSC")
+				(value "C163512")
 			)
 			(property
 				(name "Sheetname")
@@ -2117,6 +2297,8 @@
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
+					(name "LCSC") "C163512")
+				(field
 					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
 				(field
 					(name "Datasheet")
@@ -2136,6 +2318,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Littelfuse")
+			)
+			(property
+				(name "LCSC")
+				(value "C163512")
 			)
 			(property
 				(name "Sheetname")
@@ -2200,6 +2386,9 @@
 				(value "rp2040-retro-console.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -2245,6 +2434,9 @@
 			(property
 				(name "Sheetfile")
 				(value "rp2040-retro-console.kicad_sch")
+			)
+			(property
+				(name "exclude_from_bom")
 			)
 			(property
 				(name "ki_keywords")
@@ -2294,6 +2486,9 @@
 				(value "rp2040-retro-console.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -2341,6 +2536,9 @@
 				(value "rp2040-retro-console.kicad_sch")
 			)
 			(property
+				(name "exclude_from_bom")
+			)
+			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -2368,9 +2566,11 @@
 			(description "USB 2.0-only 16P Type-C Receptacle connector")
 			(fields
 				(field
-					(name "MPN") "TYPE-C-31-M-12")
+					(name "MPN") "USB-C-16P-S")
 				(field
-					(name "Manufacturer") "HRO (Korean Hroparts)")
+					(name "Manufacturer") "JLCPCB Assembly")
+				(field
+					(name "LCSC") "C9900000831")
 				(field
 					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
 				(field
@@ -2385,11 +2585,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "TYPE-C-31-M-12")
+				(value "USB-C-16P-S")
 			)
 			(property
 				(name "Manufacturer")
-				(value "HRO (Korean Hroparts)")
+				(value "JLCPCB Assembly")
+			)
+			(property
+				(name "LCSC")
+				(value "C9900000831")
 			)
 			(property
 				(name "Sheetname")
@@ -2420,19 +2624,16 @@
 							(num "SH")
 						)
 						(pin
-							(num "A1")
-						)
-						(pin
-							(num "A12")
-						)
-						(pin
 							(num "B1")
 						)
 						(pin
 							(num "B12")
 						)
 						(pin
-							(num "A4")
+							(num "A1")
+						)
+						(pin
+							(num "A12")
 						)
 						(pin
 							(num "A9")
@@ -2442,6 +2643,9 @@
 						)
 						(pin
 							(num "B9")
+						)
+						(pin
+							(num "A4")
 						)
 						(pin
 							(num "A5")
@@ -2483,6 +2687,8 @@
 				(field
 					(name "Manufacturer") "Molex")
 				(field
+					(name "LCSC") "C916313")
+				(field
 					(name "Footprint") "Connector_Video:HDMI_A_Molex_208658-1001_Horizontal")
 				(field
 					(name "Datasheet") "https://en.wikipedia.org/wiki/HDMI")
@@ -2501,6 +2707,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Molex")
+			)
+			(property
+				(name "LCSC")
+				(value "C916313")
 			)
 			(property
 				(name "Sheetname")
@@ -2593,19 +2803,21 @@
 		)
 		(comp
 			(ref "J3")
-			(value "104031-0811")
-			(footprint "Connector_Card:microSD_HC_Molex_104031-0811")
-			(datasheet "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf")
+			(value "TF PUSH")
+			(footprint "rp2040-retro-console:microSD_SHOUHAN_TF-PUSH")
+			(datasheet "https://datasheet.lcsc.com/datasheet/pdf/dc83ceb7bc09989eab2815b685da60e4.pdf?productCode=C393941")
 			(description "Micro SD Card Socket")
 			(fields
 				(field
-					(name "MPN") "104031-0811")
+					(name "MPN") "TF PUSH")
 				(field
-					(name "Manufacturer") "Molex")
+					(name "Manufacturer") "SHOU HAN")
 				(field
-					(name "Footprint") "Connector_Card:microSD_HC_Molex_104031-0811")
+					(name "LCSC") "C393941")
 				(field
-					(name "Datasheet") "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/salesdrawingpdf/104/104031/1040310811_sd.pdf")
+					(name "Footprint") "rp2040-retro-console:microSD_SHOUHAN_TF-PUSH")
+				(field
+					(name "Datasheet") "https://datasheet.lcsc.com/datasheet/pdf/dc83ceb7bc09989eab2815b685da60e4.pdf?productCode=C393941")
 				(field
 					(name "Description") "Micro SD Card Socket")
 			)
@@ -2616,11 +2828,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "104031-0811")
+				(value "TF PUSH")
 			)
 			(property
 				(name "Manufacturer")
-				(value "Molex")
+				(value "SHOU HAN")
+			)
+			(property
+				(name "LCSC")
+				(value "C393941")
 			)
 			(property
 				(name "Sheetname")
@@ -2691,6 +2907,12 @@
 			(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
 			(fields
 				(field
+					(name "MPN") "2.54-1*3P")
+				(field
+					(name "Manufacturer") "BOOMELE")
+				(field
+					(name "LCSC") "C49257")
+				(field
 					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical")
 				(field
 					(name "Datasheet")
@@ -2702,6 +2924,18 @@
 				(lib "Connector_Generic")
 				(part "Conn_01x03")
 				(description "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "MPN")
+				(value "2.54-1*3P")
+			)
+			(property
+				(name "Manufacturer")
+				(value "BOOMELE")
+			)
+			(property
+				(name "LCSC")
+				(value "C49257")
 			)
 			(property
 				(name "Sheetname")
@@ -2753,6 +2987,8 @@
 				(field
 					(name "Manufacturer") "Molex")
 				(field
+					(name "LCSC") "C2798029")
+				(field
 					(name "Footprint") "Connector_USB:USB_A_Molex_67643_Horizontal")
 				(field
 					(name "Datasheet") "https://www.molex.com/en-us/products/part-detail/676430910")
@@ -2771,6 +3007,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Molex")
+			)
+			(property
+				(name "LCSC")
+				(value "C2798029")
 			)
 			(property
 				(name "Sheetname")
@@ -2828,6 +3068,8 @@
 				(field
 					(name "Manufacturer") "Molex")
 				(field
+					(name "LCSC") "C2798029")
+				(field
 					(name "Footprint") "Connector_USB:USB_A_Molex_67643_Horizontal")
 				(field
 					(name "Datasheet") "https://www.molex.com/en-us/products/part-detail/676430910")
@@ -2846,6 +3088,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Molex")
+			)
+			(property
+				(name "LCSC")
+				(value "C2798029")
 			)
 			(property
 				(name "Sheetname")
@@ -2902,6 +3148,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C105580")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -2921,6 +3169,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C105580")
 			)
 			(property
 				(name "Sheetname")
@@ -2968,6 +3220,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C105580")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -2987,6 +3241,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C105580")
 			)
 			(property
 				(name "Sheetname")
@@ -3034,6 +3292,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C22548")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3053,6 +3313,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C22548")
 			)
 			(property
 				(name "Sheetname")
@@ -3100,6 +3364,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137753")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3119,6 +3385,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137753")
 			)
 			(property
 				(name "Sheetname")
@@ -3166,6 +3436,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137753")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3185,6 +3457,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137753")
 			)
 			(property
 				(name "Sheetname")
@@ -3232,6 +3508,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C22548")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3251,6 +3529,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C22548")
 			)
 			(property
 				(name "Sheetname")
@@ -3298,6 +3580,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3317,6 +3601,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3364,6 +3652,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3383,6 +3673,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3430,6 +3724,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3449,6 +3745,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3496,6 +3796,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3515,6 +3817,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3562,6 +3868,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3581,6 +3889,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3628,6 +3940,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3647,6 +3961,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3694,6 +4012,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3713,6 +4033,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3760,6 +4084,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C137754")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3779,6 +4105,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C137754")
 			)
 			(property
 				(name "Sheetname")
@@ -3826,6 +4156,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3845,6 +4177,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -3892,6 +4228,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3911,6 +4249,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -3958,6 +4300,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -3977,6 +4321,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4024,6 +4372,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4043,6 +4393,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4090,6 +4444,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4109,6 +4465,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4156,6 +4516,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4175,6 +4537,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4222,6 +4588,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4241,6 +4609,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4288,6 +4660,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4307,6 +4681,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4354,6 +4732,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C22548")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4373,6 +4753,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C22548")
 			)
 			(property
 				(name "Sheetname")
@@ -4420,6 +4804,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C114612")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4439,6 +4825,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C114612")
 			)
 			(property
 				(name "Sheetname")
@@ -4486,6 +4876,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C98220")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4505,6 +4897,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C98220")
 			)
 			(property
 				(name "Sheetname")
@@ -4552,6 +4948,8 @@
 				(field
 					(name "Manufacturer") "Yageo")
 				(field
+					(name "LCSC") "C14675")
+				(field
 					(name "Footprint") "Resistor_SMD:R_0603_1608Metric")
 				(field
 					(name "Datasheet")
@@ -4571,6 +4969,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Yageo")
+			)
+			(property
+				(name "LCSC")
+				(value "C14675")
 			)
 			(property
 				(name "Sheetname")
@@ -4755,6 +5157,8 @@
 				(field
 					(name "Manufacturer") "Raspberry Pi")
 				(field
+					(name "LCSC") "C2040")
+				(field
 					(name "Footprint") "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm")
 				(field
 					(name "Datasheet") "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf")
@@ -4773,6 +5177,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Raspberry Pi")
+			)
+			(property
+				(name "LCSC")
+				(value "C2040")
 			)
 			(property
 				(name "Sheetname")
@@ -4848,22 +5256,22 @@
 							(num "43")
 						)
 						(pin
+							(num "22")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
 							(num "49")
 						)
 						(pin
 							(num "10")
 						)
 						(pin
-							(num "42")
-						)
-						(pin
-							(num "33")
-						)
-						(pin
 							(num "1")
-						)
-						(pin
-							(num "22")
 						)
 						(pin
 							(num "57")
@@ -4875,10 +5283,10 @@
 							(num "45")
 						)
 						(pin
-							(num "50")
+							(num "23")
 						)
 						(pin
-							(num "23")
+							(num "50")
 						)
 						(pin
 							(num "2")
@@ -4986,6 +5394,8 @@
 				(field
 					(name "Manufacturer") "Winbond")
 				(field
+					(name "LCSC") "C97521")
+				(field
 					(name "Footprint") "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf")
@@ -5004,6 +5414,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Winbond")
+			)
+			(property
+				(name "LCSC")
+				(value "C97521")
 			)
 			(property
 				(name "Sheetname")
@@ -5070,6 +5484,8 @@
 				(field
 					(name "Manufacturer") "AP Memory")
 				(field
+					(name "LCSC") "C5333729")
+				(field
 					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
 					(name "Datasheet") "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf")
@@ -5088,6 +5504,10 @@
 			(property
 				(name "Manufacturer")
 				(value "AP Memory")
+			)
+			(property
+				(name "LCSC")
+				(value "C5333729")
 			)
 			(property
 				(name "Sheetname")
@@ -5154,6 +5574,8 @@
 				(field
 					(name "Manufacturer") "Diodes Inc.")
 				(field
+					(name "LCSC") "C500795")
+				(field
 					(name "Footprint") "Package_TO_SOT_SMD:SOT-223-3_TabPin2")
 				(field
 					(name "Datasheet") "https://www.diodes.com/assets/Datasheets/AP7361C.pdf")
@@ -5172,6 +5594,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Diodes Inc.")
+			)
+			(property
+				(name "LCSC")
+				(value "C500795")
 			)
 			(property
 				(name "Sheetname")
@@ -5223,6 +5649,8 @@
 				(field
 					(name "Manufacturer") "Terminus Technology")
 				(field
+					(name "LCSC") "C42383361")
+				(field
 					(name "Footprint") "Package_SO:SSOP-28_3.9x9.9mm_P0.635mm")
 				(field
 					(name "Datasheet") "https://datasheet.lcsc.com/datasheet/pdf/8efa8612c1a2f686a78bf25f13e77c9f.pdf")
@@ -5241,6 +5669,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Terminus Technology")
+			)
+			(property
+				(name "LCSC")
+				(value "C42383361")
 			)
 			(property
 				(name "Sheetname")
@@ -5363,6 +5795,8 @@
 				(field
 					(name "Manufacturer") "onsemi")
 				(field
+					(name "LCSC") "C11355")
+				(field
 					(name "Footprint") "Package_SO:MSOP-10_3x3mm_P0.5mm")
 				(field
 					(name "Datasheet") "https://www.onsemi.com/download/data-sheet/pdf/fsusb42-d.pdf")
@@ -5381,6 +5815,10 @@
 			(property
 				(name "Manufacturer")
 				(value "onsemi")
+			)
+			(property
+				(name "LCSC")
+				(value "C11355")
 			)
 			(property
 				(name "Sheetname")
@@ -5448,6 +5886,8 @@
 				(field
 					(name "Manufacturer") "Abracon")
 				(field
+					(name "LCSC") "C20625731")
+				(field
 					(name "Footprint") "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm")
 				(field
 					(name "Datasheet")
@@ -5467,6 +5907,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Abracon")
+			)
+			(property
+				(name "LCSC")
+				(value "C20625731")
 			)
 			(property
 				(name "Sheetname")
@@ -5521,6 +5965,8 @@
 				(field
 					(name "Manufacturer") "Abracon")
 				(field
+					(name "LCSC") "C596818")
+				(field
 					(name "Footprint") "Crystal:Crystal_SMD_HC49-SD")
 				(field
 					(name "Datasheet") "https://abracon.com/Resonators/ABLS.pdf")
@@ -5539,6 +5985,10 @@
 			(property
 				(name "Manufacturer")
 				(value "Abracon")
+			)
+			(property
+				(name "LCSC")
+				(value "C596818")
 			)
 			(property
 				(name "Sheetname")
