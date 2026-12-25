@@ -8544,6 +8544,686 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_02x10_Odd_Even"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_02x10_Odd_Even"
+				(at 1.27 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_2x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_02x10_Odd_Even_1_1"
+				(rectangle
+					(start -1.27 11.43)
+					(end 3.81 -13.97)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -12.573)
+					(end 0 -12.827)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 10.287)
+					(end 2.54 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 7.747)
+					(end 2.54 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 5.207)
+					(end 2.54 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 2.667)
+					(end 2.54 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 0.127)
+					(end 2.54 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -2.413)
+					(end 2.54 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -4.953)
+					(end 2.54 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -7.493)
+					(end 2.54 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -10.033)
+					(end 2.54 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.81 -12.573)
+					(end 2.54 -12.827)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 10.16 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name "Pin_10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 3.81)
+					(name "Pin_12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 3.81)
+					(name "Pin_14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 3.81)
+					(name "Pin_16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 180)
+					(length 3.81)
+					(name "Pin_18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "Pin_19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -12.7 180)
+					(length 3.81)
+					(name "Pin_20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "BUTTONS: RESET and BOOTSEL"
 		(exclude_from_sim no)
@@ -8803,12 +9483,6 @@
 		(uuid "3e1418c5-2427-4bfa-83dc-540fe66e2e13")
 	)
 	(junction
-		(at 151.13 209.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40f6b72e-315d-4a9a-92d7-e5f89d891af8")
-	)
-	(junction
 		(at 151.13 207.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8910,8 +9584,14 @@
 		(color 0 0 0 0)
 		(uuid "ef3609b4-0317-4f7a-842a-fcf00cd9ffd3")
 	)
-	(no_connect (at 312.42 172.72) (uuid "e5dd4bfc-7674-4d83-ac57-05efc8ccb5b9"))
-	(no_connect (at 312.42 170.18) (uuid "96111df7-6bf2-46e0-aa30-bcd700f55365"))
+	(no_connect
+		(at 312.42 172.72)
+		(uuid "e5dd4bfc-7674-4d83-ac57-05efc8ccb5b9")
+	)
+	(no_connect
+		(at 312.42 170.18)
+		(uuid "96111df7-6bf2-46e0-aa30-bcd700f55365")
+	)
 	(no_connect
 		(at 163.83 234.95)
 		(uuid "02143174-b7fe-4d6e-b5cf-54139836f293")
@@ -8923,14 +9603,6 @@
 	(no_connect
 		(at 53.34 68.58)
 		(uuid "1b44c4ff-2fbf-4052-a686-43da3f6796d7")
-	)
-	(no_connect
-		(at 228.6 149.86)
-		(uuid "2500b1e6-1f49-41af-b952-9669de22c10f")
-	)
-	(no_connect
-		(at 228.6 185.42)
-		(uuid "38291ff4-c92a-458b-8658-b4322d8fa17a")
 	)
 	(no_connect
 		(at 163.83 229.87)
@@ -8945,24 +9617,12 @@
 		(uuid "47854fd0-8a6c-490e-ad41-feea34b64e76")
 	)
 	(no_connect
-		(at 228.6 187.96)
-		(uuid "50fdf421-6b96-4a82-badb-8fec3ff63fc8")
-	)
-	(no_connect
 		(at 163.83 250.19)
 		(uuid "51c2b301-c7d7-4457-817f-0a863823523b")
 	)
 	(no_connect
-		(at 228.6 172.72)
-		(uuid "5567fcb6-739a-4ae7-acc0-05d5bbde83a0")
-	)
-	(no_connect
 		(at 133.35 252.73)
 		(uuid "56be75b0-21f2-4595-a757-4b4069a6de03")
-	)
-	(no_connect
-		(at 228.6 152.4)
-		(uuid "59c4325c-a812-47f2-b505-a48181cac229")
 	)
 	(no_connect
 		(at 163.83 245.11)
@@ -8977,52 +9637,20 @@
 		(uuid "79a0285d-82fa-4600-97be-0e864a927281")
 	)
 	(no_connect
-		(at 228.6 190.5)
-		(uuid "82d047fd-6da3-47dd-bfb8-b591eb0801b0")
-	)
-	(no_connect
 		(at 163.83 242.57)
 		(uuid "82fc0d23-6472-4334-bf46-71ee354d30b4")
-	)
-	(no_connect
-		(at 228.6 114.3)
-		(uuid "9667dc7d-1af6-4828-96b3-feeb8dff38d9")
-	)
-	(no_connect
-		(at 228.6 177.8)
-		(uuid "a3097f81-2bfd-421d-876c-0cfc3b1d51b5")
 	)
 	(no_connect
 		(at 320.04 66.04)
 		(uuid "a3db938d-82c1-4c45-9101-0c45487499f6")
 	)
 	(no_connect
-		(at 228.6 116.84)
-		(uuid "a46f8424-ad10-4355-8f23-226151a9dcc2")
-	)
-	(no_connect
-		(at 228.6 154.94)
-		(uuid "aa04e409-7d86-44a3-bc9a-255afd73a9dc")
-	)
-	(no_connect
 		(at 320.04 78.74)
 		(uuid "aef6b086-d644-44a4-bfbf-6289250c33e0")
 	)
 	(no_connect
-		(at 228.6 157.48)
-		(uuid "cb18ab56-d12b-4ef0-8763-a1c95a6aee93")
-	)
-	(no_connect
-		(at 228.6 182.88)
-		(uuid "d1ad72ad-e631-4d55-a8af-cd8d75c1ff9c")
-	)
-	(no_connect
 		(at 320.04 81.28)
 		(uuid "d4e27071-4728-4417-b915-2c9acbd3f0c2")
-	)
-	(no_connect
-		(at 228.6 175.26)
-		(uuid "e615f726-d4dc-4b7d-8df8-5bc08c036dcd")
 	)
 	(no_connect
 		(at 320.04 71.12)
@@ -9937,16 +10565,6 @@
 			(type default)
 		)
 		(uuid "573b0668-ca01-48bc-a3ae-59f51bdb1542")
-	)
-	(wire
-		(pts
-			(xy 146.05 209.55) (xy 151.13 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "574ccf88-ac2d-44ff-950a-2e7b5e4b16c9")
 	)
 	(wire
 		(pts
@@ -11380,16 +11998,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 212.09) (xy 146.05 209.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3e24067-4559-4300-89e7-9fcda2314906")
-	)
-	(wire
-		(pts
 			(xy 177.8 129.54) (xy 172.72 129.54)
 		)
 		(stroke
@@ -12219,7 +12827,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12252,7 +12860,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12274,7 +12882,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 365.76 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -12640,7 +13248,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -12673,7 +13281,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -12695,7 +13303,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -13266,7 +13874,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
+		(property "Footprint" "LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13299,7 +13907,7 @@
 				)
 			)
 		)
-		(property "MPN" "LTST-C191KGKT"
+		(property "MPN" "LTST-C150KGKT"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13332,7 +13940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C125098"
+		(property "LCSC" "C125085"
 			(at 114.3 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -13544,7 +14152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -13577,7 +14185,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -13599,7 +14207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 314.96 231.14 90)
 			(hide yes)
 			(show_name no)
@@ -14159,7 +14767,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14192,7 +14800,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14214,7 +14822,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 388.62 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14348,7 +14956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14381,7 +14989,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14403,7 +15011,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 199.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -14614,7 +15222,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14647,7 +15255,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14669,7 +15277,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 203.2 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -14882,7 +15490,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -14915,7 +15523,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -14937,7 +15545,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 314.96 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -15225,7 +15833,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15258,7 +15866,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A226MAQNNNE"
+		(property "MPN" "CL31A226KAHNNNE"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15280,7 +15888,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C12891"
 			(at 199.39 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -15337,7 +15945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15370,7 +15978,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15392,7 +16000,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 105.41 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15451,7 +16059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15484,7 +16092,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15506,7 +16114,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -15717,7 +16325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15750,7 +16358,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "RC1206FR-071KL"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -15772,7 +16380,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C131398"
 			(at 43.18 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -16062,7 +16670,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16095,7 +16703,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "RC1206FR-075K1L"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16117,7 +16725,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105580"
+		(property "LCSC" "C163372"
 			(at 58.42 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -16251,7 +16859,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16284,7 +16892,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16306,7 +16914,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16363,7 +16971,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16396,7 +17004,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16418,7 +17026,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 195.58 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -16475,7 +17083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16508,7 +17116,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16530,7 +17138,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 347.98 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -16737,7 +17345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16770,7 +17378,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16792,7 +17400,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 381 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -16926,7 +17534,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16959,7 +17567,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -16981,7 +17589,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 381 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17192,7 +17800,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 218.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17225,7 +17833,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 218.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17247,7 +17855,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 218.44 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -17572,7 +18180,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17605,7 +18213,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0727RL"
+		(property "MPN" "RC1206FR-0727RL"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17627,7 +18235,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137753"
+		(property "LCSC" "C137339"
 			(at 172.72 139.7 90)
 			(hide yes)
 			(show_name no)
@@ -17838,7 +18446,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17871,7 +18479,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -17893,7 +18501,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 373.38 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -18531,7 +19139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 187.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18564,7 +19172,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 187.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18586,7 +19194,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 187.96 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18643,7 +19251,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18676,7 +19284,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31B106KBHNNNE"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18698,7 +19306,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C89632"
 			(at 73.66 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -18832,7 +19440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 325.12 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18865,7 +19473,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31B106KBHNNNE"
 			(at 325.12 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18887,7 +19495,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C89632"
 			(at 325.12 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -18944,7 +19552,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18977,7 +19585,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL31B105KBHNNNE"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -18999,7 +19607,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5673"
+		(property "LCSC" "C1848"
 			(at 254 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19210,7 +19818,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 226.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19243,7 +19851,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A105KA8NNNC"
+		(property "MPN" "CL31B105KBHNNNE"
 			(at 226.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19265,7 +19873,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5673"
+		(property "LCSC" "C1848"
 			(at 226.06 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19322,7 +19930,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 171.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19355,7 +19963,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31B106KBHNNNE"
 			(at 171.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19377,7 +19985,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C89632"
 			(at 171.45 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -19434,7 +20042,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19467,7 +20075,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19489,7 +20097,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 180.34 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -19745,7 +20353,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19778,7 +20386,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19800,7 +20408,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 373.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -19932,7 +20540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19965,7 +20573,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -19987,7 +20595,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 132.08 90)
 			(hide yes)
 			(show_name no)
@@ -20199,7 +20807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20232,7 +20840,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20254,7 +20862,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -20846,7 +21454,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20879,7 +21487,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-075K1L"
+		(property "MPN" "RC1206FR-075K1L"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20901,7 +21509,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C105580"
+		(property "LCSC" "C163372"
 			(at 58.42 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -20958,7 +21566,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -20991,7 +21599,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C150JB8NNNC"
+		(property "MPN" "CC1206JRNPO9BN150"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -21002,7 +21610,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Yageo"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -21013,7 +21621,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1644"
+		(property "LCSC" "C541476"
 			(at 158.75 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -21300,7 +21908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21333,7 +21941,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21355,7 +21963,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 314.96 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -21896,7 +22504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 172.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -21929,7 +22537,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 172.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -21951,7 +22559,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 172.72 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22273,7 +22881,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22306,7 +22914,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22328,7 +22936,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 210.82 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -22616,7 +23224,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22649,7 +23257,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22671,7 +23279,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -22804,7 +23412,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22837,7 +23445,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10C150JB8NNNC"
+		(property "MPN" "CC1206JRNPO9BN150"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22848,7 +23456,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung"
+		(property "Manufacturer" "Yageo"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22859,7 +23467,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1644"
+		(property "LCSC" "C541476"
 			(at 166.37 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -22918,7 +23526,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22951,7 +23559,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -22973,7 +23581,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -23142,7 +23750,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23175,7 +23783,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21A106KAYNNNE"
+		(property "MPN" "CL31B106KBHNNNE"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23197,7 +23805,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15850"
+		(property "LCSC" "C89632"
 			(at 99.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23331,7 +23939,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 168.91 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23375,7 +23983,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 168.91 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23386,7 +23994,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 168.91 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23443,7 +24051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23476,7 +24084,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23498,7 +24106,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 238.76 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -23721,7 +24329,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 156.21 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23765,7 +24373,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A106KP8NNNC"
+		(property "MPN" "CL31B106KBHNNNE"
 			(at 156.21 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -23776,7 +24384,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C89632"
 			(at 156.21 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -24368,7 +24976,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24401,7 +25009,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24423,7 +25031,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 246.38 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -24944,7 +25552,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -24977,7 +25585,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -24999,7 +25607,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 144.78 90)
 			(hide yes)
 			(show_name no)
@@ -25651,7 +26259,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 161.29 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25695,7 +26303,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 161.29 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25706,7 +26314,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 161.29 279.4 0)
 			(hide yes)
 			(show_name no)
@@ -25994,7 +26602,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26027,7 +26635,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-072K7L"
+		(property "MPN" "RC1206FR-072K7L"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26049,7 +26657,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C114612"
+		(property "LCSC" "C137330"
 			(at 130.81 262.89 0)
 			(hide yes)
 			(show_name no)
@@ -26260,7 +26868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 176.53 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -26293,7 +26901,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 176.53 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -26315,7 +26923,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 176.53 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -26735,7 +27343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26768,7 +27376,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0727RL"
+		(property "MPN" "RC1206FR-0727RL"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26790,7 +27398,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137753"
+		(property "LCSC" "C137339"
 			(at 172.72 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -26847,7 +27455,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26880,7 +27488,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07100KL"
+		(property "MPN" "RC1206FR-07100KL"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26902,7 +27510,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14675"
+		(property "LCSC" "C137393"
 			(at 87.63 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -26959,7 +27567,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26992,7 +27600,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KB8NNNC"
+		(property "MPN" "CL31B104KBCNNNC"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -27014,7 +27622,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C1591"
+		(property "LCSC" "C24497"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -27227,7 +27835,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27260,7 +27868,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07270RL"
+		(property "MPN" "RC1206FR-07270RL"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27282,7 +27890,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137754"
+		(property "LCSC" "C137341"
 			(at 233.68 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -27496,7 +28104,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27529,7 +28137,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0710KL"
+		(property "MPN" "RC1206FR-0710KL"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27551,7 +28159,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C98220"
+		(property "LCSC" "C132649"
 			(at 130.81 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -27608,7 +28216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27641,7 +28249,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "RC1206FR-071KL"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27663,7 +28271,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C131398"
 			(at 114.3 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -27720,7 +28328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27753,7 +28361,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071KL"
+		(property "MPN" "RC1206FR-071KL"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27775,7 +28383,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22548"
+		(property "LCSC" "C131398"
 			(at 172.72 177.8 90)
 			(hide yes)
 			(show_name no)
@@ -27996,8 +28604,12 @@
 		(pin "1"
 			(uuid "a6cf6b4e-b029-4595-b709-028b4970dcd0")
 		)
-		(pin "9" (uuid "03d8bd13-1e01-476e-ab9e-463e8a021db2"))
-		(pin "10" (uuid "9337c3d2-82f0-4220-8e57-f40858e312ba"))
+		(pin "9"
+			(uuid "03d8bd13-1e01-476e-ab9e-463e8a021db2")
+		)
+		(pin "10"
+			(uuid "9337c3d2-82f0-4220-8e57-f40858e312ba")
+		)
 		(pin "SH"
 			(uuid "294d1371-0fa4-4eb8-80dc-a55b2410d833")
 		)
@@ -28864,4 +29476,1122 @@
 		)
 	)
 	(embedded_fonts no)
+	(no_connect
+		(at 146.05 212.09)
+		(uuid "f62432c4-e6cb-4f7d-92e8-ffe04d3dd270")
+	)
+	(wire
+		(pts
+			(xy 228.6 114.3) (xy 233.68 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88cecdc0-6390-475a-a621-002e8068c40e")
+	)
+	(label "GPIO0"
+		(at 233.68 114.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46a2f434-b6cf-45d7-8ac2-b1b95dbe8924")
+	)
+	(wire
+		(pts
+			(xy 228.6 116.84) (xy 233.68 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65a6933-5c5f-4a8d-aafb-18fdc7099889")
+	)
+	(label "GPIO1"
+		(at 233.68 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b45c2296-8248-4c5e-998b-b5276c3075b1")
+	)
+	(wire
+		(pts
+			(xy 228.6 149.86) (xy 238.76 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb57803a-ec21-4be6-bc10-93b0ca356396")
+	)
+	(label "GPIO14"
+		(at 238.76 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "43d7ec44-939c-42cc-8a02-db4bdaef7563")
+	)
+	(wire
+		(pts
+			(xy 228.6 152.4) (xy 233.68 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93e783b3-39fe-4626-9dad-60d0c27b9431")
+	)
+	(label "GPIO15"
+		(at 233.68 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ceebc8b6-59c8-4b2c-8654-c088f472ce29")
+	)
+	(wire
+		(pts
+			(xy 228.6 154.94) (xy 233.68 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ba51b4f-c378-4f94-a704-e5d96786f119")
+	)
+	(label "GPIO16"
+		(at 233.68 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09f8afdb-c368-4c74-b04d-9ea8f55ff77d")
+	)
+	(wire
+		(pts
+			(xy 228.6 157.48) (xy 233.68 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2571b1e1-124f-4681-958b-b44d2bf49677")
+	)
+	(label "GPIO17"
+		(at 233.68 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13faea66-cdca-4484-b0b2-78cf4b6c36da")
+	)
+	(wire
+		(pts
+			(xy 228.6 172.72) (xy 233.68 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab36ee6-6daf-421f-8777-348b2b80e280")
+	)
+	(label "GPIO23"
+		(at 233.68 172.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6f0ed4e-92fc-419e-8684-2893e9cf11de")
+	)
+	(wire
+		(pts
+			(xy 228.6 175.26) (xy 233.68 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a5af932-dfe1-4aaa-9218-eec1f479a482")
+	)
+	(label "GPIO24"
+		(at 233.68 175.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba272a9d-8f04-4560-ac0c-edcd12bf6cac")
+	)
+	(wire
+		(pts
+			(xy 228.6 177.8) (xy 233.68 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40d288de-e3db-44b7-9307-19af0e21b625")
+	)
+	(label "GPIO25"
+		(at 233.68 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bda5743a-22c5-47e4-87d3-8578db4de9cc")
+	)
+	(wire
+		(pts
+			(xy 228.6 182.88) (xy 233.68 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd81cf45-efa8-42cf-a8e3-2033e1fbef8d")
+	)
+	(label "GPIO26"
+		(at 233.68 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2defdcf9-d5c7-485c-89b6-73ae0bbb68b2")
+	)
+	(wire
+		(pts
+			(xy 228.6 185.42) (xy 233.68 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f52bd4c0-5399-41f6-9c81-62698afa53c9")
+	)
+	(label "GPIO27"
+		(at 233.68 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7dba55f9-7d33-443c-9e16-5ce96881f94a")
+	)
+	(wire
+		(pts
+			(xy 228.6 187.96) (xy 233.68 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfbff05b-9b10-46f9-9547-99c2a017b998")
+	)
+	(label "GPIO28"
+		(at 233.68 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a140974c-7676-4706-ab14-65bf5b1b08a5")
+	)
+	(wire
+		(pts
+			(xy 228.6 190.5) (xy 233.68 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89c880a9-6ce9-4554-9429-31968ee70001")
+	)
+	(label "GPIO29"
+		(at 233.68 190.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25ef4189-d55f-459a-9cf3-0e912e8842da")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x10_Odd_Even")
+		(at 254.0 236.22 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dffdec0b-8be8-4ecd-9d4b-a619b76514d0")
+		(property "Reference" "J10"
+			(at 255.27 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GPIO header"
+			(at 255.27 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical"
+			(at 254.0 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "LCSC" "C5116480"
+			(at 254.0 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "MPN" "2.54-2*10"
+			(at 254.0 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Manufacturer" "ZHOURI"
+			(at 254.0 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 254.0 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 254.0 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 248.92 226.06) (xy 228.6 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20bde3a0-4a52-4f46-8c6d-0225b9b6604e")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 228.6 226.06 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cbc9432e-cdf1-43db-918e-588a0a2812b1")
+		(property "Reference" "#PWR110"
+			(at 228.6 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "+3V3"
+			(at 228.6 222.504 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 228.6 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 228.6 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 226.06) (xy 276.86 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b982fb00-81fd-4ac1-b148-2caa299f8520")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 276.86 226.06 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e3f8ae34-5d36-4363-8e61-7ba450dede46")
+		(property "Reference" "#PWR111"
+			(at 276.86 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "GND"
+			(at 276.86 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 276.86 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 276.86 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 276.86 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 248.92 228.6) (xy 238.76 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cd10472-d503-4d4b-9258-013877f14d66")
+	)
+	(label "GPIO0"
+		(at 238.76 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c0fcf565-71fb-48af-9adc-e9931e7720c8")
+	)
+	(wire
+		(pts
+			(xy 261.62 228.6) (xy 266.7 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f1b0b2-3734-48db-8c3e-dcf905609fda")
+	)
+	(label "GPIO1"
+		(at 266.7 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa5ca01d-4c6e-444f-85f0-e7782faf7ac1")
+	)
+	(wire
+		(pts
+			(xy 248.92 231.14) (xy 238.76 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00d58653-362d-423f-9e91-48f407fe0d8f")
+	)
+	(label "GPIO14"
+		(at 238.76 231.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b7083ed-a357-4c2a-be80-2a208a55439a")
+	)
+	(wire
+		(pts
+			(xy 261.62 231.14) (xy 266.7 231.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb22ffce-bae6-4c02-8367-695349b99b36")
+	)
+	(label "GPIO15"
+		(at 266.7 231.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "08d63afd-ea2a-405d-9c5e-7ddbc302aae2")
+	)
+	(wire
+		(pts
+			(xy 248.92 233.68) (xy 238.76 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9e4a035-a310-425f-b42c-419628ad3259")
+	)
+	(label "GPIO16"
+		(at 238.76 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a736c7dc-64e5-4335-ad0c-82ae3e60cf4f")
+	)
+	(wire
+		(pts
+			(xy 261.62 233.68) (xy 266.7 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba008b35-ce1e-4bbd-a7ec-c90e9cdf005f")
+	)
+	(label "GPIO17"
+		(at 266.7 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41dc3be9-d1b5-45f6-8408-2e1d9c9c66ae")
+	)
+	(wire
+		(pts
+			(xy 248.92 236.22) (xy 228.6 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51b09ad7-91cb-4cd8-bbaa-dfcddc53c390")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 228.6 236.22 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fd136612-928a-4289-9ad8-f93967254e68")
+		(property "Reference" "#PWR112"
+			(at 228.6 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "+3V3"
+			(at 228.6 232.664 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 228.6 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 228.6 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 236.22) (xy 276.86 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58b9431f-68bf-4148-b2de-1224e05c4f45")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 276.86 236.22 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fb8c7830-6f6c-4873-babc-10a91eac957b")
+		(property "Reference" "#PWR113"
+			(at 276.86 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "GND"
+			(at 276.86 240.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 276.86 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 276.86 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 276.86 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 248.92 238.76) (xy 238.76 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f3d51a-93d3-4568-af4f-c7ac00badf8f")
+	)
+	(label "GPIO23"
+		(at 238.76 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "21d470dd-24e0-4d0b-bab8-6a374345777f")
+	)
+	(wire
+		(pts
+			(xy 261.62 238.76) (xy 266.7 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7580ea3a-fc70-4837-8e92-1b7b8a841488")
+	)
+	(label "GPIO24"
+		(at 266.7 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3db74215-66d2-47f0-9fdc-612656d85ea2")
+	)
+	(wire
+		(pts
+			(xy 248.92 241.3) (xy 238.76 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a302d02-10dd-4be4-8fbe-7f029d990907")
+	)
+	(label "GPIO25"
+		(at 238.76 241.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e1cf642-1089-4f76-a076-8ca877c76f12")
+	)
+	(wire
+		(pts
+			(xy 261.62 241.3) (xy 276.86 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3def3d70-ec61-409b-bd6a-c61c9bc1eb35")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 276.86 241.3 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e67efda-0d26-4607-989a-8af6be004668")
+		(property "Reference" "#PWR114"
+			(at 276.86 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "GND"
+			(at 276.86 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 276.86 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 276.86 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 276.86 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 248.92 243.84) (xy 238.76 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ad8b847-36e6-477c-9b1f-8d2bb6612a2e")
+	)
+	(label "GPIO26"
+		(at 238.76 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "25f28cc1-d278-4e61-bc02-aaf449c45f11")
+	)
+	(wire
+		(pts
+			(xy 261.62 243.84) (xy 266.7 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e77afb7-a543-4e59-aca9-c3e9b1c1013e")
+	)
+	(label "GPIO27"
+		(at 266.7 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78694ea7-439c-43aa-9a4b-9c45168b687e")
+	)
+	(wire
+		(pts
+			(xy 248.92 246.38) (xy 238.76 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1625dd-1bd1-4783-9fdc-78a045d3023f")
+	)
+	(label "GPIO28"
+		(at 238.76 246.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad2d0308-4846-4777-8dce-a9b3b81f01fc")
+	)
+	(wire
+		(pts
+			(xy 261.62 246.38) (xy 266.7 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87015a28-cc6a-452b-bab9-63d92f35c1bb")
+	)
+	(label "GPIO29"
+		(at 266.7 246.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "451f76be-f72c-433f-9f8f-4b45b7cdf4f6")
+	)
+	(wire
+		(pts
+			(xy 248.92 248.92) (xy 228.6 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a7b8cdf-798e-4955-86b0-d7e057452ef6")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 228.6 248.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "77ebc0d0-db1a-4449-b069-c3b46a5f62cf")
+		(property "Reference" "#PWR115"
+			(at 228.6 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "+3V3"
+			(at 228.6 245.364 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 228.6 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 228.6 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 261.62 248.92) (xy 276.86 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd3c2bb-e44e-45d5-a33b-f14e7e1d3be5")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 276.86 248.92 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4fa3dbff-25a8-4127-a118-a62366bd1988")
+		(property "Reference" "#PWR116"
+			(at 276.86 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Value" "GND"
+			(at 276.86 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 276.86 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Datasheet" ""
+			(at 276.86 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 276.86 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
+		)
+		(instances
+			(project ""
+				(path "/36c92b3f-f7cc-454f-bf2f-171b238f9728"
+					(reference "#PWR116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "GPIO HEADER: 3.3 V logic only"
+		(at 226.06 215.9 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "88b8ea5f-d1a0-4ad4-80e1-93dde70c55ef")
+	)
 )

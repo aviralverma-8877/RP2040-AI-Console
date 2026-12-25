@@ -15,11 +15,35 @@ built.
 - **PSRAM:** 8 MB QSPI PSRAM (APMemory APS6404L) for extra working memory
 - **Video out:** HDMI connector (DVI/HDMI signalling driven from the RP2040 PIO)
 - **Storage:** SHOU HAN TF PUSH push-push microSD socket (J3) for games and assets
-- **Controllers:** two USB-A host ports (P1 / P2) behind an **FE1.1s** USB 2.0
-  hub, with an FSUSB42 USB mux
+- **Controllers:** two USB-A host ports behind an **FE1.1s** USB 2.0 hub, with an
+  FSUSB42 USB mux
+- **Expansion:** 2x10 GPIO header (J10) with all 13 free GPIOs, 3.3 V and ground
 - **Power:** USB-C input with CC resistors, polyfuse protection, and an
   AP7361C 3.3 V LDO regulator
 - **Debug / programming:** SWD header plus RESET and BOOTSEL buttons
+- **Hand-solder friendly:** every resistor, capacitor, fuse and the power LED is
+  size 1206, and the board prints part values instead of reference codes
+
+The board is 78 x 58 mm, 2 layers, 1.6 mm thick.
+
+## GPIO header (J10)
+
+Seen from the component side, with the header along the bottom edge:
+
+| Row | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Top | GND | 1 | 15 | 17 | GND | 24 | GND | 27 | 29 | GND |
+| Bottom | 3V3 | 0 | 14 | 16 | 3V3 | 23 | 25 | 26 | 28 | 3V3 |
+
+Numbers are RP2040 GPIO numbers. GPIO26 to GPIO29 can also be analog inputs.
+
+- **3.3 V logic only.** 5 V on any GPIO can damage the RP2040.
+- Keep everything powered from the 3V3 pins to about **100 mA** in total. The
+  same regulator feeds the rest of the board.
+
+The other GPIOs are in use: 2 to 5 microSD, 6 to 13 HDMI, 18 to 21 PSRAM and 22
+USB mux select (low = USB-C, high = USB-A hub). Firmware must drive GPIO22 high
+before it starts USB host mode, or the gamepad ports are not connected.
 
 ## Repository layout
 
@@ -30,16 +54,15 @@ rp2040-retro-console/                 KiCad project (schematic, PCB, libraries)
 ├─ rp2040-retro-console.kicad_pcb     PCB layout
 ├─ rp2040-retro-console.csv           Bill of materials (BOM)
 ├─ rp2040-retro-console.net           Netlist
-├─ *-for-order.*                      Variant prepared for fabrication
 ├─ rp2040-retro-console.pretty/       Custom footprint library
 ├─ 3dmodels/                          STEP models missing from KiCad's library
-├─ vector-drafts/                     Earlier schematic drafts & SVG exports
-└─ *.png                              Layout detail renders
+└─ rp2040-retro-console-pcb.png       Current layout
 
 rp2040-retro-console-manufacturing/   Fab & assembly outputs
-├─ gerbers/                           Gerber + drill files
+├─ gerbers/                           Gerber, drill and stencil (.GTP) files
 ├─ rp2040-retro-console-gerbers.zip   Zipped Gerbers for upload to a fab
 ├─ rp2040-retro-console-3d.png        3D preview of the assembled board
+├─ rp2040-retro-console-top.png       Top view with the printed values
 ├─ rp2040-retro-console-placement.csv Component positions in mm
 ├─ J3-orientation.png                 Top view of the socket and card
 ├─ design-rules-check.json            DRC report
@@ -53,6 +76,27 @@ rp2040-retro-console-manufacturing/   Fab & assembly outputs
 2. Review the schematic and PCB, and re-run DRC/ERC if you make changes.
 3. To fabricate, upload `rp2040-retro-console-manufacturing/rp2040-retro-console-gerbers.zip`
    to your PCB manufacturer, and use `rp2040-retro-console.csv` as the BOM.
+   Order 2 layers, 1.6 mm, 1 oz copper. The design meets
+   [LionCircuits' published limits](https://www.lioncircuits.com/pcb-manufacturing-capabilities)
+   (MII service) and its file names follow their convention.
+4. Build and test one board before making more.
+
+### Hand soldering
+
+The 1206 parts use KiCad's hand-solder footprints with longer pads. The RP2040
+(U1) has a ground pad underneath and needs hot air or a hot plate. The USB-C and
+HDMI connectors, FE1.1s hub (U5) and FSUSB42 mux (U6) have fine-pitch pins.
+
+Some values had no clear space on the board, so they are not printed. Check
+these in KiCad:
+
+| Part | Value | Part | Value |
+|---|---|---|---|
+| C6, C18, C28, C32 | 100nF | R28 | 2.7k 1% |
+| C14 | 1uF | U3 | APS6404L (PSRAM) |
+| R18, R19, R29 | 10k | U6 | FSUSB42 (USB mux) |
+
+The power LED (D1) is marked PWR.
 
 ### Fitting the microSD socket
 
@@ -85,14 +129,24 @@ preview against the terminal row above because library rotation conventions vary
 ## Design checks
 
 The [DRC report](rp2040-retro-console-manufacturing/design-rules-check.json)
-has no unconnected nets and no clearance errors. It lists five
-`lib_footprint_mismatch` warnings for J1, J2, J8, J9 and U6, whose footprints
-differ from KiCad's stock copies, and the expected J3 pin 10 parity note
-described above. The [ERC report](rp2040-retro-console-manufacturing/electrical-rules-check.json)
+has no unconnected nets and no errors. It lists six `lib_footprint_mismatch`
+warnings for J1, J2, J3, J8, J9 and U6, whose footprints differ slightly from the
+library copies, the expected J3 pin 10 parity note described above, and a missing
+description field on J10. The [ERC report](rp2040-retro-console-manufacturing/electrical-rules-check.json)
 has no violations.
 
-The microSD lines (SCK, MOSI, MISO, CS) were simulated in ngspice. Each line was
-modelled as the driver, then the routed trace as a transmission line, then the
+The Gerber files were also read back and their copper rebuilt: all 100 nets are
+joined, with no shorts or breaks.
+
+FE1.1s pin 20 (VDD5) is left unconnected, as its datasheet requires when the hub
+runs from an external 3.3 V supply.
+
+These checks are software only. HDMI and USB signal quality, PSRAM at full speed,
+temperatures and firmware still need testing on a built board.
+
+The microSD lines (SCK, MOSI, MISO, CS) were simulated in ngspice on the earlier
+0603 layout. The present tracks are 9 to 24% shorter, and the simulation has not
+been repeated. Each line was modelled as the driver, then the routed trace as a transmission line, then the
 receiver. The model used worst-case RP2040 drive (170 Ω at 4 mA, 57 Ω at 12 mA),
 a 10 pF card input and the 10k pull-ups. Each line carries about 19 pF, half the
 SD limit of 40 pF. No line rings: overshoot stays below 0.25 V.
