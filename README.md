@@ -6,7 +6,7 @@ PCB layout, symbol/footprint libraries — along with the manufacturing outputs
 (Gerbers, drill files, and fabrication/assembly data) needed to have the board
 built.
 
-![3D render of the assembled PCB](rp2040-retro-console-manufacturing/rp2040-retro-console-3d.png)
+![3D render of the assembled PCB](docs/rp2040-retro-console-3d.png)
 
 ## Features
 
@@ -48,34 +48,31 @@ before it starts USB host mode, or the gamepad ports are not connected.
 ## Repository layout
 
 ```
-rp2040-retro-console/                 KiCad project (schematic, PCB, libraries)
-├─ rp2040-retro-console.kicad_pro     Project file
-├─ rp2040-retro-console.kicad_sch     Schematic
-├─ rp2040-retro-console.kicad_pcb     PCB layout
-├─ rp2040-retro-console.csv           Bill of materials (BOM)
-├─ rp2040-retro-console.net           Netlist
-├─ rp2040-retro-console.pretty/       Custom footprint library
-├─ 3dmodels/                          STEP models missing from KiCad's library
-└─ rp2040-retro-console-pcb.png       Current layout
+rp2040-retro-console.kicad_pro        Project file: open this in KiCad
+rp2040-retro-console.kicad_sch        Schematic
+rp2040-retro-console.kicad_pcb        PCB layout
+rp2040-retro-console.net              Netlist
+rp2040-retro-console.pretty/          Custom footprints
+rp2040-retro-console-parts.kicad_sym  Custom symbols
+3dmodels/                             STEP models missing from KiCad's library
 
-rp2040-retro-console-manufacturing/   Fab & assembly outputs
-├─ gerbers/                           Gerber, drill and stencil (.GTP) files
-├─ rp2040-retro-console-gerbers.zip   Zipped Gerbers for upload to a fab
-├─ rp2040-retro-console-3d.png        3D preview of the assembled board
-├─ rp2040-retro-console-top.png       Top view with the printed values
-├─ rp2040-retro-console-placement.csv Component positions in mm
-├─ J3-orientation.png                 Top view of the socket and card
-├─ design-rules-check.json            DRC report
-└─ electrical-rules-check.json        ERC report
+output/                               Files for ordering, also in each release
+├─ rp2040-retro-console-gerbers.zip   Gerber and drill files
+├─ rp2040-retro-console-bom.csv       Bill of materials (BOM)
+└─ rp2040-retro-console-cpl.csv       Component positions (CPL) in mm
+
+docs/                                 Pictures, DRC and ERC reports, stencil file
 ```
 
 ## Building the hardware
 
-1. Open `rp2040-retro-console/rp2040-retro-console.kicad_pro` in
+1. Open `rp2040-retro-console.kicad_pro` in
    [KiCad](https://www.kicad.org/) (checked with version 10.0.9).
 2. Review the schematic and PCB, and re-run DRC/ERC if you make changes.
-3. To fabricate, upload `rp2040-retro-console-manufacturing/rp2040-retro-console-gerbers.zip`
-   to your PCB manufacturer, and use `rp2040-retro-console.csv` as the BOM.
+3. To fabricate, upload `output/rp2040-retro-console-gerbers.zip`
+   to your PCB manufacturer, and use `output/rp2040-retro-console-bom.csv` as the BOM.
+   The same files are attached to the
+   [latest release](https://github.com/aviralverma-8877/RP2040-AI-Console/releases/latest).
    Order 2 layers, 1.6 mm, 1 oz copper. The design meets
    [LionCircuits' published limits](https://www.lioncircuits.com/pcb-manufacturing-capabilities)
    (MII service) and its file names follow their convention.
@@ -114,7 +111,7 @@ front is flush with the board edge, and a latched card sticks out a little
 past it so it can be pushed to eject. Keep the enclosure opening clear for that
 stroke.
 
-![Top view of J3 with the card outline extending left of the vertical PCB edge and solder mask openings in purple](rp2040-retro-console-manufacturing/J3-orientation.png)
+![Top view of J3 with the card outline extending left of the vertical PCB edge and solder mask openings in purple](docs/J3-orientation.png)
 
 For hand assembly, seat the two locating posts in their holes, tack opposite
 shell tabs and recheck alignment before soldering the remaining joints. Pad 9
@@ -122,17 +119,17 @@ is the unused card-detect contact. The schematic symbol's second detect pin
 (pin 10) has no pad on this socket, so a schematic-parity check reports it;
 that warning is expected. All four shell tabs connect to ground.
 
-For factory assembly, the [placement CSV](rp2040-retro-console-manufacturing/rp2040-retro-console-placement.csv)
+For factory assembly, the [CPL file](output/rp2040-retro-console-cpl.csv)
 uses KiCad coordinates in mm and lists J3 on top at −90° (270°). Check the assembler's
 preview against the terminal row above because library rotation conventions vary.
 
 ## Design checks
 
-The [DRC report](rp2040-retro-console-manufacturing/design-rules-check.json)
+The [DRC report](docs/design-rules-check.json)
 has no unconnected nets and no errors. It lists six `lib_footprint_mismatch`
 warnings for J1, J2, J3, J8, J9 and U6, whose footprints differ slightly from the
 library copies, the expected J3 pin 10 parity note described above, and a missing
-description field on J10. The [ERC report](rp2040-retro-console-manufacturing/electrical-rules-check.json)
+description field on J10. The [ERC report](docs/electrical-rules-check.json)
 has no violations.
 
 The Gerber files were also read back and their copper rebuilt: all 100 nets are
@@ -164,7 +161,7 @@ SPI-mode SD at 25 MHz works with the default pin settings. To run the card at
 ## Bill of materials
 
 The full BOM lives in
-[`rp2040-retro-console/rp2040-retro-console.csv`](rp2040-retro-console/rp2040-retro-console.csv).
+[`output/rp2040-retro-console-bom.csv`](output/rp2040-retro-console-bom.csv).
 Each line gives the references, quantity, value, footprint, manufacturer, MPN,
 LCSC part number and datasheet link. The values come from the symbol fields in
 the schematic, so a BOM exported from KiCad carries the same data. Mounting
@@ -190,7 +187,7 @@ these stand-ins:
   lines up with the TF PUSH. It is about 1 mm narrower than the real socket and
   its contacts sit about 1.3 mm off the TF PUSH pads, so use it for looks only.
 - **SW1, SW2:** simplified STEP models in
-  [`rp2040-retro-console/3dmodels/`](rp2040-retro-console/3dmodels/).
+  [`3dmodels/`](3dmodels/).
 
 That folder also keeps simplified block models of J1 and J3 as a fallback.
 `make_models.py` rebuilds them from the footprint outlines; run
