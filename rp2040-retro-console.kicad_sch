@@ -9412,7 +9412,7 @@
 		)
 		(uuid "dacf9ab0-4f50-4746-8b0b-ef005e698a32")
 	)
-	(text "PSRAM: 8 MB APS6404L (SPI via PIO)"
+	(text "PSRAM: 8 MB LY68L6400 (SPI via PIO)"
 		(exclude_from_sim no)
 		(at 299.72 205.74 0)
 		(effects
@@ -13657,7 +13657,7 @@
 				)
 			)
 		)
-		(property "Value" "APS6404L-3SQR-SN"
+		(property "Value" "LY68L6400SLIT"
 			(at 342.9 246.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13678,7 +13678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C261881.pdf"
 			(at 332.74 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -13689,7 +13689,7 @@
 				)
 			)
 		)
-		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
+		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM, up to 144MHz (84MHz across pages), 2.7-3.6V supply, SOP-8 150 mil"
 			(at 332.74 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -13700,7 +13700,7 @@
 				)
 			)
 		)
-		(property "MPN" "APS6404L-3SQR-SN"
+		(property "MPN" "LY68L6400SLIT"
 			(at 332.74 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -13711,7 +13711,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AP Memory"
+		(property "Manufacturer" "Lyontek"
 			(at 332.74 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -13722,7 +13722,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5333729"
+		(property "LCSC" "C261881"
 			(at 332.74 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -22031,7 +22031,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C118413.pdf"
 			(at 59.69 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -22053,7 +22053,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206L150THYR"
+		(property "MPN" "1206L150THWR"
 			(at 59.69 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -22065,6 +22065,17 @@
 			)
 		)
 		(property "Manufacturer" "Littelfuse"
+			(at 59.69 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C118413"
 			(at 59.69 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -27958,7 +27969,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C165948.pdf"
 			(at 40.64 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -27980,7 +27991,7 @@
 				)
 			)
 		)
-		(property "MPN" "USB-C-16P-S"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -27991,7 +28002,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JLCPCB Assembly"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -28002,7 +28013,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C9900000831"
+		(property "LCSC" "C165948"
 			(at 40.64 60.96 0)
 			(hide yes)
 			(show_name no)

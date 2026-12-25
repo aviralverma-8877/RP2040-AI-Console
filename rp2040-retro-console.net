@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "rp2040-retro-console.kicad_sch")
-		(date "2026-12-25T19:28:38")
+		(date "2026-12-25T19:46:19")
 		(tool "Eeschema 10.0.9")
 		(sheet
 			(number "1")
@@ -2152,17 +2152,19 @@
 			(ref "F1")
 			(value "1.5A")
 			(footprint "Fuse:Fuse_1206_3216Metric")
+			(datasheet "https://www.lcsc.com/datasheet/C118413.pdf")
 			(description "Resettable fuse, polymeric positive temperature coefficient")
 			(fields
 				(field
-					(name "MPN") "1206L150THYR")
+					(name "MPN") "1206L150THWR")
 				(field
 					(name "Manufacturer") "Littelfuse")
 				(field
+					(name "LCSC") "C118413")
+				(field
 					(name "Footprint") "Fuse:Fuse_1206_3216Metric")
 				(field
-					(name "Datasheet")
-				)
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C118413.pdf")
 				(field
 					(name "Description") "Resettable fuse, polymeric positive temperature coefficient")
 			)
@@ -2173,11 +2175,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "1206L150THYR")
+				(value "1206L150THWR")
 			)
 			(property
 				(name "Manufacturer")
 				(value "Littelfuse")
+			)
+			(property
+				(name "LCSC")
+				(value "C118413")
 			)
 			(property
 				(name "Sheetname")
@@ -2562,19 +2568,19 @@
 			(ref "J1")
 			(value "USB-C")
 			(footprint "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
-			(datasheet "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+			(datasheet "https://www.lcsc.com/datasheet/C165948.pdf")
 			(description "USB 2.0-only 16P Type-C Receptacle connector")
 			(fields
 				(field
-					(name "MPN") "USB-C-16P-S")
+					(name "MPN") "TYPE-C-31-M-12")
 				(field
-					(name "Manufacturer") "JLCPCB Assembly")
+					(name "Manufacturer") "Korean Hroparts Elec")
 				(field
-					(name "LCSC") "C9900000831")
+					(name "LCSC") "C165948")
 				(field
 					(name "Footprint") "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12")
 				(field
-					(name "Datasheet") "https://www.usb.org/sites/default/files/documents/usb_type-c.zip")
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C165948.pdf")
 				(field
 					(name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
 			)
@@ -2585,15 +2591,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "USB-C-16P-S")
+				(value "TYPE-C-31-M-12")
 			)
 			(property
 				(name "Manufacturer")
-				(value "JLCPCB Assembly")
+				(value "Korean Hroparts Elec")
 			)
 			(property
 				(name "LCSC")
-				(value "C9900000831")
+				(value "C165948")
 			)
 			(property
 				(name "Sheetname")
@@ -5600,23 +5606,23 @@
 		)
 		(comp
 			(ref "U3")
-			(value "APS6404L-3SQR-SN")
+			(value "LY68L6400SLIT")
 			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
-			(datasheet "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf")
-			(description "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)")
+			(datasheet "https://www.lcsc.com/datasheet/C261881.pdf")
+			(description "64 Mbit / 8M x 8-bits serial pseudo SRAM, up to 144MHz (84MHz across pages), 2.7-3.6V supply, SOP-8 150 mil")
 			(fields
 				(field
-					(name "MPN") "APS6404L-3SQR-SN")
+					(name "MPN") "LY68L6400SLIT")
 				(field
-					(name "Manufacturer") "AP Memory")
+					(name "Manufacturer") "Lyontek")
 				(field
-					(name "LCSC") "C5333729")
+					(name "LCSC") "C261881")
 				(field
 					(name "Footprint") "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 				(field
-					(name "Datasheet") "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf")
+					(name "Datasheet") "https://www.lcsc.com/datasheet/C261881.pdf")
 				(field
-					(name "Description") "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)")
+					(name "Description") "64 Mbit / 8M x 8-bits serial pseudo SRAM, up to 144MHz (84MHz across pages), 2.7-3.6V supply, SOP-8 150 mil")
 			)
 			(libsource
 				(lib "Memory_RAM")
@@ -5625,15 +5631,15 @@
 			)
 			(property
 				(name "MPN")
-				(value "APS6404L-3SQR-SN")
+				(value "LY68L6400SLIT")
 			)
 			(property
 				(name "Manufacturer")
-				(value "AP Memory")
+				(value "Lyontek")
 			)
 			(property
 				(name "LCSC")
-				(value "C5333729")
+				(value "C261881")
 			)
 			(property
 				(name "Sheetname")

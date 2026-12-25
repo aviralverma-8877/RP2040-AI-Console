@@ -12,7 +12,7 @@ built.
 
 - **MCU:** RP2040 (dual-core Arm Cortex-M0+) with a 12 MHz crystal
 - **Flash:** 16 MB QSPI flash (Winbond W25Q128JV)
-- **PSRAM:** 8 MB QSPI PSRAM (APMemory APS6404L) for extra working memory
+- **PSRAM:** 8 MB QSPI PSRAM (Lyontek LY68L6400) for extra working memory
 - **Video out:** HDMI connector (DVI/HDMI signalling driven from the RP2040 PIO)
 - **Storage:** SHOU HAN TF PUSH push-push microSD socket (J3) for games and assets
 - **Controllers:** two USB-A host ports behind an **FE1.1s** USB 2.0 hub, with an
@@ -90,7 +90,7 @@ these in KiCad:
 | Part | Value | Part | Value |
 |---|---|---|---|
 | C6, C18, C28, C32 | 100nF | R28 | 2.7k 1% |
-| C14 | 1uF | U3 | APS6404L (PSRAM) |
+| C14 | 1uF | U3 | LY68L6400 (PSRAM) |
 | R18, R19, R29 | 10k | U6 | FSUSB42 (USB mux) |
 
 The power LED (D1) is marked PWR.
@@ -120,8 +120,10 @@ is the unused card-detect contact. The schematic symbol's second detect pin
 that warning is expected. All four shell tabs connect to ground.
 
 For factory assembly, the [CPL file](output/rp2040-retro-console-cpl.csv)
-uses KiCad coordinates in mm and lists J3 on top at −90° (270°). Check the assembler's
-preview against the terminal row above because library rotation conventions vary.
+is for JLCPCB. Coordinates are in mm, and the rotations of J2, J7, J10 and U2–U6
+and the positions of J1, J2, J8 and J9 are corrected for JLCPCB's part library, so they
+differ from a CPL exported directly from KiCad. J3 is on top at 270°. Check the
+placement preview before paying, and recheck the values for any other assembler.
 
 ## Design checks
 
@@ -162,19 +164,21 @@ SPI-mode SD at 25 MHz works with the default pin settings. To run the card at
 
 The full BOM lives in
 [`output/rp2040-retro-console-bom.csv`](output/rp2040-retro-console-bom.csv).
-Each line gives the references, quantity, value, footprint, manufacturer, MPN,
-LCSC part number and datasheet link. The values come from the symbol fields in
-the schematic, so a BOM exported from KiCad carries the same data. Mounting
-holes H1–H4 are excluded because they are not purchased parts.
+It uses JLCPCB's column headings. Each line gives the value, references,
+footprint, JLCPCB/LCSC part number, quantity, manufacturer and MPN. The part
+data comes from the symbol fields in the schematic, which also hold datasheet
+links. Mounting holes H1–H4 are excluded because they are not purchased parts.
 
-F1 has no LCSC number because LCSC does not stock the Littelfuse 1206L150THYR.
-Order it elsewhere or choose a 1206 PTC fuse rated 1.5 A hold, at least 6 V.
+These parts were chosen because JLCPCB was short of the earlier ones:
 
-J1 uses JLCPCB part C9900000831 (USB-C-16P-S), a generic 16-pin USB-C
-receptacle. Its pinout and its shell and peg positions match the HRO
-TYPE-C-31-M-12 footprint. JLCPCB lists no stock or datasheet for it, so confirm
-availability with JLCPCB before ordering assembly. HRO TYPE-C-31-M-12 (LCSC
-C165948) fits the same footprint.
+- **J1:** HRO TYPE-C-31-M-12 (LCSC C165948), the part the footprint is drawn for.
+- **U3:** Lyontek LY68L6400SLIT (LCSC C261881). It has the same pinout, size, SOP-8
+  package and 2.7–3.6 V supply as the AP Memory APS6404L-3SQR-SN, which also fits.
+  Do not fit a 1.8 V PSRAM.
+- **F1:** Littelfuse 1206L150THWR (LCSC C118413), 1.5 A hold, 8 V. It is the
+  1206L150THYR on a different reel.
+
+Stock changes daily, so check it before ordering.
 
 ## 3D models
 

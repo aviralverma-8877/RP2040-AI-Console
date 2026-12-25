@@ -3836,7 +3836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C118413.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3870,7 +3870,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206L150THYR"
+		(property "MPN" "1206L150THWR"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3887,6 +3887,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9feabeb3-3556-4a3d-9c7a-14b824962577")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C118413"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87a3838c-a42d-4b7f-b1a1-593fbfb2a42d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4007,7 +4019,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C165948.pdf"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4033,7 +4045,7 @@
 				)
 			)
 		)
-		(property "MPN" "USB-C-16P-S"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4045,7 +4057,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JLCPCB Assembly"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4057,7 +4069,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C9900000831"
+		(property "LCSC" "C165948"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6458,7 +6470,7 @@
 				)
 			)
 		)
-		(property "Value" "APS6404L-3SQR-SN"
+		(property "Value" "LY68L6400SLIT"
 			(at 0 3.4 180)
 			(layer "F.Fab")
 			(uuid "899d0a37-76ea-4a59-aa11-1bae3515b544")
@@ -6469,7 +6481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C261881.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6480,7 +6492,7 @@
 				)
 			)
 		)
-		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM MEMORY, up to 133MHz, 2.7-3.6V supply, SOIC-8 (SOP-8)"
+		(property "Description" "64 Mbit / 8M x 8-bits serial pseudo SRAM, up to 144MHz (84MHz across pages), 2.7-3.6V supply, SOP-8 150 mil"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6503,7 +6515,7 @@
 				)
 			)
 		)
-		(property "MPN" "APS6404L-3SQR-SN"
+		(property "MPN" "LY68L6400SLIT"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6515,7 +6527,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "AP Memory"
+		(property "Manufacturer" "Lyontek"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6527,7 +6539,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5333729"
+		(property "LCSC" "C261881"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

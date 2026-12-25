@@ -1,33 +1,31 @@
-"Reference","Qty","Value","Footprint","Manufacturer","MPN","LCSC","Datasheet","DNP"
-"C1,C2,C19,C27,C30","5","10uF","Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder","Samsung","CL31B106KBHNNNE","C89632","",""
-"C3,C4,C5,C6,C7,C8,C9,C10,C12,C13,C15,C18,C20,C28,C29,C31,C32","17","100nF","Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder","Samsung","CL31B104KBCNNNC","C24497","",""
-"C11,C14","2","1uF","Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder","Samsung","CL31B105KBHNNNE","C1848","",""
-"C16,C17","2","15pF","Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder","Yageo","CC1206JRNPO9BN150","C541476","",""
-"C25,C26","2","22uF","Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder","Samsung","CL31A226KAHNNNE","C12891","",""
-"D1","1","Green","LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder","Lite-On","LTST-C150KGKT","C125085","",""
-"F1","1","1.5A","Fuse:Fuse_1206_3216Metric","Littelfuse","1206L150THYR","","",""
-"F2,F3","2","500mA","Fuse:Fuse_1206_3216Metric","Littelfuse","1206L050YR","C163512","",""
-"J1","1","USB-C","Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12","JLCPCB Assembly","USB-C-16P-S","C9900000831","https://www.usb.org/sites/default/files/documents/usb_type-c.zip",""
-"J2","1","HDMI_A","Connector_Video:HDMI_A_Molex_208658-1001_Horizontal","Molex","2086581001","C916313","https://en.wikipedia.org/wiki/HDMI",""
-"J3","1","TF PUSH","rp2040-retro-console:microSD_SHOUHAN_TF-PUSH","SHOU HAN","TF PUSH","C393941","https://datasheet.lcsc.com/datasheet/pdf/dc83ceb7bc09989eab2815b685da60e4.pdf?productCode=C393941",""
-"J7","1","SWD","Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical","BOOMELE","2.54-1*3P","C49257","",""
-"J8","1","USB-A (P1)","Connector_USB:USB_A_Molex_67643_Horizontal","Molex","67643-0910","C2798029","https://www.molex.com/en-us/products/part-detail/676430910",""
-"J9","1","USB-A (P2)","Connector_USB:USB_A_Molex_67643_Horizontal","Molex","67643-0910","C2798029","https://www.molex.com/en-us/products/part-detail/676430910",""
-"J10","1","GPIO header","Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical","ZHOURI","2.54-2*10","C5116480","",""
-"R1,R2","2","5.1k","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-075K1L","C163372","",""
-"R3,R6,R27","3","1k","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-071KL","C131398","",""
-"R4,R5","2","27","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-0727RL","C137339","",""
-"R7,R8,R9,R10,R11,R12,R13,R14","8","270","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-07270RL","C137341","",""
-"R15,R16,R17,R18,R19,R20,R21,R22,R29","9","10k","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-0710KL","C132649","",""
-"R28","1","2.7k 1%","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-072K7L","C137330","",""
-"R30","1","100k","Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder","Yageo","RC1206FR-07100KL","C137393","",""
-"SW1","1","RESET","rp2040-retro-console:SW_SPST_USAKRO_UK-B0240G25-SP25Y","USAKRO","UK-B0240G25-SP25Y","C493277","https://atta.szlcsc.com/upload/public/pdf/source/20200316/C493277_F3FD7D7F040CBA81DE5659CFDDFFED62.pdf",""
-"SW2","1","BOOTSEL","rp2040-retro-console:SW_SPST_USAKRO_UK-B0240G25-SP25Y","USAKRO","UK-B0240G25-SP25Y","C493277","https://atta.szlcsc.com/upload/public/pdf/source/20200316/C493277_F3FD7D7F040CBA81DE5659CFDDFFED62.pdf",""
-"U1","1","RP2040","Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm","Raspberry Pi","RP2040","C2040","https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",""
-"U2","1","W25Q128JVSIQ","Package_SO:SOIC-8_5.3x5.3mm_P1.27mm","Winbond","W25Q128JVSIQ","C97521","https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf",""
-"U3","1","APS6404L-3SQR-SN","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","AP Memory","APS6404L-3SQR-SN","C5333729","https://www.mouser.com/datasheet/2/1127/APM_PSRAM_QSPI_APS6404L_3SQR_v2_3_PKG-1954826.pdf",""
-"U4","1","AP7361C-33E","Package_TO_SOT_SMD:SOT-223-3_TabPin2","Diodes Inc.","AP7361C-33E-13","C500795","https://www.diodes.com/assets/Datasheets/AP7361C.pdf",""
-"U5","1","FE1.1s","Package_SO:SSOP-28_3.9x9.9mm_P0.635mm","Terminus Technology","FE1.1s-BSOP28BCNTR","C42383361","https://datasheet.lcsc.com/datasheet/pdf/8efa8612c1a2f686a78bf25f13e77c9f.pdf",""
-"U6","1","FSUSB42MUX","Package_SO:MSOP-10_3x3mm_P0.5mm","onsemi","FSUSB42MUX","C11355","https://www.onsemi.com/download/data-sheet/pdf/fsusb42-d.pdf",""
-"Y1","1","12MHz","Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm","Abracon","ABM8-272-T3","C20625731","",""
-"Y2","1","12MHz","Crystal:Crystal_SMD_HC49-SD","Abracon","ABLS-12.000MHZ-B4-T","C596818","https://abracon.com/Resonators/ABLS.pdf",""
+Comment,Designator,Footprint,JLCPCB Part #,Quantity,Manufacturer,MPN
+10uF,"C1,C2,C19,C27,C30",C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C89632,5,Samsung,CL31B106KBHNNNE
+100nF,"C3,C4,C5,C6,C7,C8,C9,C10,C12,C13,C15,C18,C20,C28,C29,C31,C32",C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C24497,17,Samsung,CL31B104KBCNNNC
+1uF,"C11,C14",C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C1848,2,Samsung,CL31B105KBHNNNE
+15pF,"C16,C17",C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C541476,2,Yageo,CC1206JRNPO9BN150
+22uF,"C25,C26",C_1206_3216Metric_Pad1.33x1.80mm_HandSolder,C12891,2,Samsung,CL31A226KAHNNNE
+Green,D1,LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder,C125085,1,Lite-On,LTST-C150KGKT
+1.5A,F1,Fuse_1206_3216Metric,C118413,1,Littelfuse,1206L150THWR
+500mA,"F2,F3",Fuse_1206_3216Metric,C163512,2,Littelfuse,1206L050YR
+USB-C,J1,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,1,Korean Hroparts Elec,TYPE-C-31-M-12
+HDMI_A,J2,HDMI_A_Molex_208658-1001_Horizontal,C916313,1,Molex,2086581001
+TF PUSH,J3,microSD_SHOUHAN_TF-PUSH,C393941,1,SHOU HAN,TF PUSH
+SWD,J7,PinHeader_1x03_P2.54mm_Vertical,C49257,1,BOOMELE,2.54-1*3P
+USB-A,"J8,J9",USB_A_Molex_67643_Horizontal,C2798029,2,Molex,67643-0910
+GPIO header,J10,PinHeader_2x10_P2.54mm_Vertical,C5116480,1,ZHOURI,2.54-2*10
+5.1k,"R1,R2",R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C163372,2,Yageo,RC1206FR-075K1L
+1k,"R3,R6,R27",R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C131398,3,Yageo,RC1206FR-071KL
+27,"R4,R5",R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C137339,2,Yageo,RC1206FR-0727RL
+270,"R7,R8,R9,R10,R11,R12,R13,R14",R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C137341,8,Yageo,RC1206FR-07270RL
+10k,"R15,R16,R17,R18,R19,R20,R21,R22,R29",R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C132649,9,Yageo,RC1206FR-0710KL
+2.7k 1%,R28,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C137330,1,Yageo,RC1206FR-072K7L
+100k,R30,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder,C137393,1,Yageo,RC1206FR-07100KL
+Tactile switch,"SW1,SW2",SW_SPST_USAKRO_UK-B0240G25-SP25Y,C493277,2,USAKRO,UK-B0240G25-SP25Y
+RP2040,U1,QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,C2040,1,Raspberry Pi,RP2040
+W25Q128JVSIQ,U2,SOIC-8_5.3x5.3mm_P1.27mm,C97521,1,Winbond,W25Q128JVSIQ
+LY68L6400SLIT,U3,SOIC-8_3.9x4.9mm_P1.27mm,C261881,1,Lyontek,LY68L6400SLIT
+AP7361C-33E,U4,SOT-223-3_TabPin2,C500795,1,Diodes Inc.,AP7361C-33E-13
+FE1.1s,U5,SSOP-28_3.9x9.9mm_P0.635mm,C42383361,1,Terminus Technology,FE1.1s-BSOP28BCNTR
+FSUSB42MUX,U6,MSOP-10_3x3mm_P0.5mm,C11355,1,onsemi,FSUSB42MUX
+12MHz,Y1,Crystal_SMD_3225-4Pin_3.2x2.5mm,C20625731,1,Abracon,ABM8-272-T3
+12MHz,Y2,Crystal_SMD_HC49-SD,C596818,1,Abracon,ABLS-12.000MHZ-B4-T
